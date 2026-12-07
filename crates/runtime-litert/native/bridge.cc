@@ -1,7 +1,11 @@
 // Narrow synchronous C ABI. SDK objects never cross into Rust ownership.
 #include <cstdint>
+#include <atomic>
+#include <malloc/malloc.h>
+static std::atomic<uint64_t> e_open{0}, e_close{0}, g_open{0}, g_close{0};
 #include <cstring>
 #include <memory>
+#include <mach/mach.h>
 #include "embedding_engine.h"
 
 template<class T, void (*Free)(T*)> using Owned = std::unique_ptr<T, decltype(Free)>;
@@ -37,6 +41,7 @@ int32_t mj_embedding_open(const char* model, const char* cache, MjEmbedding** ou
     litert_lm_embedding_options_set_output_size(handle->options.get(), 768);
     litert_lm_embedding_options_set_vision_tokens_per_image(handle->options.get(), 70);
     *out = handle.release();
+    e_open.fetch_add(1, std::memory_order_relaxed);
     return 0;
   } catch (...) { return 3; }
 }
@@ -66,7 +71,7 @@ int32_t mj_embedding_compute(MjEmbedding* handle, uint32_t kind, const uint8_t* 
 
 void mj_embedding_close(MjEmbedding* handle) noexcept {
   // No in-flight calls: safe Rust requires exclusive mutable access and is !Send/!Sync.
-  try { delete handle; } catch (...) { /* Never unwind through the C ABI. */ }
+  try { delete handle; e_close.fetch_add(1, std::memory_order_relaxed); } catch (...) { /* Never unwind through the C ABI. */ }
 }
 }
 
@@ -90,6 +95,7 @@ int32_t mj_generation_open(const char* model, const char* cache, MjGenerator** o
     handle->engine.reset(litert_lm_engine_create(settings.get()));
     if (!handle->engine) return 2;
     *out = handle.release();
+    g_open.fetch_add(1, std::memory_order_relaxed);
     return 0;
   } catch (...) { return 3; }
 }
@@ -133,6 +139,45 @@ int32_t mj_generation_run(MjGenerator* handle, const char* message, uint8_t* out
   } catch (...) { return 3; }
 }
 void mj_generation_close(MjGenerator* handle) noexcept {
-  try { delete handle; } catch (...) {}
+  try { delete handle; g_close.fetch_add(1, std::memory_order_relaxed); } catch (...) {}
 }
+}
+
+
+// resident_size is current process RSS in bytes; no lifetime high-water counter is used.
+extern "C" int32_t mj_process_rss(uint64_t* bytes) noexcept {
+    if (!bytes) return 2;
+    *bytes = 0;
+    mach_task_basic_info_data_t info{};
+    mach_msg_type_number_t count = MACH_TASK_BASIC_INFO_COUNT;
+    const kern_return_t status = task_info(
+        mach_task_self(), MACH_TASK_BASIC_INFO,
+        reinterpret_cast<task_info_t>(&info), &count);
+    if (status == KERN_PROTECTION_FAILURE || status == KERN_NO_ACCESS) return 1;
+    if (status != KERN_SUCCESS || count != MACH_TASK_BASIC_INFO_COUNT) return 2;
+    *bytes = info.resident_size;
+    return 0;
+}
+
+// Developer-only attribution: own-task VM ledgers + all malloc zones. No model pointers.
+extern "C" int32_t mj_memory_statistics(uint64_t* values, size_t count) noexcept {
+    if (!values || count != 13) return 2;
+    task_vm_info_data_t info{};
+    mach_msg_type_number_t size = TASK_VM_INFO_COUNT;
+    const kern_return_t status=task_info(mach_task_self(), TASK_VM_INFO,
+        reinterpret_cast<task_info_t>(&info), &size);
+    if (status==KERN_PROTECTION_FAILURE || status==KERN_NO_ACCESS) return 1;
+    if (status!=KERN_SUCCESS || size<TASK_VM_INFO_REV1_COUNT) return 2;
+    malloc_statistics_t stats{};
+    malloc_zone_statistics(nullptr, &stats);
+    const uint64_t data[13]={info.resident_size,info.phys_footprint,info.internal,
+        info.external,info.reusable,info.compressed,stats.size_in_use,stats.size_allocated,
+        stats.blocks_in_use,e_open.load(),e_close.load(),g_open.load(),g_close.load()};
+    std::memcpy(values,data,sizeof(data));
+    return 0;
+}
+extern "C" int32_t mj_allocator_relief(uint64_t* bytes) noexcept {
+    if (!bytes || e_open.load()!=e_close.load() || g_open.load()!=g_close.load()) return 2;
+    *bytes=malloc_zone_pressure_relief(nullptr,0);
+    return 0;
 }

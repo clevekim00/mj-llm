@@ -1,0 +1,130 @@
+{
+  "record_type": "native_smoke_validation_summary",
+  "recorded_date": "2026-12-07",
+  "scope": "macOS arm64 CPU synchronous smoke with atomic v2 reports; full N0 remains incomplete",
+  "environment": {
+    "hardware": "MacBookPro17,1",
+    "cpu": "Apple M1",
+    "ram_bytes": 17179869184,
+    "os_version": "27.0.1",
+    "os_build": "26A434",
+    "architecture": "aarch64"
+  },
+  "source_commit": "46bc705238b10ff0cebcd359d15b14a9ee73abf5",
+  "source_dirty": true,
+  "source_hashes_match_executed_checkout": true,
+  "native_binary_sha256": "96e75644b0a388a1efdac252e177da5ed170a809244b23b389789fb26bd29709",
+  "checks": {
+    "artifact_hashes_and_model_sizes": "passed",
+    "fmt": "passed",
+    "portable_tests_passed": 31,
+    "native_feature_regression_tests_passed": 30,
+    "native_integration_tests_passed": 3,
+    "native_integration_duration_seconds": 30.04,
+    "clippy_portable": "passed",
+    "clippy_native": "passed",
+    "legacy_stdout_schema": 1,
+    "report_schema": 2,
+    "report_serializer_validation": "passed",
+    "report_source_and_binary_hash_comparison": "passed"
+  },
+  "native_tests": [
+    "pinned_model_loads_embeds_text_and_image_then_reloads",
+    "native_errors_do_not_poison_the_engine",
+    "pinned_generation_model_returns_content_and_unloads"
+  ],
+  "runs": {
+    "embedding": {
+      "run_id": "n0-19297-1796620695805425000",
+      "status": "embedding_smoke_passed",
+      "report": "embedding-v2.json",
+      "stdout": "embedding-stdout.json"
+    },
+    "generation": {
+      "run_id": "n0-19315-1796620703654545000",
+      "status": "generation_smoke_passed",
+      "report": "generation-v2.json",
+      "stdout": "generation-stdout.json"
+    }
+  },
+  "execution": {
+    "native_tests": "sandboxed; sysctl hardware queries may be permission-denied",
+    "persistent_report_runs": "local execution with hardware-query permission; sequential embedding then generation",
+    "network_use": "explicit public SDK/model downloads before inference; no user assets uploaded",
+    "build_environment_overrides": {
+      "CARGO_INCREMENTAL": "0",
+      "CARGO_PROFILE_DEV_DEBUG": "0",
+      "CARGO_PROFILE_TEST_DEBUG": "0"
+    }
+  },
+  "evidence_files": {
+    "embedding-v2.json": {
+      "sha256": "92e781086638614d252fb513b65a40de294db673b76c580860cb8313e19e3675",
+      "bytes": 29903
+    },
+    "generation-v2.json": {
+      "sha256": "c6e77b2d05ff49c64f55834bc1a2c47d7410a912a10975469bc49091ab69d999",
+      "bytes": 23457
+    },
+    "embedding-stdout.json": {
+      "sha256": "5afed823a4dceb32447948eba6b1fb4df60c10515df859fdcc7d357c9fa0918d",
+      "bytes": 1399
+    },
+    "generation-stdout.json": {
+      "sha256": "8ada11db3232555ecd508b9b080e62d52986b4f30a5a98f958b943771679e5f4",
+      "bytes": 887
+    },
+    "preparation.json": {
+      "sha256": "7e6e385bf197a35c60bc2be1d01db4bc92c1c22ac6b4e63230af6ec87dccd73b",
+      "bytes": 2452
+    }
+  },
+  "local_logs": {
+    "native-tests.log": {
+      "path": ".mj-llm/n0/runs/2026-12-07-native/native-tests.log",
+      "sha256": "a8b8d855c2a8e894e925f5b4119f58bed0d5795ce43b22bb74187d27cb980ad9"
+    },
+    "portable-tests.log": {
+      "path": ".mj-llm/n0/runs/2026-12-07-native/portable-tests.log",
+      "sha256": "dcbc25ffdf5120d7b2460dd98a16cc00dfe7a62c2d89dd8b147a97479d6f5daa"
+    },
+    "portable-clippy.log": {
+      "path": ".mj-llm/n0/runs/2026-12-07-native/portable-clippy.log",
+      "sha256": "898e7194417cf5f7a3fb00c64a24e2888fb42876f451b393d83e732dd8366ffa"
+    },
+    "embedding-stderr.log": {
+      "path": ".mj-llm/n0/runs/2026-12-07-native/embedding-stderr.log",
+      "sha256": "d4493a6b920a28bccb3844c8c8a3f9d1123bdfa183ce5c57eb684551f5b50d34"
+    },
+    "generation-stderr.log": {
+      "path": ".mj-llm/n0/runs/2026-12-07-native/generation-stderr.log",
+      "sha256": "faa98371e988dec549a5007f80700fc943f3132382b348df58096d416e420cf5"
+    }
+  },
+  "decision": {
+    "status": "blocked",
+    "incomplete_cases": [
+      "C01",
+      "C02",
+      "C03",
+      "C04",
+      "C05",
+      "C06",
+      "C07",
+      "C08",
+      "C09",
+      "C10"
+    ],
+    "product_verified": false
+  },
+  "remaining": [
+    "full C01-C10 fixtures, budgets and conformance evidence",
+    "cold-process 3 and warmup 1 + warm-model 5 measurement protocol",
+    "separate native load timing from artifact re-verification",
+    "streaming first-token and cancellation/deadline/terminal race validation",
+    "quality corpus and prefix/processor reconciliation",
+    "resource/thermal/memory pressure and two-model in-process admission",
+    "signed installation/offline package validation",
+    "Windows/Linux/Android/iOS device feasibility"
+  ]
+}

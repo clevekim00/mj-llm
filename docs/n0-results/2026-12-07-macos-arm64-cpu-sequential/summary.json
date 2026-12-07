@@ -1,0 +1,234 @@
+{
+  "record_type": "same_process_sequential_replacement_and_admission",
+  "date": "2026-12-07",
+  "policy_revision": "n0-sequential-admission-v1",
+  "metrics_revision": "n0-sequential-rss-v2-1",
+  "environment": {
+    "os": "macos",
+    "os_build": "26A434",
+    "architecture": "aarch64",
+    "hardware": "MacBookPro17,1",
+    "ram_bytes": 17179869184,
+    "cpu": "Apple M1",
+    "gpu": "not_observed; CPU adapter",
+    "power": "not_observed",
+    "thermal": "not_observed",
+    "background_load": "not_observed",
+    "toolchain": "rustc 1.95.0 (59807616e 2026-04-14)",
+    "compiler": "Apple clang version 21.0.0 (clang-2100.1.1.101)",
+    "build_profile": "release",
+    "features": [
+      "native-macos"
+    ]
+  },
+  "source": {
+    "commit": "46bc705238b10ff0cebcd359d15b14a9ee73abf5",
+    "dirty": true,
+    "patch_sha256": "488c7d09d26763f9d9f78159aafb22e75cc2dc7cabf34db12ab7135847b758ec",
+    "source_sha256": {
+      "Cargo.lock": "cb9161cdf2784ac4c7319dc9b01c4aa68ac37bec6bb67d7fc730b9fc8c315d54",
+      "Cargo.toml": "d041d5a652c7a4eb8538fcd939bcae5c186edfd0b40e82990a0d18266c8060d8",
+      "catalog/n0.lock.json": "c9b0c74e1714af30d2ed627269de5ae6eac1d6984db1a73da5c5fe3222c1892f",
+      "crates/app-core/Cargo.toml": "4044f48d60154014a6bd53e250e4df47af6b0e2cd8ee9fc62551fdd10cc446b7",
+      "crates/app-core/src/capability.rs": "786821d48310059f39539075ad07d20f073054acfcc789b4d62eb7381879eff0",
+      "crates/app-core/src/embedding.rs": "836f6824a04ef68ce62dfbcef84e5cf6fcbf98450fac08cd1c1801aca62c476e",
+      "crates/app-core/src/integrity.rs": "795f64acdc1e3d20f10c1f4d96e3bed636fb449f37c43a2bc8d5b00ef4f70724",
+      "crates/app-core/src/lib.rs": "322892cbe7dbcff01d129324c25a44986f9ee40bcf0a89ada61aad9a2bc8bb17",
+      "crates/app-core/src/pin.rs": "10d4f7209b48d54d18785c53df8ac61b3093681f8a83e42cdd1019f24862b8c5",
+      "crates/app-core/tests/integrity.rs": "5fdf538da3a7f4573ad574bda3511554c7b0ef9c82cb9281faf4793d3c653e70",
+      "crates/n0-probe/Cargo.toml": "fb5c5627610fdd54d0b3be1345c33ff919ff957e5bdb8252ba383431ab8dbcc1",
+      "crates/n0-probe/build.rs": "8a565b86853bfb33674e9f7c8c096b5c3ebe0c6795c553856a5bef8dbed65f37",
+      "crates/n0-probe/src/admission.rs": "ec0eb5bd3837c822fc00ca6e8c2a8707ec98c7dc350d23cc65025e84c1fe915f",
+      "crates/n0-probe/src/benchmark.rs": "6c438f647e1338e1dfad649b70084cdf44b3c17739915cd07664c035d7180b7d",
+      "crates/n0-probe/src/export.rs": "0e4147d0143b75194889b92d8436b36d9f3351470c5c2bd97e4a911801fd0a45",
+      "crates/n0-probe/src/lib.rs": "fd450572da3d731d22f02192b678f7f380257c8a5b391e3c89cc011f094aa88b",
+      "crates/n0-probe/src/main.rs": "bf6f4139b90c1c3e0c3e6f86e592d584738e1e8c8699f08c849507fff304232d",
+      "crates/n0-probe/src/memory.rs": "e5681e03c84900638cf488db7d089effb1b4c40b28538d90f13e38d98c809d54",
+      "crates/n0-probe/src/report.rs": "ef6ca6dc8efff194c28be0ce2cf360c288f180a71297d0907bdacdfdc27fa5b8",
+      "crates/n0-probe/src/report_context.rs": "3b7f560a564a71309491b9cadbe9a13d288d1c05a2d20594ea258b2ec64bff58",
+      "crates/n0-probe/src/runner.rs": "3274056dc40197369929851632716567198f35581a7a00d8cc37755bfba60349",
+      "crates/n0-probe/src/sequential.rs": "c063b310a4ff9b10d00155be2f4e6987c58e60ebbc0e9b5064219009cd3a2a53",
+      "crates/n0-probe/tests/cli.rs": "25dbd68f7695edb7f47f7f7fa92a13c36befb86b5e3f0211b444700e123e3c3e",
+      "crates/n0-probe/tests/native.rs": "a247b01246dac5e69ba1d785cdf8bc7917f9970a6d26defd2a6190e302a96c27",
+      "crates/n0-probe/tests/report.rs": "38d7636892e24d4dbf781c4d6e8c7084de46ee7a5d6019e9381a18504c71a937",
+      "crates/runtime-litert/Cargo.toml": "2047b64757b15527ea9e31c71f488cb1022d43996261b100d343c5909c570a1b",
+      "crates/runtime-litert/build.rs": "af3205df72b22113ed39ab0250c87827f75fb79970ef0e90a12e1af40d5c52a0",
+      "crates/runtime-litert/native/bridge.cc": "82520104f591a53f1df63dc696a7385da7ef99676eb4415988d576d9b95c1265",
+      "crates/runtime-litert/src/generation.rs": "d1cdf5f08281fc18bb785872ab463a07320eb3a5ae174ce75ed855e65a4ca496",
+      "crates/runtime-litert/src/lib.rs": "179bc1ed668d405bfcbfa3b0b4860602c17f7aeb665b366912400ec64bc01977",
+      "crates/runtime-litert/src/load.rs": "34ba4b3aaca9e8fa80b190fbb0dfa37ecd4e0fe47a5bf64a0735b7fc6eee1b28",
+      "crates/runtime-litert/src/native.rs": "85d3cc155c5658e4ee653ce81960cdebc184b8e912115b74aad5d438efaead74",
+      "fixtures/n0/README.en.md": "8bec89e54bcc31318586b89c116a5b71ef4fd85ae6c69a2ebbcb55c869ec8cf1",
+      "fixtures/n0/README.ja.md": "7885811d782b01ed85576c1aa53f699f1fd458206bb46d63d1e0f6649629d2bf",
+      "fixtures/n0/README.ko.md": "545e111c9426718612a2a1daf11802e5bd0bc7ffd7bbfa259ef8db846828eb9f",
+      "fixtures/n0/README.md": "66ec1a329720191e0234b718a16a303f30a85fa64a29acb1fd12a6f4c25f5a64",
+      "fixtures/n0/red.png": "ca96adb50da6a5f6cbfe03c9c5eb8ad8f1a6c88f526b8a4b9d9d7d3b9ef90157",
+      "fixtures/n0/smoke.json": "7b7b6a6b71812dfb891f72d7a899ba2a0701a004516aa32999e81f0d7dcc3dd2"
+    },
+    "cargo_lock_sha256": "cb9161cdf2784ac4c7319dc9b01c4aa68ac37bec6bb67d7fc730b9fc8c315d54",
+    "binary_sha256": "3f4401cc6e29574bc1fdb45f15a2d287353dd59b88d1cbca059fa17b2af27071"
+  },
+  "checks": {
+    "fixed_sdk_and_model_hashes": "passed",
+    "portable_tests": 47,
+    "native_feature_regression_tests": 46,
+    "native_sequential_test_scenarios": [
+      "4GiB admits E->G->E",
+      "1byte denies before any model open",
+      "2GiB admits embedding then denies generation"
+    ],
+    "fmt": "passed",
+    "clippy_default": "passed",
+    "clippy_native": "passed",
+    "raw_rss_admission_and_statistics_recomputed": "passed"
+  },
+  "allowed_steps": [
+    {
+      "policy_revision": "n0-sequential-admission-v1",
+      "role": "embedding",
+      "process_id": 39672,
+      "process_limit_bytes": 4294967296,
+      "working_set_bytes": 1073741824,
+      "safety_reserve_bytes": 536870912,
+      "pending_reservations_bytes": 0,
+      "current_rss_bytes": 15974400,
+      "rss_error": null,
+      "projected_bytes": 1626587136,
+      "admitted": true,
+      "completed": true,
+      "observed_peak_bytes": 581107712,
+      "rss_mib": {
+        "baseline_rss_bytes": 15.296875,
+        "peak_rss_bytes": 554.1875,
+        "post_unload_rss_bytes": 164.34375
+      },
+      "sample_count": 724,
+      "max_sample_gap_ms": 35.026875000000246
+    },
+    {
+      "policy_revision": "n0-sequential-admission-v1",
+      "role": "generation",
+      "process_id": 39672,
+      "process_limit_bytes": 4294967296,
+      "working_set_bytes": 2147483648,
+      "safety_reserve_bytes": 536870912,
+      "pending_reservations_bytes": 0,
+      "current_rss_bytes": 172507136,
+      "rss_error": null,
+      "projected_bytes": 2856861696,
+      "admitted": true,
+      "completed": true,
+      "observed_peak_bytes": 1565442048,
+      "rss_mib": {
+        "baseline_rss_bytes": 164.53125,
+        "peak_rss_bytes": 1492.921875,
+        "post_unload_rss_bytes": 400.09375
+      },
+      "sample_count": 1518,
+      "max_sample_gap_ms": 169.13387499999953
+    },
+    {
+      "policy_revision": "n0-sequential-admission-v1",
+      "role": "embedding",
+      "process_id": 39672,
+      "process_limit_bytes": 4294967296,
+      "working_set_bytes": 1073741824,
+      "safety_reserve_bytes": 536870912,
+      "pending_reservations_bytes": 0,
+      "current_rss_bytes": 419774464,
+      "rss_error": null,
+      "projected_bytes": 2030387200,
+      "admitted": true,
+      "completed": true,
+      "observed_peak_bytes": 550666240,
+      "rss_mib": {
+        "baseline_rss_bytes": 400.390625,
+        "peak_rss_bytes": 525.15625,
+        "post_unload_rss_bytes": 149.515625
+      },
+      "sample_count": 808,
+      "max_sample_gap_ms": 40.968667000000096
+    }
+  ],
+  "denied": [
+    {
+      "policy_revision": "n0-sequential-admission-v1",
+      "role": "embedding",
+      "process_id": 39766,
+      "process_limit_bytes": 1,
+      "working_set_bytes": 1073741824,
+      "safety_reserve_bytes": 536870912,
+      "pending_reservations_bytes": 0,
+      "current_rss_bytes": 16039936,
+      "rss_error": null,
+      "projected_bytes": 1626652672,
+      "admitted": false,
+      "completed": false,
+      "observed_peak_bytes": null
+    }
+  ],
+  "handover_denied": [
+    {
+      "policy_revision": "n0-sequential-admission-v1",
+      "role": "embedding",
+      "process_id": 39772,
+      "process_limit_bytes": 2147483648,
+      "working_set_bytes": 1073741824,
+      "safety_reserve_bytes": 536870912,
+      "pending_reservations_bytes": 0,
+      "current_rss_bytes": 16056320,
+      "rss_error": null,
+      "projected_bytes": 1626669056,
+      "admitted": true,
+      "completed": true,
+      "observed_peak_bytes": 481525760
+    },
+    {
+      "policy_revision": "n0-sequential-admission-v1",
+      "role": "generation",
+      "process_id": 39772,
+      "process_limit_bytes": 2147483648,
+      "working_set_bytes": 2147483648,
+      "safety_reserve_bytes": 536870912,
+      "pending_reservations_bytes": 0,
+      "current_rss_bytes": 152305664,
+      "rss_error": null,
+      "projected_bytes": 2836660224,
+      "admitted": false,
+      "completed": false,
+      "observed_peak_bytes": null
+    }
+  ],
+  "evidence_files": {
+    "allowed-v2.json": {
+      "sha256": "82ae2c78ee67b82bd48d043d1a936d6c5ebac8391fb4549a1adfc5b53267db5b",
+      "bytes": 486146
+    },
+    "allowed-stdout.json": {
+      "sha256": "0faf3249c67a1abd45031c8419206ed8e2bb7f942d2eec75894afc32a93f7c3d",
+      "bytes": 3558
+    },
+    "denied-v2.json": {
+      "sha256": "12566d0aa260494709cec1ad9a88e76bf647d8b7a7a9d96a0eb2b7d8d29f5bfb",
+      "bytes": 21002
+    },
+    "handover-denied-v2.json": {
+      "sha256": "e0534b850189ccbe80036469f378844f710ccb18a8b1ffa47e7d7159bfcda27a",
+      "bytes": 161095
+    }
+  },
+  "decision": "blocked",
+  "limitations": [
+    "one sequence on macOS arm64 CPU; not a repetition/leak or minimum RAM guarantee",
+    "experimental process RSS envelope; no OS available-memory/pressure/thermal admission",
+    "sampled peak is a lower bound; sampler/raw storage included; no hard runtime cap",
+    "fixed small fixtures; no concurrent KV/media work; pending reservations zero"
+  ],
+  "remaining": [
+    "OS pressure/thermal/power",
+    "product scheduler reservations by context/media/concurrency",
+    "repeated replacement and long-run retention budgets",
+    "streaming/cancel/deadline",
+    "quality corpus and other platform devices"
+  ]
+}

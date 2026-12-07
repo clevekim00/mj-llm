@@ -1,4 +1,7 @@
-use crate::RuntimeError;
+use crate::{
+    RuntimeError,
+    load::{LoadPhase, LoadTimings},
+};
 use mj_llm_core::{
     embedding::{Embedding, EmbeddingSpace},
     pin::VerifiedModel,
@@ -9,6 +12,7 @@ use std::{
     path::Path,
     ptr::NonNull,
     rc::Rc,
+    time::Instant,
 };
 
 unsafe extern "C" {
@@ -30,25 +34,40 @@ pub(super) struct NativeEngine {
     _thread_confined: PhantomData<Rc<()>>,
 }
 impl NativeEngine {
-    pub(super) fn load(model: &VerifiedModel, cache: &Path) -> Result<Self, RuntimeError> {
+    pub(super) fn load(
+        model: &VerifiedModel,
+        cache: &Path,
+        timings: &mut LoadTimings,
+    ) -> Result<Self, RuntimeError> {
         // Re-verify immediately before SDK load, including changes since proof creation.
-        let model = VerifiedModel::open(model.path())?;
-        std::fs::create_dir_all(cache)?;
-        let cache = cache.canonicalize()?;
-        let to_c = |path: &Path| {
-            CString::new(path.to_str().ok_or(RuntimeError::InvalidInput)?)
-                .map_err(|_| RuntimeError::InvalidInput)
-        };
-        let path = to_c(model.path())?;
-        let cache = to_c(&cache)?;
+        let model = timings.measure(LoadPhase::Reverify, || {
+            VerifiedModel::open(model.path()).map_err(RuntimeError::from)
+        })?;
+        let (path, cache) = timings.measure(LoadPhase::Prepare, || {
+            std::fs::create_dir_all(cache)?;
+            let cache = cache.canonicalize()?;
+            let to_c = |path: &Path| {
+                CString::new(path.to_str().ok_or(RuntimeError::InvalidInput)?)
+                    .map_err(|_| RuntimeError::InvalidInput)
+            };
+            let path = to_c(model.path())?;
+            let cache = to_c(&cache)?;
+            Ok((path, cache))
+        })?;
         let mut raw = std::ptr::null_mut();
+        let started = Instant::now();
         // SAFETY: both strings and writable out pointer live through this synchronous call.
         // C++ copies path settings; catches exceptions; transfers one owning opaque handle on success.
         let status = unsafe { mj_embedding_open(path.as_ptr(), cache.as_ptr(), &mut raw) };
+        timings.native_load = Some(started.elapsed());
         if status != 0 {
+            timings.failed_phase = Some(LoadPhase::NativeLoad);
             return Err(RuntimeError::Native(status));
         }
-        let handle = NonNull::new(raw).ok_or(RuntimeError::Native(4))?;
+        let handle = NonNull::new(raw).ok_or_else(|| {
+            timings.failed_phase = Some(LoadPhase::NativeLoad);
+            RuntimeError::Native(4)
+        })?;
         Ok(Self {
             handle,
             _thread_confined: PhantomData,
@@ -109,25 +128,39 @@ impl NativeGenerator {
     pub(crate) fn load(
         model: &mj_llm_core::pin::VerifiedGenerationModel,
         cache: &Path,
+        timings: &mut LoadTimings,
     ) -> Result<Self, RuntimeError> {
-        let model = mj_llm_core::pin::VerifiedGenerationModel::open(model.path())?;
-        std::fs::create_dir_all(cache)?;
-        let cache = cache.canonicalize()?;
-        let to_c = |path: &Path| {
-            CString::new(path.to_str().ok_or(RuntimeError::InvalidInput)?)
-                .map_err(|_| RuntimeError::InvalidInput)
-        };
-        let path = to_c(model.path())?;
-        let cache = to_c(&cache)?;
+        let model = timings.measure(LoadPhase::Reverify, || {
+            mj_llm_core::pin::VerifiedGenerationModel::open(model.path())
+                .map_err(RuntimeError::from)
+        })?;
+        let (path, cache) = timings.measure(LoadPhase::Prepare, || {
+            std::fs::create_dir_all(cache)?;
+            let cache = cache.canonicalize()?;
+            let to_c = |path: &Path| {
+                CString::new(path.to_str().ok_or(RuntimeError::InvalidInput)?)
+                    .map_err(|_| RuntimeError::InvalidInput)
+            };
+            let path = to_c(model.path())?;
+            let cache = to_c(&cache)?;
+            Ok((path, cache))
+        })?;
         let mut raw = std::ptr::null_mut();
+        let started = Instant::now();
         // SAFETY: synchronous C call receives valid strings and a writable handle slot.
         // Bridge catches exceptions and transfers unique ownership only on success.
         let status = unsafe { mj_generation_open(path.as_ptr(), cache.as_ptr(), &mut raw) };
+        timings.native_load = Some(started.elapsed());
         if status != 0 {
+            timings.failed_phase = Some(LoadPhase::NativeLoad);
             return Err(RuntimeError::Native(status));
         }
+        let handle = NonNull::new(raw).ok_or_else(|| {
+            timings.failed_phase = Some(LoadPhase::NativeLoad);
+            RuntimeError::Native(4)
+        })?;
         Ok(Self {
-            handle: NonNull::new(raw).ok_or(RuntimeError::Native(4))?,
+            handle,
             _thread_confined: PhantomData,
         })
     }
@@ -161,5 +194,46 @@ impl Drop for NativeGenerator {
     fn drop(&mut self) {
         // SAFETY: unique thread-confined owner; all generation calls are synchronous and finished.
         unsafe { mj_generation_close(self.handle.as_ptr()) };
+    }
+}
+
+unsafe extern "C" {
+    fn mj_process_rss(bytes: *mut u64) -> i32;
+}
+
+pub(crate) fn resident_set_bytes() -> Result<u64, crate::RssReadError> {
+    let mut bytes = 0;
+    // SAFETY: a valid writable u64 lives for the synchronous call. The bridge queries
+    // only this process, retains no pointer and never touches inference handles.
+    let status = unsafe { mj_process_rss(&mut bytes) };
+    match status {
+        0 if bytes > 0 => Ok(bytes),
+        1 => Err(crate::RssReadError::PermissionDenied),
+        _ => Err(crate::RssReadError::Failed),
+    }
+}
+
+unsafe extern "C" {
+    fn mj_memory_statistics(values: *mut u64, count: usize) -> i32;
+    fn mj_allocator_relief(bytes: *mut u64) -> i32;
+}
+pub(crate) fn memory_statistics() -> Result<[u64; 13], crate::RssReadError> {
+    let mut values = [0; 13];
+    // SAFETY: fixed-size writable array lives through this synchronous call; no pointer is retained.
+    let status = unsafe { mj_memory_statistics(values.as_mut_ptr(), values.len()) };
+    match status {
+        0 if values[0] > 0 => Ok(values),
+        1 => Err(crate::RssReadError::PermissionDenied),
+        _ => Err(crate::RssReadError::Failed),
+    }
+}
+pub(crate) fn allocator_pressure_relief() -> Result<u64, crate::RssReadError> {
+    let mut bytes = 0;
+    // SAFETY: writable u64 lives through this synchronous process-local allocator call.
+    // The bridge refuses intervention while any tracked model handle remains open.
+    let status = unsafe { mj_allocator_relief(&mut bytes) };
+    match status {
+        0 => Ok(bytes),
+        _ => Err(crate::RssReadError::Failed),
     }
 }

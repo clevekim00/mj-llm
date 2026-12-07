@@ -1,0 +1,5429 @@
+{
+  "sequential_admission": [
+    {
+      "policy_revision": "n0-sequential-admission-v1",
+      "role": "embedding",
+      "process_id": 39772,
+      "process_limit_bytes": 2147483648,
+      "working_set_bytes": 1073741824,
+      "safety_reserve_bytes": 536870912,
+      "pending_reservations_bytes": 0,
+      "current_rss_bytes": 16056320,
+      "rss_error": null,
+      "projected_bytes": 1626669056,
+      "admitted": true,
+      "completed": true,
+      "observed_peak_bytes": 481525760
+    },
+    {
+      "policy_revision": "n0-sequential-admission-v1",
+      "role": "generation",
+      "process_id": 39772,
+      "process_limit_bytes": 2147483648,
+      "working_set_bytes": 2147483648,
+      "safety_reserve_bytes": 536870912,
+      "pending_reservations_bytes": 0,
+      "current_rss_bytes": 152305664,
+      "rss_error": null,
+      "projected_bytes": 2836660224,
+      "admitted": false,
+      "completed": false,
+      "observed_peak_bytes": null
+    }
+  ],
+  "schema_version": 2,
+  "run_id": "n0-39772-1796625749510801000",
+  "recorded_at": "2026-12-07T06:42:29Z",
+  "execution_kind": "device",
+  "source": {
+    "commit": "46bc705238b10ff0cebcd359d15b14a9ee73abf5",
+    "dirty": true,
+    "patch_sha256": "488c7d09d26763f9d9f78159aafb22e75cc2dc7cabf34db12ab7135847b758ec",
+    "source_sha256": {
+      "Cargo.lock": "cb9161cdf2784ac4c7319dc9b01c4aa68ac37bec6bb67d7fc730b9fc8c315d54",
+      "Cargo.toml": "d041d5a652c7a4eb8538fcd939bcae5c186edfd0b40e82990a0d18266c8060d8",
+      "catalog/n0.lock.json": "c9b0c74e1714af30d2ed627269de5ae6eac1d6984db1a73da5c5fe3222c1892f",
+      "crates/app-core/Cargo.toml": "4044f48d60154014a6bd53e250e4df47af6b0e2cd8ee9fc62551fdd10cc446b7",
+      "crates/app-core/src/capability.rs": "786821d48310059f39539075ad07d20f073054acfcc789b4d62eb7381879eff0",
+      "crates/app-core/src/embedding.rs": "836f6824a04ef68ce62dfbcef84e5cf6fcbf98450fac08cd1c1801aca62c476e",
+      "crates/app-core/src/integrity.rs": "795f64acdc1e3d20f10c1f4d96e3bed636fb449f37c43a2bc8d5b00ef4f70724",
+      "crates/app-core/src/lib.rs": "322892cbe7dbcff01d129324c25a44986f9ee40bcf0a89ada61aad9a2bc8bb17",
+      "crates/app-core/src/pin.rs": "10d4f7209b48d54d18785c53df8ac61b3093681f8a83e42cdd1019f24862b8c5",
+      "crates/app-core/tests/integrity.rs": "5fdf538da3a7f4573ad574bda3511554c7b0ef9c82cb9281faf4793d3c653e70",
+      "crates/n0-probe/Cargo.toml": "fb5c5627610fdd54d0b3be1345c33ff919ff957e5bdb8252ba383431ab8dbcc1",
+      "crates/n0-probe/build.rs": "8a565b86853bfb33674e9f7c8c096b5c3ebe0c6795c553856a5bef8dbed65f37",
+      "crates/n0-probe/src/admission.rs": "ec0eb5bd3837c822fc00ca6e8c2a8707ec98c7dc350d23cc65025e84c1fe915f",
+      "crates/n0-probe/src/benchmark.rs": "6c438f647e1338e1dfad649b70084cdf44b3c17739915cd07664c035d7180b7d",
+      "crates/n0-probe/src/export.rs": "0e4147d0143b75194889b92d8436b36d9f3351470c5c2bd97e4a911801fd0a45",
+      "crates/n0-probe/src/lib.rs": "fd450572da3d731d22f02192b678f7f380257c8a5b391e3c89cc011f094aa88b",
+      "crates/n0-probe/src/main.rs": "bf6f4139b90c1c3e0c3e6f86e592d584738e1e8c8699f08c849507fff304232d",
+      "crates/n0-probe/src/memory.rs": "e5681e03c84900638cf488db7d089effb1b4c40b28538d90f13e38d98c809d54",
+      "crates/n0-probe/src/report.rs": "ef6ca6dc8efff194c28be0ce2cf360c288f180a71297d0907bdacdfdc27fa5b8",
+      "crates/n0-probe/src/report_context.rs": "3b7f560a564a71309491b9cadbe9a13d288d1c05a2d20594ea258b2ec64bff58",
+      "crates/n0-probe/src/runner.rs": "3274056dc40197369929851632716567198f35581a7a00d8cc37755bfba60349",
+      "crates/n0-probe/src/sequential.rs": "c063b310a4ff9b10d00155be2f4e6987c58e60ebbc0e9b5064219009cd3a2a53",
+      "crates/n0-probe/tests/cli.rs": "25dbd68f7695edb7f47f7f7fa92a13c36befb86b5e3f0211b444700e123e3c3e",
+      "crates/n0-probe/tests/native.rs": "a247b01246dac5e69ba1d785cdf8bc7917f9970a6d26defd2a6190e302a96c27",
+      "crates/n0-probe/tests/report.rs": "38d7636892e24d4dbf781c4d6e8c7084de46ee7a5d6019e9381a18504c71a937",
+      "crates/runtime-litert/Cargo.toml": "2047b64757b15527ea9e31c71f488cb1022d43996261b100d343c5909c570a1b",
+      "crates/runtime-litert/build.rs": "af3205df72b22113ed39ab0250c87827f75fb79970ef0e90a12e1af40d5c52a0",
+      "crates/runtime-litert/native/bridge.cc": "82520104f591a53f1df63dc696a7385da7ef99676eb4415988d576d9b95c1265",
+      "crates/runtime-litert/src/generation.rs": "d1cdf5f08281fc18bb785872ab463a07320eb3a5ae174ce75ed855e65a4ca496",
+      "crates/runtime-litert/src/lib.rs": "179bc1ed668d405bfcbfa3b0b4860602c17f7aeb665b366912400ec64bc01977",
+      "crates/runtime-litert/src/load.rs": "34ba4b3aaca9e8fa80b190fbb0dfa37ecd4e0fe47a5bf64a0735b7fc6eee1b28",
+      "crates/runtime-litert/src/native.rs": "85d3cc155c5658e4ee653ce81960cdebc184b8e912115b74aad5d438efaead74",
+      "fixtures/n0/README.en.md": "8bec89e54bcc31318586b89c116a5b71ef4fd85ae6c69a2ebbcb55c869ec8cf1",
+      "fixtures/n0/README.ja.md": "7885811d782b01ed85576c1aa53f699f1fd458206bb46d63d1e0f6649629d2bf",
+      "fixtures/n0/README.ko.md": "545e111c9426718612a2a1daf11802e5bd0bc7ffd7bbfa259ef8db846828eb9f",
+      "fixtures/n0/README.md": "66ec1a329720191e0234b718a16a303f30a85fa64a29acb1fd12a6f4c25f5a64",
+      "fixtures/n0/red.png": "ca96adb50da6a5f6cbfe03c9c5eb8ad8f1a6c88f526b8a4b9d9d7d3b9ef90157",
+      "fixtures/n0/smoke.json": "7b7b6a6b71812dfb891f72d7a899ba2a0701a004516aa32999e81f0d7dcc3dd2"
+    },
+    "cargo_lock_sha256": "cb9161cdf2784ac4c7319dc9b01c4aa68ac37bec6bb67d7fc730b9fc8c315d54",
+    "binary_sha256": "3f4401cc6e29574bc1fdb45f15a2d287353dd59b88d1cbca059fa17b2af27071"
+  },
+  "environment": {
+    "os": "macos",
+    "os_build": "26A434",
+    "architecture": "aarch64",
+    "hardware": "MacBookPro17,1",
+    "ram_bytes": 17179869184,
+    "cpu": "Apple M1",
+    "gpu": "not_observed; CPU adapter",
+    "power": "not_observed",
+    "thermal": "not_observed",
+    "background_load": "not_observed",
+    "toolchain": "rustc 1.95.0 (59807616e 2026-04-14)",
+    "compiler": "Apple clang version 21.0.0 (clang-2100.1.1.101)",
+    "build_profile": "release",
+    "features": [
+      "native-macos"
+    ]
+  },
+  "adapter": {
+    "id": "litert-macos-cpu-synchronous",
+    "revision": "82520104f591a53f1df63dc696a7385da7ef99676eb4415988d576d9b95c1265",
+    "sdk_version": "0.18.0",
+    "sdk_revision": "b2f686e2ed4718fb84ec398a61dd59ca0f0aff27",
+    "library_sha256": "9526db9ee35e7eb4a5a58ac1e53330032f22a13890bd4ee01818fb380a57a362",
+    "headers_sha256": {
+      "api_export.h": "97489762c154658c6180d44c0a4b3479781cfe982a42920221189fe587e40637",
+      "conversation.h": "1563b75eee1f0688bed984316381bad3c7fa3cc6198b9bbb5135c1e979101c8e",
+      "embedding_engine.h": "f7fed34cd3f09b462b53f7db648bc5bc6c08ba7e6715713092e13e3c1dbe3a7a",
+      "engine.h": "d47d9709cf7ebf09fba22b77b4ce43578418b9d005ea5ca01b419883fd26b3d2"
+    },
+    "backend": "cpu",
+    "threads": 2,
+    "bridge_abi_revision": "n0-sync-c-v2-rss"
+  },
+  "artifacts": [
+    {
+      "role": "embedding",
+      "repository": "litert-community/embeddinggemma-2-text-vision-440m-litert-lm",
+      "revision": "e301f74d5551b0c2641bd5cb4652a76239d5c5f8",
+      "file_sha256": "92dcbea108899e5d6e30d919b0744f90d9967e80c67a4ab5503ac16d54f62eb0",
+      "bytes": 387710976,
+      "license_ref": "https://huggingface.co/litert-community/embeddinggemma-2-text-vision-440m-litert-lm/tree/e301f74d5551b0c2641bd5cb4652a76239d5c5f8"
+    },
+    {
+      "role": "generation",
+      "repository": "litert-community/Qwen3-0.6B",
+      "revision": "a3c5d805ae362dff7f580bc25f2dfb9a5a7eaa76",
+      "file_sha256": "555579ff2f4fd13379abe69c1c3ab5200f7338bc92471557f1d6614a6e5ab0b4",
+      "bytes": 614236160,
+      "license_ref": "https://huggingface.co/litert-community/Qwen3-0.6B/tree/a3c5d805ae362dff7f580bc25f2dfb9a5a7eaa76"
+    }
+  ],
+  "profiles": [
+    {
+      "role": "embedding",
+      "id": "n0-litert018-textvision-cpu-f32-768-v1",
+      "settings": {
+        "activation": "float32",
+        "normalization": "L2",
+        "overflow": "error",
+        "prefix": "{\"document\":\"task: search result | text: \",\"query\":\"task: search query | text: \"}",
+        "preprocessing": "sdk-0.18.0-special-tokens-image70-text128-512-overflow-error",
+        "threads": "2"
+      },
+      "sha256": "e61d69931e4537bec140b87db051af96ebda9e605e52dda7dec313eb95c67e2e",
+      "embedding_space_id": "sha256:c979fed68455a9280a84f0eaa9d1727ff837aa273655f45654abb9262a54f0bc",
+      "dimension": 768,
+      "context_limit": 512,
+      "output_limit": 768
+    },
+    {
+      "role": "generation",
+      "id": "n0-qwen3-06b-cpu-sync-v1",
+      "settings": {
+        "sampler": "top_p_sampler,k=1,p=1,temperature=1,seed=0",
+        "template": "artifact embedded",
+        "thinking": "false",
+        "threads": "2"
+      },
+      "sha256": "ce1f4bf8e195b917506ece1bab75ac192880236ca87a814174eb0d42d2945691",
+      "embedding_space_id": null,
+      "dimension": null,
+      "context_limit": 512,
+      "output_limit": 32
+    }
+  ],
+  "fixtures": {
+    "revision": "n0-synchronous-smoke-v2-runner-1",
+    "manifest_sha256": "7b7b6a6b71812dfb891f72d7a899ba2a0701a004516aa32999e81f0d7dcc3dd2",
+    "origin": "repository-authored synthetic image and fixed text; manifests describe partial smoke only",
+    "cases": [
+      {
+        "id": "C01",
+        "fixture_id": "n0-synchronous-smoke-v2-runner-1",
+        "sha256": "7b7b6a6b71812dfb891f72d7a899ba2a0701a004516aa32999e81f0d7dcc3dd2",
+        "timeout_ms": 300000,
+        "tolerance": {},
+        "required_metrics": [],
+        "budgets": []
+      },
+      {
+        "id": "C02",
+        "fixture_id": "n0-synchronous-smoke-v2-runner-1",
+        "sha256": "7b7b6a6b71812dfb891f72d7a899ba2a0701a004516aa32999e81f0d7dcc3dd2",
+        "timeout_ms": 300000,
+        "tolerance": {},
+        "required_metrics": [],
+        "budgets": []
+      },
+      {
+        "id": "C03",
+        "fixture_id": "n0-synchronous-smoke-v2-runner-1",
+        "sha256": "7b7b6a6b71812dfb891f72d7a899ba2a0701a004516aa32999e81f0d7dcc3dd2",
+        "timeout_ms": 300000,
+        "tolerance": {
+          "repeat_cosine_min": 0.9999
+        },
+        "required_metrics": [],
+        "budgets": []
+      },
+      {
+        "id": "C04",
+        "fixture_id": "n0-synchronous-smoke-v2-runner-1",
+        "sha256": "7b7b6a6b71812dfb891f72d7a899ba2a0701a004516aa32999e81f0d7dcc3dd2",
+        "timeout_ms": 300000,
+        "tolerance": {},
+        "required_metrics": [],
+        "budgets": []
+      },
+      {
+        "id": "C05",
+        "fixture_id": "n0-synchronous-smoke-v2-runner-1",
+        "sha256": "7b7b6a6b71812dfb891f72d7a899ba2a0701a004516aa32999e81f0d7dcc3dd2",
+        "timeout_ms": 300000,
+        "tolerance": {},
+        "required_metrics": [],
+        "budgets": []
+      },
+      {
+        "id": "C06",
+        "fixture_id": "n0-synchronous-smoke-v2-runner-1",
+        "sha256": "7b7b6a6b71812dfb891f72d7a899ba2a0701a004516aa32999e81f0d7dcc3dd2",
+        "timeout_ms": 300000,
+        "tolerance": {},
+        "required_metrics": [],
+        "budgets": []
+      },
+      {
+        "id": "C07",
+        "fixture_id": "n0-synchronous-smoke-v2-runner-1",
+        "sha256": "7b7b6a6b71812dfb891f72d7a899ba2a0701a004516aa32999e81f0d7dcc3dd2",
+        "timeout_ms": 300000,
+        "tolerance": {},
+        "required_metrics": [],
+        "budgets": []
+      },
+      {
+        "id": "C08",
+        "fixture_id": "n0-synchronous-smoke-v2-runner-1",
+        "sha256": "7b7b6a6b71812dfb891f72d7a899ba2a0701a004516aa32999e81f0d7dcc3dd2",
+        "timeout_ms": 300000,
+        "tolerance": {},
+        "required_metrics": [],
+        "budgets": []
+      },
+      {
+        "id": "C09",
+        "fixture_id": "n0-synchronous-smoke-v2-runner-1",
+        "sha256": "7b7b6a6b71812dfb891f72d7a899ba2a0701a004516aa32999e81f0d7dcc3dd2",
+        "timeout_ms": 300000,
+        "tolerance": {},
+        "required_metrics": [],
+        "budgets": []
+      },
+      {
+        "id": "C10",
+        "fixture_id": "n0-synchronous-smoke-v2-runner-1",
+        "sha256": "7b7b6a6b71812dfb891f72d7a899ba2a0701a004516aa32999e81f0d7dcc3dd2",
+        "timeout_ms": 300000,
+        "tolerance": {},
+        "required_metrics": [],
+        "budgets": []
+      }
+    ]
+  },
+  "capabilities": {
+    "declared": {
+      "load": {
+        "status": "supported",
+        "basis": "current CPU synchronous bridge and pinned SDK; see build source hashes",
+        "case_ids": []
+      },
+      "unload": {
+        "status": "supported",
+        "basis": "current CPU synchronous bridge and pinned SDK; see build source hashes",
+        "case_ids": []
+      },
+      "embed_text": {
+        "status": "supported",
+        "basis": "current CPU synchronous bridge and pinned SDK; see build source hashes",
+        "case_ids": []
+      },
+      "embed_image": {
+        "status": "supported",
+        "basis": "current CPU synchronous bridge and pinned SDK; see build source hashes",
+        "case_ids": []
+      },
+      "generate": {
+        "status": "supported",
+        "basis": "current CPU synchronous bridge and pinned SDK; see build source hashes",
+        "case_ids": []
+      },
+      "stream_tokens": {
+        "status": "unsupported",
+        "basis": "current CPU synchronous bridge and pinned SDK; see build source hashes",
+        "case_ids": []
+      },
+      "cancel": {
+        "status": "unsupported",
+        "basis": "current CPU synchronous bridge and pinned SDK; see build source hashes",
+        "case_ids": []
+      },
+      "deadline": {
+        "status": "unsupported",
+        "basis": "current CPU synchronous bridge and pinned SDK; see build source hashes",
+        "case_ids": []
+      },
+      "embed_audio": {
+        "status": "unsupported",
+        "basis": "current CPU synchronous bridge and pinned SDK; see build source hashes",
+        "case_ids": []
+      },
+      "embed_video": {
+        "status": "unsupported",
+        "basis": "current CPU synchronous bridge and pinned SDK; see build source hashes",
+        "case_ids": []
+      }
+    },
+    "observed": {
+      "load": {
+        "status": "unverified",
+        "basis": "smoke substeps do not establish complete C01-C10 capability evidence",
+        "case_ids": []
+      },
+      "unload": {
+        "status": "unverified",
+        "basis": "smoke substeps do not establish complete C01-C10 capability evidence",
+        "case_ids": []
+      },
+      "embed_text": {
+        "status": "unverified",
+        "basis": "smoke substeps do not establish complete C01-C10 capability evidence",
+        "case_ids": []
+      },
+      "embed_image": {
+        "status": "unverified",
+        "basis": "smoke substeps do not establish complete C01-C10 capability evidence",
+        "case_ids": []
+      },
+      "generate": {
+        "status": "unverified",
+        "basis": "smoke substeps do not establish complete C01-C10 capability evidence",
+        "case_ids": []
+      },
+      "stream_tokens": {
+        "status": "unverified",
+        "basis": "smoke substeps do not establish complete C01-C10 capability evidence",
+        "case_ids": []
+      },
+      "cancel": {
+        "status": "unverified",
+        "basis": "smoke substeps do not establish complete C01-C10 capability evidence",
+        "case_ids": []
+      },
+      "deadline": {
+        "status": "unverified",
+        "basis": "smoke substeps do not establish complete C01-C10 capability evidence",
+        "case_ids": []
+      },
+      "embed_audio": {
+        "status": "unverified",
+        "basis": "smoke substeps do not establish complete C01-C10 capability evidence",
+        "case_ids": []
+      },
+      "embed_video": {
+        "status": "unverified",
+        "basis": "smoke substeps do not establish complete C01-C10 capability evidence",
+        "case_ids": []
+      }
+    },
+    "dimensions": [
+      768
+    ],
+    "context_limit": 512,
+    "input_limit": 512,
+    "output_limit": 32,
+    "backends": [
+      "cpu"
+    ],
+    "thread_policy": "thread-confined synchronous",
+    "unsupported_operation_error": "Unavailable or explicit unsupported native error"
+  },
+  "protocol": {
+    "mode": "cold_process",
+    "warmup_count": 0,
+    "repetitions": 1,
+    "cache_settings": "caller-provided SDK cache; contents unknown; embedding reloads occur within the same process",
+    "page_cache_state": "unknown",
+    "concurrency": 1,
+    "metrics_revision": "n0-sequential-rss-v2-1"
+  },
+  "cases": [
+    {
+      "id": "C01",
+      "required": true,
+      "status": "blocked",
+      "reason": "partial synchronous smoke; full case requirements remain unverified",
+      "error_code": null,
+      "evidence": [],
+      "attempts": [
+        {
+          "attempt_id": "C01-replacement-0-Embedding-embedding",
+          "status": "passed",
+          "warmup": false,
+          "reason": null,
+          "metrics": {
+            "verify_ms": {
+              "value": 3174.824584,
+              "reason": null,
+              "unit": "ms",
+              "scope": "sequential fixed artifact verification",
+              "tool": "std::time::Instant"
+            }
+          },
+          "quality": "partial synchronous smoke operation",
+          "terminal_count": null,
+          "sdk_stopped": null
+        }
+      ]
+    },
+    {
+      "id": "C02",
+      "required": true,
+      "status": "blocked",
+      "reason": "partial synchronous smoke; full case requirements remain unverified",
+      "error_code": null,
+      "evidence": [],
+      "attempts": [
+        {
+          "attempt_id": "C02-replacement-0-Embedding-embedding",
+          "status": "passed",
+          "warmup": false,
+          "reason": null,
+          "metrics": {
+            "load_and_reverify_ms": {
+              "value": 3481.712625,
+              "reason": null,
+              "unit": "ms",
+              "scope": "sequential native load including mandatory artifact re-verification",
+              "tool": "std::time::Instant"
+            },
+            "load_ms": {
+              "value": 496.90079199999997,
+              "reason": null,
+              "unit": "ms",
+              "scope": "C ABI open entry to return, including SDK model creation; excludes Rust verification and preparation",
+              "tool": "std::time::Instant"
+            },
+            "load_prepare_ms": {
+              "value": 0.082125,
+              "reason": null,
+              "unit": "ms",
+              "scope": "Rust cache directory preparation, canonicalization and C string conversion",
+              "tool": "std::time::Instant"
+            },
+            "reverify_ms": {
+              "value": 2984.726084,
+              "reason": null,
+              "unit": "ms",
+              "scope": "mandatory pre-load path/size/SHA-256 re-verification",
+              "tool": "std::time::Instant"
+            },
+            "unload_ms": {
+              "value": 96.444167,
+              "reason": null,
+              "unit": "ms",
+              "scope": "sequential handle destruction before next admission",
+              "tool": "std::time::Instant"
+            }
+          },
+          "quality": "partial synchronous smoke operation",
+          "terminal_count": null,
+          "sdk_stopped": null
+        }
+      ]
+    },
+    {
+      "id": "C03",
+      "required": true,
+      "status": "blocked",
+      "reason": "partial synchronous smoke; full case requirements remain unverified",
+      "error_code": null,
+      "evidence": [],
+      "attempts": [
+        {
+          "attempt_id": "C03-replacement-0-Embedding-embedding-query",
+          "status": "passed",
+          "warmup": false,
+          "reason": null,
+          "metrics": {
+            "query_embed_ms": {
+              "value": 509.38195799999994,
+              "reason": null,
+              "unit": "ms",
+              "scope": "one synthetic text query including preprocessing",
+              "tool": "std::time::Instant"
+            }
+          },
+          "quality": "partial synchronous smoke operation",
+          "terminal_count": null,
+          "sdk_stopped": null
+        },
+        {
+          "attempt_id": "C03-replacement-0-Embedding-embedding-positive",
+          "status": "passed",
+          "warmup": false,
+          "reason": null,
+          "metrics": {
+            "positive_document_embed_ms": {
+              "value": 108.861666,
+              "reason": null,
+              "unit": "ms",
+              "scope": "one synthetic positive document including preprocessing",
+              "tool": "std::time::Instant"
+            }
+          },
+          "quality": "partial synchronous smoke operation",
+          "terminal_count": null,
+          "sdk_stopped": null
+        },
+        {
+          "attempt_id": "C03-replacement-0-Embedding-embedding-negative",
+          "status": "passed",
+          "warmup": false,
+          "reason": null,
+          "metrics": {
+            "negative_document_embed_ms": {
+              "value": 107.506584,
+              "reason": null,
+              "unit": "ms",
+              "scope": "one synthetic negative document including preprocessing",
+              "tool": "std::time::Instant"
+            }
+          },
+          "quality": "partial synchronous smoke operation",
+          "terminal_count": null,
+          "sdk_stopped": null
+        },
+        {
+          "attempt_id": "C03-replacement-0-Embedding-embedding-image",
+          "status": "passed",
+          "warmup": false,
+          "reason": null,
+          "metrics": {
+            "image_embed_ms": {
+              "value": 3134.222458,
+              "reason": null,
+              "unit": "ms",
+              "scope": "one synthetic 64x64 PNG; SDK decode, resize and embedding",
+              "tool": "std::time::Instant"
+            }
+          },
+          "quality": "partial synchronous smoke operation",
+          "terminal_count": null,
+          "sdk_stopped": null
+        },
+        {
+          "attempt_id": "C03-replacement-0-Embedding-embedding-repeat",
+          "status": "passed",
+          "warmup": false,
+          "reason": null,
+          "metrics": {
+            "repeat_query_embed_ms": {
+              "value": 214.56212499999998,
+              "reason": null,
+              "unit": "ms",
+              "scope": "one repeated synthetic query including preprocessing",
+              "tool": "std::time::Instant"
+            }
+          },
+          "quality": "partial synchronous smoke operation",
+          "terminal_count": null,
+          "sdk_stopped": null
+        }
+      ]
+    },
+    {
+      "id": "C04",
+      "required": true,
+      "status": "not_run",
+      "reason": "not exercised by this smoke probe",
+      "error_code": null,
+      "evidence": [],
+      "attempts": []
+    },
+    {
+      "id": "C05",
+      "required": true,
+      "status": "not_run",
+      "reason": "not exercised by this smoke probe",
+      "error_code": null,
+      "evidence": [],
+      "attempts": []
+    },
+    {
+      "id": "C06",
+      "required": true,
+      "status": "not_run",
+      "reason": "not exercised by this smoke probe",
+      "error_code": null,
+      "evidence": [],
+      "attempts": []
+    },
+    {
+      "id": "C07",
+      "required": true,
+      "status": "not_run",
+      "reason": "not exercised by this smoke probe",
+      "error_code": null,
+      "evidence": [],
+      "attempts": []
+    },
+    {
+      "id": "C08",
+      "required": true,
+      "status": "not_run",
+      "reason": "not exercised by this smoke probe",
+      "error_code": null,
+      "evidence": [],
+      "attempts": []
+    },
+    {
+      "id": "C09",
+      "required": true,
+      "status": "blocked",
+      "reason": "partial synchronous smoke; full case requirements remain unverified",
+      "error_code": null,
+      "evidence": [],
+      "attempts": [
+        {
+          "attempt_id": "C09-replacement-0-Embedding-replacement",
+          "status": "passed",
+          "warmup": false,
+          "memory": {
+            "process_id": 39772,
+            "sampling_interval_ms": 10,
+            "sample_limit": 60000,
+            "samples": [
+              {
+                "elapsed_ms": 0.003458,
+                "value": 16121856,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 12.533582999999998,
+                "value": 16138240,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 25.050625,
+                "value": 16138240,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 37.5735,
+                "value": 16138240,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 47.91975,
+                "value": 16138240,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 58.806916,
+                "value": 16138240,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 71.327541,
+                "value": 16138240,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 83.85854099999999,
+                "value": 16138240,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 96.498041,
+                "value": 16138240,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 109.058875,
+                "value": 16138240,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 121.65691600000001,
+                "value": 16138240,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 133.24504100000001,
+                "value": 16138240,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 145.180583,
+                "value": 16138240,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 157.702291,
+                "value": 16138240,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 167.98325,
+                "value": 16138240,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 180.554208,
+                "value": 16138240,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 192.6225,
+                "value": 16138240,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 204.414416,
+                "value": 16138240,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 216.946916,
+                "value": 16138240,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 229.47679100000002,
+                "value": 16138240,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 241.999458,
+                "value": 16138240,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 254.46733300000002,
+                "value": 16138240,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 266.99612499999995,
+                "value": 16138240,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 279.51579100000004,
+                "value": 16138240,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 292.06104100000005,
+                "value": 16138240,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 304.637041,
+                "value": 16138240,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 317.187708,
+                "value": 16138240,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 329.354916,
+                "value": 16138240,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 339.4935,
+                "value": 16138240,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 352.123916,
+                "value": 16138240,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 364.72816600000004,
+                "value": 16138240,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 376.14933299999996,
+                "value": 16138240,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 388.669625,
+                "value": 16138240,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 398.816583,
+                "value": 16138240,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 411.343625,
+                "value": 16138240,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 421.402375,
+                "value": 16138240,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 433.93937500000004,
+                "value": 16138240,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 444.234333,
+                "value": 16138240,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 456.775875,
+                "value": 16138240,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 467.117708,
+                "value": 16138240,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 479.638833,
+                "value": 16138240,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 492.17145800000003,
+                "value": 16138240,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 502.599791,
+                "value": 16138240,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 515.07875,
+                "value": 16138240,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 527.634916,
+                "value": 16138240,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 539.160083,
+                "value": 16138240,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 551.689333,
+                "value": 16138240,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 562.22975,
+                "value": 16138240,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 574.4325,
+                "value": 15826944,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 586.6262909999999,
+                "value": 15761408,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 598.045625,
+                "value": 15106048,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 610.580833,
+                "value": 12828672,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 623.13025,
+                "value": 12828672,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 635.656166,
+                "value": 12828672,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 648.173625,
+                "value": 12828672,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 660.7102500000001,
+                "value": 12828672,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 675.898958,
+                "value": 12828672,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 730.783625,
+                "value": 12828672,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 745.004583,
+                "value": 12828672,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 757.542916,
+                "value": 12828672,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 767.616833,
+                "value": 12828672,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 787.716166,
+                "value": 12828672,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 798.625541,
+                "value": 12828672,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 811.1711660000001,
+                "value": 12828672,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 823.7022910000001,
+                "value": 12828672,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 834.731041,
+                "value": 12861440,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 845.628333,
+                "value": 12861440,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 858.1437910000001,
+                "value": 12861440,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 870.664208,
+                "value": 12861440,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 883.228333,
+                "value": 12861440,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 893.4199160000001,
+                "value": 12861440,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 904.764,
+                "value": 12861440,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 917.708458,
+                "value": 12861440,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 928.68525,
+                "value": 12861440,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 941.276708,
+                "value": 12861440,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 953.391291,
+                "value": 12861440,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 965.910416,
+                "value": 12861440,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 978.435375,
+                "value": 12861440,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 990.650125,
+                "value": 12861440,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 1000.8863750000002,
+                "value": 12845056,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 1013.2384999999999,
+                "value": 12845056,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 1025.790041,
+                "value": 12845056,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 1038.339125,
+                "value": 12845056,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 1050.903458,
+                "value": 12845056,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 1063.4407910000002,
+                "value": 12845056,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 1076.263208,
+                "value": 12845056,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 1087.6520409999998,
+                "value": 12845056,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 1100.177666,
+                "value": 12845056,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 1112.1624160000001,
+                "value": 12845056,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 1123.286625,
+                "value": 12845056,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 1135.848958,
+                "value": 12845056,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 1147.977708,
+                "value": 12845056,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 1160.2941250000001,
+                "value": 12845056,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 1172.811875,
+                "value": 12845056,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 1184.633208,
+                "value": 12845056,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 1197.157083,
+                "value": 12845056,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 1209.71125,
+                "value": 12845056,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 1222.494083,
+                "value": 12845056,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 1234.7932079999998,
+                "value": 12845056,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 1245.904583,
+                "value": 12845056,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 1258.4425,
+                "value": 12845056,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 1269.6936249999999,
+                "value": 12845056,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 1282.233416,
+                "value": 12845056,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 1293.442333,
+                "value": 12795904,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 1306.006958,
+                "value": 12795904,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 1318.544333,
+                "value": 12779520,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 1329.1695,
+                "value": 12779520,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 1341.686958,
+                "value": 12779520,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 1354.1998330000001,
+                "value": 12779520,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 1366.718916,
+                "value": 12779520,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 1379.2336659999999,
+                "value": 12779520,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 1390.057041,
+                "value": 12779520,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 1401.386958,
+                "value": 12779520,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 1413.589041,
+                "value": 12746752,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 1425.794,
+                "value": 12746752,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 1435.985208,
+                "value": 12746752,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 1448.511625,
+                "value": 12746752,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 1461.032791,
+                "value": 12746752,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 1473.543708,
+                "value": 12746752,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 1484.622625,
+                "value": 12746752,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 1497.1837500000001,
+                "value": 12746752,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 1509.17525,
+                "value": 12746752,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 1520.042833,
+                "value": 12746752,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 1532.603875,
+                "value": 12746752,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 1544.454833,
+                "value": 12746752,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 1556.100166,
+                "value": 12746752,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 1568.020333,
+                "value": 12746752,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 1580.543583,
+                "value": 12746752,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 1593.090375,
+                "value": 12746752,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 1605.6729579999999,
+                "value": 12779520,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 1617.9662079999998,
+                "value": 12779520,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 1628.757833,
+                "value": 12779520,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 1641.2711660000002,
+                "value": 12779520,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 1653.785416,
+                "value": 12779520,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 1666.313,
+                "value": 12779520,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 1676.483666,
+                "value": 12779520,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 1688.9975000000002,
+                "value": 12779520,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 1701.29175,
+                "value": 12779520,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 1713.823875,
+                "value": 12779520,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 1724.8885,
+                "value": 12779520,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 1737.428625,
+                "value": 12779520,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 1749.950916,
+                "value": 12779520,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 1762.502666,
+                "value": 12779520,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 1773.315583,
+                "value": 12779520,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 1784.62,
+                "value": 12779520,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 1797.14275,
+                "value": 12779520,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 1809.6950000000002,
+                "value": 12779520,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 1821.0241250000001,
+                "value": 12779520,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 1833.536708,
+                "value": 12779520,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 1845.405708,
+                "value": 12779520,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 1856.794458,
+                "value": 12779520,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 1869.334791,
+                "value": 12779520,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 1881.864,
+                "value": 12779520,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 1893.976291,
+                "value": 12779520,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 1905.301541,
+                "value": 12779520,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 1916.94375,
+                "value": 12779520,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 1929.4624580000002,
+                "value": 12779520,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 1942.032041,
+                "value": 12779520,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 1954.580791,
+                "value": 12779520,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 1965.6635410000001,
+                "value": 12779520,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 1975.790125,
+                "value": 12779520,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 1988.309291,
+                "value": 12779520,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 2000.8326250000002,
+                "value": 12779520,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 2013.365333,
+                "value": 12779520,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 2025.945208,
+                "value": 12779520,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 2037.1458750000002,
+                "value": 12779520,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 2049.667791,
+                "value": 12779520,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 2061.4199160000003,
+                "value": 12779520,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 2073.936416,
+                "value": 12779520,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 2084.668291,
+                "value": 12779520,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 2095.8015410000003,
+                "value": 12779520,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 2107.234291,
+                "value": 12779520,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 2117.6020000000003,
+                "value": 12779520,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 2129.634166,
+                "value": 12779520,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 2141.1155000000003,
+                "value": 12779520,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 2153.540833,
+                "value": 12779520,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 2166.0615829999997,
+                "value": 12779520,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 2178.416875,
+                "value": 12779520,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 2188.542875,
+                "value": 12779520,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 2201.0724999999998,
+                "value": 12779520,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 2213.594,
+                "value": 12779520,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 2225.971333,
+                "value": 12779520,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 2237.146041,
+                "value": 12779520,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 2249.659791,
+                "value": 12746752,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 2262.184333,
+                "value": 12746752,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 2274.714041,
+                "value": 12746752,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 2287.2342909999998,
+                "value": 12746752,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 2298.665875,
+                "value": 12746752,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 2309.127916,
+                "value": 12746752,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 2321.6588749999996,
+                "value": 12746752,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 2334.2091250000003,
+                "value": 12746752,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 2346.744791,
+                "value": 12746752,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 2358.641833,
+                "value": 12746752,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 2368.954125,
+                "value": 12746752,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 2381.4934160000003,
+                "value": 12746752,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 2392.447375,
+                "value": 12746752,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 2404.9890830000004,
+                "value": 12746752,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 2417.520291,
+                "value": 12746752,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 2430.043291,
+                "value": 12746752,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 2442.568625,
+                "value": 12746752,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 2455.0860000000002,
+                "value": 12746752,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 2466.907666,
+                "value": 12746752,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 2479.437625,
+                "value": 12746752,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 2491.950458,
+                "value": 12746752,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 2504.472291,
+                "value": 12746752,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 2516.9666660000003,
+                "value": 12746752,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 2527.115875,
+                "value": 12746752,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 2539.631625,
+                "value": 12746752,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 2551.357125,
+                "value": 12746752,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 2563.740833,
+                "value": 12746752,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 2575.796416,
+                "value": 12746752,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 2585.999041,
+                "value": 12746752,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 2597.139791,
+                "value": 12746752,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 2609.0973750000003,
+                "value": 12746752,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 2621.512958,
+                "value": 12746752,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 2634.039625,
+                "value": 12746752,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 2645.4328330000003,
+                "value": 12746752,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 2655.885416,
+                "value": 12746752,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 2667.9527080000003,
+                "value": 12746752,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 2680.4803330000004,
+                "value": 12746752,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 2693.0271660000003,
+                "value": 12746752,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 2705.5462079999998,
+                "value": 12746752,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 2717.949416,
+                "value": 12746752,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 2730.4992079999997,
+                "value": 12746752,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 2743.0666659999997,
+                "value": 12746752,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 2755.605375,
+                "value": 12746752,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 2767.938958,
+                "value": 12746752,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 2779.4585,
+                "value": 12746752,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 2792.0137499999996,
+                "value": 12730368,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 2802.289,
+                "value": 12730368,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 2814.8122080000003,
+                "value": 12730368,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 2825.797416,
+                "value": 12730368,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 2837.232375,
+                "value": 12517376,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 2847.8332910000004,
+                "value": 12517376,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 2858.198708,
+                "value": 12451840,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 2870.75775,
+                "value": 12451840,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 2883.288375,
+                "value": 12451840,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 2895.809416,
+                "value": 12451840,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 2907.529083,
+                "value": 12451840,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 2917.957833,
+                "value": 12451840,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 2930.5115,
+                "value": 12451840,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 2943.060916,
+                "value": 12451840,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 2955.5895410000003,
+                "value": 12451840,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 2967.951958,
+                "value": 12451840,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 2980.4647910000003,
+                "value": 12451840,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 2992.993708,
+                "value": 12451840,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 3005.359708,
+                "value": 12468224,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 3017.878,
+                "value": 12468224,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 3030.29525,
+                "value": 12468224,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 3042.844166,
+                "value": 12468224,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 3055.365333,
+                "value": 12468224,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 3067.973708,
+                "value": 12484608,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 3080.505291,
+                "value": 12484608,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 3093.1541660000003,
+                "value": 12484608,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 3103.765375,
+                "value": 12484608,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 3114.507583,
+                "value": 12484608,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 3125.784875,
+                "value": 12484608,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 3136.661,
+                "value": 12664832,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 3149.214291,
+                "value": 12664832,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 3161.729833,
+                "value": 12664832,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 3173.402916,
+                "value": 12664832,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 3185.918875,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 3198.442333,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 3210.9853749999997,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 3222.414625,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 3234.650541,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 3245.39225,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 3257.91425,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 3270.4349580000003,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 3282.9532910000003,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 3295.594458,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 3308.124083,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 3320.646291,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 3331.4217909999998,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 3341.513,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 3354.032708,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 3366.570916,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 3378.702375,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 3391.2334579999997,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 3403.799666,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 3416.3145830000003,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 3428.93275,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 3441.450375,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 3454.001583,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 3466.519916,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 3479.100375,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 3491.623833,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 3502.393375,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 3513.4076250000003,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 3526.4820409999998,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 3539.0694160000003,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 3551.583875,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 3564.1290830000003,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 3576.727208,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 3589.252541,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 3601.787083,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 3614.318833,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 3624.878083,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 3637.1765,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 3649.700375,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 3662.038958,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 3674.588125,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 3686.9196660000002,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 3699.447208,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 3711.959458,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 3724.4725829999998,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 3734.6134580000003,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 3745.3624579999996,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 3756.024208,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 3767.695041,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 3780.282583,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 3794.767125,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 3807.313375,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 3817.938583,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 3830.487916,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 3842.437041,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 3854.974291,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 3866.87775,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 3878.890583,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 3890.291,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 3901.255166,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 3913.841791,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 3926.313541,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 3937.915375,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 3950.442208,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 3962.9605410000004,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 3975.303125,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 3987.695375,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 4000.232916,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 4012.0538750000005,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 4022.9499579999997,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 4034.8454159999997,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 4047.382666,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 4059.0948750000002,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 4069.16425,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 4081.684416,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 4094.2052909999998,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 4106.725333,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 4119.279958,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 4131.795208,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 4143.825125,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 4156.3381660000005,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 4168.895375,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 4180.851833000001,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 4191.915125,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 4204.452791,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 4217.051375,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 4228.744166,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 4239.919583,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 4251.2827910000005,
+                "value": 12894208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 4261.949083,
+                "value": 12861440,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 4272.108208,
+                "value": 12681216,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 4282.586791,
+                "value": 10993664,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 4292.652791,
+                "value": 8568832,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 4303.178083,
+                "value": 8503296,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 4315.7225,
+                "value": 5537792,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 4328.283333,
+                "value": 5537792,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 4340.801916,
+                "value": 5537792,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 4351.256458,
+                "value": 5537792,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 4361.780041,
+                "value": 5537792,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 4373.430416,
+                "value": 5537792,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 4385.970333,
+                "value": 5537792,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 4397.115583,
+                "value": 5537792,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 4409.631541,
+                "value": 5537792,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 4422.145208,
+                "value": 5537792,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 4434.575416000001,
+                "value": 5537792,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 4447.097541,
+                "value": 5537792,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 4459.694415999999,
+                "value": 5537792,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 4472.260582999999,
+                "value": 5537792,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 4484.784041,
+                "value": 5537792,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 4497.303625,
+                "value": 5537792,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 4509.144541,
+                "value": 5537792,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 4521.662166,
+                "value": 5537792,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 4533.347875,
+                "value": 5537792,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 4543.431791,
+                "value": 5537792,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 4555.9445,
+                "value": 5537792,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 4566.887458,
+                "value": 5537792,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 4578.715625,
+                "value": 5537792,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 4591.271,
+                "value": 5537792,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 4603.8175,
+                "value": 5537792,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 4616.380083,
+                "value": 5537792,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 4628.922916,
+                "value": 5537792,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 4641.469666,
+                "value": 5537792,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 4654.000832999999,
+                "value": 5537792,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 4666.540875,
+                "value": 5537792,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 4679.0865,
+                "value": 5537792,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 4689.146458,
+                "value": 5537792,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 4699.681415999999,
+                "value": 5537792,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 4709.8935409999995,
+                "value": 5537792,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 4719.978833,
+                "value": 5537792,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 4730.8528750000005,
+                "value": 5537792,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 4743.380791,
+                "value": 5537792,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 4755.900125,
+                "value": 5537792,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 4767.942958,
+                "value": 5537792,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 4780.462458,
+                "value": 5537792,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 4792.446500000001,
+                "value": 5439488,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 4804.965916,
+                "value": 5439488,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 4816.861416,
+                "value": 5439488,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 4827.897416,
+                "value": 5439488,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 4840.410207999999,
+                "value": 5390336,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 4852.242833,
+                "value": 5390336,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 4864.784874999999,
+                "value": 5390336,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 4877.313166000001,
+                "value": 5390336,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 4889.828208,
+                "value": 5390336,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 4902.226541,
+                "value": 5390336,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 4914.778666,
+                "value": 5390336,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 4927.317290999999,
+                "value": 5390336,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 4939.841458,
+                "value": 5390336,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 4952.547166,
+                "value": 5390336,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 4964.105333,
+                "value": 5390336,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 4976.3760409999995,
+                "value": 5390336,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 4988.9276660000005,
+                "value": 5390336,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 5001.232790999999,
+                "value": 5390336,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 5013.784583,
+                "value": 5390336,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 5025.769625,
+                "value": 5390336,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 5038.294291,
+                "value": 5390336,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 5048.70125,
+                "value": 5390336,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 5061.223541,
+                "value": 5390336,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 5073.738416,
+                "value": 5390336,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 5084.572125000001,
+                "value": 5390336,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 5095.257666,
+                "value": 5390336,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 5107.774625,
+                "value": 5390336,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 5120.288791,
+                "value": 5390336,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 5132.83475,
+                "value": 5390336,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 5145.3871659999995,
+                "value": 5373952,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 5156.210625,
+                "value": 5373952,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 5168.733958,
+                "value": 5373952,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 5180.374875,
+                "value": 5373952,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 5192.429708,
+                "value": 5373952,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 5205.002791,
+                "value": 5373952,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 5216.980625,
+                "value": 5373952,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 5227.789666,
+                "value": 5373952,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 5239.2032500000005,
+                "value": 5373952,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 5250.179666,
+                "value": 5373952,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 5262.711708000001,
+                "value": 5373952,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 5275.170708,
+                "value": 5373952,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 5287.6905,
+                "value": 5373952,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 5300.221750000001,
+                "value": 5373952,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 5312.750291,
+                "value": 5373952,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 5325.2684580000005,
+                "value": 5373952,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 5337.733791,
+                "value": 5373952,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 5348.130791,
+                "value": 5373952,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 5360.679916,
+                "value": 5373952,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 5372.467291,
+                "value": 5373952,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 5385.053166,
+                "value": 5373952,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 5397.586541,
+                "value": 5373952,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 5410.110541,
+                "value": 5373952,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 5422.623875,
+                "value": 5373952,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 5434.620166000001,
+                "value": 5373952,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 5447.150416,
+                "value": 5373952,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 5459.674208,
+                "value": 5373952,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 5472.193875,
+                "value": 5373952,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 5484.590125000001,
+                "value": 5373952,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 5497.113958,
+                "value": 5373952,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 5507.6535,
+                "value": 5373952,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 5520.167791000001,
+                "value": 5373952,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 5532.7245,
+                "value": 5373952,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 5543.035541,
+                "value": 5373952,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 5555.376916,
+                "value": 5373952,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 5567.960875,
+                "value": 5373952,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 5580.517125,
+                "value": 5373952,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 5593.061458,
+                "value": 5373952,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 5605.621916,
+                "value": 5373952,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 5618.153833,
+                "value": 5373952,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 5630.720625,
+                "value": 5373952,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 5642.437,
+                "value": 5373952,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 5654.953166,
+                "value": 5373952,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 5667.523416,
+                "value": 5373952,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 5680.05075,
+                "value": 5357568,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 5691.55575,
+                "value": 5357568,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 5702.232041,
+                "value": 5357568,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 5714.761375,
+                "value": 5357568,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 5725.795875,
+                "value": 5357568,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 5737.975375,
+                "value": 5357568,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 5750.532999999999,
+                "value": 5357568,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 5763.064082999999,
+                "value": 5357568,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 5775.324291000001,
+                "value": 5357568,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 5787.868833,
+                "value": 5357568,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 5800.436833,
+                "value": 5357568,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 5812.954666,
+                "value": 5357568,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 5825.5075,
+                "value": 5357568,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 5838.037875,
+                "value": 5357568,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 5850.154625,
+                "value": 5357568,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 5861.996666,
+                "value": 5357568,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 5874.52025,
+                "value": 5357568,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 5887.046082999999,
+                "value": 5357568,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 5898.22325,
+                "value": 5357568,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 5910.776166,
+                "value": 5357568,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 5923.28525,
+                "value": 5357568,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 5935.548291,
+                "value": 5357568,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 5946.479,
+                "value": 5357568,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 5959.05375,
+                "value": 5357568,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 5971.568249999999,
+                "value": 5357568,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 5983.483958,
+                "value": 5357568,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 5995.578125,
+                "value": 5357568,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 6008.112958,
+                "value": 5357568,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 6019.402875,
+                "value": 5357568,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 6031.930583,
+                "value": 5357568,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 6044.447875000001,
+                "value": 5357568,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 6057.008833,
+                "value": 5357568,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 6069.125083,
+                "value": 5357568,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 6081.452416,
+                "value": 5357568,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 6093.968708,
+                "value": 5357568,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 6106.483958,
+                "value": 5357568,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 6119.006708,
+                "value": 5357568,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 6131.554208,
+                "value": 5357568,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 6144.082,
+                "value": 5357568,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 6156.622332999999,
+                "value": 5357568,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 6167.572916,
+                "value": 7094272,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 6180.09875,
+                "value": 8552448,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 6192.614500000001,
+                "value": 17317888,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 6205.131708,
+                "value": 28835840,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 6217.644958,
+                "value": 48562176,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 6230.180125000001,
+                "value": 54165504,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 6242.740458,
+                "value": 55541760,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 6254.5675,
+                "value": 56852480,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 6266.811125,
+                "value": 58146816,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 6279.327916,
+                "value": 60194816,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 6290.958790999999,
+                "value": 61751296,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 6301.215791,
+                "value": 63275008,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 6311.983125000001,
+                "value": 64110592,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 6324.497166,
+                "value": 65470464,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 6335.540041,
+                "value": 66748416,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 6346.444708,
+                "value": 67846144,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 6358.959125,
+                "value": 69697536,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 6371.4736250000005,
+                "value": 72105984,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 6383.487583,
+                "value": 73744384,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 6396.013875000001,
+                "value": 75153408,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 6408.537875,
+                "value": 76939264,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 6420.2152080000005,
+                "value": 78659584,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 6432.00725,
+                "value": 80166912,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 6442.435291,
+                "value": 82149376,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 6453.156291,
+                "value": 85835776,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 6463.816125,
+                "value": 94011392,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 6476.333208,
+                "value": 96043008,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 6487.691708,
+                "value": 97304576,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 6500.136416,
+                "value": 98648064,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 6512.6606249999995,
+                "value": 99876864,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 6525.196916,
+                "value": 100777984,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 6536.493541000001,
+                "value": 103137280,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 6549.022041,
+                "value": 115277824,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 6561.534708,
+                "value": 116195328,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 6574.04625,
+                "value": 120422400,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 6584.538583,
+                "value": 122798080,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 6597.063166,
+                "value": 123977728,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 6609.576416000001,
+                "value": 174358528,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 6621.859083,
+                "value": 190513152,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 6634.401375,
+                "value": 193658880,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 6644.705166,
+                "value": 196853760,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 6657.224915999999,
+                "value": 201015296,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 6667.637625,
+                "value": 202604544,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 6680.162,
+                "value": 224231424,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 6691.133625,
+                "value": 227360768,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 6701.424916,
+                "value": 232210432,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 6711.972958,
+                "value": 237355008,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 6724.487333,
+                "value": 240566272,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 6735.62825,
+                "value": 243023872,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 6748.157583,
+                "value": 246005760,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 6760.725041,
+                "value": 248168448,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 6771.657249999999,
+                "value": 250773504,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 6783.8243330000005,
+                "value": 252788736,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 6796.34275,
+                "value": 255754240,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 6808.620041,
+                "value": 258473984,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 6820.719791,
+                "value": 259244032,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 6833.244125,
+                "value": 255393792,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 6845.54025,
+                "value": 255885312,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 6855.654083,
+                "value": 256147456,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 6868.169833,
+                "value": 256557056,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 6879.761416,
+                "value": 257032192,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 6891.948083,
+                "value": 253362176,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 6904.496166000001,
+                "value": 253886464,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 6917.019125000001,
+                "value": 254230528,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 6929.558583,
+                "value": 254656512,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 6941.961832999999,
+                "value": 257146880,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 6952.313583,
+                "value": 259293184,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 6964.834541,
+                "value": 262078464,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 6975.776707999999,
+                "value": 264732672,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 6988.291875,
+                "value": 266928128,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 7000.13075,
+                "value": 264552448,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 7012.649166,
+                "value": 267272192,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 7025.1212909999995,
+                "value": 269893632,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 7037.634958,
+                "value": 272613376,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 7049.219541,
+                "value": 274808832,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 7061.742166,
+                "value": 273547264,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 7073.087458,
+                "value": 274595840,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 7083.486625,
+                "value": 276758528,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 7096.003291,
+                "value": 278560768,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 7108.5810409999995,
+                "value": 280297472,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 7120.602208,
+                "value": 282427392,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 7133.122125,
+                "value": 283869184,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 7145.68325,
+                "value": 286015488,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 7158.209541,
+                "value": 286048256,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 7170.760291,
+                "value": 284459008,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 7183.326291,
+                "value": 284459008,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 7194.063291,
+                "value": 282378240,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 7206.587082999999,
+                "value": 273006592,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 7217.845583,
+                "value": 273006592,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 7230.408958,
+                "value": 273006592,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 7242.948915999999,
+                "value": 273006592,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 7254.167541,
+                "value": 273006592,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 7266.698125,
+                "value": 273006592,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 7279.228708,
+                "value": 273268736,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 7291.774083,
+                "value": 273268736,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 7304.308375,
+                "value": 273268736,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 7316.825374999999,
+                "value": 273268736,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 7329.359958,
+                "value": 273268736,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 7341.8060829999995,
+                "value": 266223616,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 7354.3748749999995,
+                "value": 265666560,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 7366.912416,
+                "value": 263061504,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 7377.352333,
+                "value": 256196608,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 7387.4551249999995,
+                "value": 262356992,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 7400.013916,
+                "value": 302841856,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 7411.669583,
+                "value": 296501248,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 7424.18675,
+                "value": 312033280,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 7434.62325,
+                "value": 346505216,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 7445.186833,
+                "value": 367886336,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 7455.928083,
+                "value": 376766464,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 7466.926166,
+                "value": 380960768,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 7477.298416,
+                "value": 386072576,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 7487.492541,
+                "value": 390381568,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 7500.091541,
+                "value": 390381568,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 7512.661041,
+                "value": 390381568,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 7525.192916,
+                "value": 390545408,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 7537.709583,
+                "value": 396066816,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 7549.603958,
+                "value": 401653760,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 7561.9827080000005,
+                "value": 405929984,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 7573.990833,
+                "value": 406061056,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 7590.022041,
+                "value": 406061056,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 7601.161249999999,
+                "value": 406093824,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 7613.687916,
+                "value": 412155904,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 7626.236125,
+                "value": 417792000,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 7638.318958,
+                "value": 421691392,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 7650.897208,
+                "value": 421822464,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 7662.5775,
+                "value": 421822464,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 7674.653083,
+                "value": 421822464,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 7687.176375,
+                "value": 426852352,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 7699.694458,
+                "value": 432553984,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 7712.241958,
+                "value": 437174272,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 7722.686791,
+                "value": 437501952,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 7734.905624999999,
+                "value": 437501952,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 7749.332291,
+                "value": 437501952,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 7761.850958,
+                "value": 439156736,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 7774.3649159999995,
+                "value": 439926784,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 7784.5081660000005,
+                "value": 443285504,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 7797.04425,
+                "value": 447217664,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 7809.577083,
+                "value": 448856064,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 7821.0827500000005,
+                "value": 447791104,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 7833.611666000001,
+                "value": 452018176,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 7844.632375,
+                "value": 453115904,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 7855.945625,
+                "value": 449708032,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 7867.900541,
+                "value": 447463424,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 7878.073875,
+                "value": 447954944,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 7890.853541,
+                "value": 448479232,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 7901.313083,
+                "value": 450887680,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 7911.387957999999,
+                "value": 453099520,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 7924.007,
+                "value": 455704576,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 7936.539875,
+                "value": 457375744,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 7947.1465,
+                "value": 460800000,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 7957.418416,
+                "value": 462536704,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 7969.967750000001,
+                "value": 464322560,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 7981.0981249999995,
+                "value": 464584704,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 7992.448083,
+                "value": 465190912,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 8004.961041,
+                "value": 466092032,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 8017.501083000001,
+                "value": 467288064,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 8030.030833,
+                "value": 468172800,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 8042.570666,
+                "value": 468582400,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 8053.9866250000005,
+                "value": 469483520,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 8066.587583,
+                "value": 469647360,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 8078.939291,
+                "value": 470106112,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 8090.726999999999,
+                "value": 470499328,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 8101.407666,
+                "value": 471007232,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 8111.967500000001,
+                "value": 472219648,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 8124.526291,
+                "value": 472760320,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 8135.544707999999,
+                "value": 473202688,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 8148.066375000001,
+                "value": 473808896,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 8159.095666000001,
+                "value": 474054656,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 8170.107583,
+                "value": 474693632,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 8182.650625000001,
+                "value": 475103232,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 8195.175458,
+                "value": 475496448,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 8207.106124999998,
+                "value": 476299264,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 8218.901083,
+                "value": 475955200,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 8229.128875,
+                "value": 476102656,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 8239.273083,
+                "value": 476282880,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 8250.918291,
+                "value": 476528640,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 8261.614291000002,
+                "value": 476774400,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 8271.77225,
+                "value": 477003776,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 8282.363041,
+                "value": 477200384,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 8294.91475,
+                "value": 477446144,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 8305.121708,
+                "value": 477577216,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 8315.213915999999,
+                "value": 477724672,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 8325.830541,
+                "value": 478298112,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 8338.353915999998,
+                "value": 479182848,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 8350.873125,
+                "value": 480198656,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 8360.938708000001,
+                "value": 480772096,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 8373.367708,
+                "value": 481247232,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 8384.52625,
+                "value": 481525760,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 8396.305875,
+                "value": 465666048,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 8408.833166,
+                "value": 464814080,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 8421.375082999999,
+                "value": 451526656,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 8433.911416,
+                "value": 452050944,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 8445.26825,
+                "value": 450478080,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 8457.785582999999,
+                "value": 449413120,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 8468.837166,
+                "value": 450199552,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 8481.408416,
+                "value": 450772992,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 8493.936166,
+                "value": 451952640,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 8506.454333000001,
+                "value": 452804608,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 8519.211208,
+                "value": 453394432,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 8531.741041,
+                "value": 454279168,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 8544.651666,
+                "value": 454868992,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 8557.203125,
+                "value": 455294976,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 8569.743625,
+                "value": 456310784,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 8582.279,
+                "value": 456327168,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 8593.256791,
+                "value": 456916992,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 8608.234124999999,
+                "value": 453558272,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 8620.749333,
+                "value": 453853184,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 8633.295875,
+                "value": 454197248,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 8645.826625,
+                "value": 455098368,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 8658.356541,
+                "value": 453640192,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 8668.82525,
+                "value": 452739072,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 8679.726290999999,
+                "value": 419954688,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 8692.112833,
+                "value": 408633344,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 8702.598541000001,
+                "value": 408666112,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 8714.913125000001,
+                "value": 397131776,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 8727.462166000001,
+                "value": 397705216,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 8739.453083,
+                "value": 398442496,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 8751.849124999999,
+                "value": 399114240,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 8764.41075,
+                "value": 399720448,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 8775.000208,
+                "value": 389169152,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 8785.375166,
+                "value": 380649472,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 8797.91375,
+                "value": 378470400,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 8810.530083,
+                "value": 378814464,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 8822.861458,
+                "value": 378257408,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 8834.82175,
+                "value": 378978304,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 8845.31125,
+                "value": 378093568,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 8857.848291,
+                "value": 378978304,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 8870.3555,
+                "value": 379650048,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 8882.307375,
+                "value": 380436480,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 8894.852875,
+                "value": 375734272,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 8905.884041,
+                "value": 376242176,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 8916.760875,
+                "value": 376307712,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 8928.673,
+                "value": 368607232,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 8939.778416,
+                "value": 368574464,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 8951.25875,
+                "value": 369541120,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 8963.808500000001,
+                "value": 370212864,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 8976.358291,
+                "value": 371277824,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 8994.526541000001,
+                "value": 360611840,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 9007.057041,
+                "value": 358318080,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 9019.599458,
+                "value": 360366080,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 9032.154625000001,
+                "value": 362315776,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 9042.457875,
+                "value": 363692032,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 9055.114749999999,
+                "value": 363823104,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 9067.690833,
+                "value": 365002752,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 9079.342208,
+                "value": 357220352,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 9091.522458,
+                "value": 354533376,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 9104.361625,
+                "value": 355139584,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 9116.89375,
+                "value": 357154816,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 9129.424583,
+                "value": 359415808,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 9141.962666,
+                "value": 361349120,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 9154.513958000001,
+                "value": 362938368,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 9167.059166,
+                "value": 364150784,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 9179.586000000001,
+                "value": 364183552,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 9191.695749999999,
+                "value": 363151360,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 9203.686,
+                "value": 358187008,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 9216.239166,
+                "value": 348667904,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 9228.780458,
+                "value": 350240768,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 9239.963583,
+                "value": 351174656,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 9250.139166,
+                "value": 335495168,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 9261.94175,
+                "value": 326320128,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 9274.534833,
+                "value": 327581696,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 9295.8485,
+                "value": 320208896,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 9314.797625000001,
+                "value": 320208896,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 9327.31775,
+                "value": 320798720,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 9338.618125,
+                "value": 322240512,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 9349.265166000001,
+                "value": 323158016,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 9361.781375,
+                "value": 320897024,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 9374.438208000001,
+                "value": 319864832,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 9384.989000000001,
+                "value": 320290816,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 9396.232916,
+                "value": 314474496,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 9408.174791000001,
+                "value": 296386560,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 9420.773958,
+                "value": 297697280,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 9433.305125,
+                "value": 298893312,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 9446.818666000001,
+                "value": 298975232,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 9458.901083,
+                "value": 299040768,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 9472.341916,
+                "value": 299532288,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 9484.489791,
+                "value": 301088768,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 9495.801,
+                "value": 299335680,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 9508.317291000001,
+                "value": 298483712,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 9521.159708000001,
+                "value": 299614208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 9533.460165999999,
+                "value": 301219840,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 9554.519416,
+                "value": 302071808,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 9564.887499999999,
+                "value": 302497792,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 9577.227916,
+                "value": 303792128,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 9590.836416,
+                "value": 303824896,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 9603.358,
+                "value": 303890432,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 9616.104083,
+                "value": 303890432,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 9626.414708,
+                "value": 305561600,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 9638.952541,
+                "value": 307822592,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 9651.139000000001,
+                "value": 309870592,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 9662.400957999998,
+                "value": 311689216,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 9674.969708,
+                "value": 313491456,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 9695.75225,
+                "value": 313540608,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 9714.255666,
+                "value": 313556992,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 9726.790583,
+                "value": 314163200,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 9739.8325,
+                "value": 313638912,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 9754.306375,
+                "value": 288178176,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 9766.716125,
+                "value": 259489792,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 9778.631416,
+                "value": 260947968,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 9791.180541,
+                "value": 262209536,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 9802.537457999999,
+                "value": 267124736,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 9812.616166,
+                "value": 269107200,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 9822.793708000001,
+                "value": 269615104,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 9834.584208,
+                "value": 272252928,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 9846.289083,
+                "value": 272875520,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 9857.091541,
+                "value": 277233664,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 9868.212416,
+                "value": 291504128,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 9879.951666,
+                "value": 300269568,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 9892.802333000001,
+                "value": 301858816,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 9903.764708,
+                "value": 303448064,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 9914.507458,
+                "value": 304955392,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 9926.377958,
+                "value": 305856512,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 9936.45625,
+                "value": 307363840,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 9946.611541,
+                "value": 308707328,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 9957.409083,
+                "value": 310984704,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 9967.871041,
+                "value": 312770560,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 9980.419458,
+                "value": 314146816,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 9993.125415999999,
+                "value": 316178432,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 10004.516540999999,
+                "value": 316850176,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 10016.228791,
+                "value": 317259776,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 10028.586791,
+                "value": 319029248,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 10041.133915999999,
+                "value": 321077248,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 10052.578666000001,
+                "value": 322879488,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 10062.598875000001,
+                "value": 322551808,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 10072.841999999999,
+                "value": 323026944,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 10084.732291,
+                "value": 323371008,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 10096.106333,
+                "value": 324042752,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 10108.181166,
+                "value": 325533696,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 10121.153624999999,
+                "value": 326467584,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 10133.556583000001,
+                "value": 323715072,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 10149.569040999999,
+                "value": 312459264,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 10162.100457999999,
+                "value": 312868864,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 10174.628666,
+                "value": 310853632,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 10185.915083,
+                "value": 312049664,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 10196.440875,
+                "value": 313245696,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 10207.146125,
+                "value": 313950208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 10219.678290999998,
+                "value": 315850752,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 10230.969500000001,
+                "value": 318128128,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 10242.95375,
+                "value": 319209472,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 10255.526082999999,
+                "value": 319930368,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 10265.609458,
+                "value": 320667648,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 10278.195915999999,
+                "value": 321994752,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 10288.946041,
+                "value": 323207168,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 10299.287708,
+                "value": 325107712,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 10310.255375,
+                "value": 326221824,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 10320.755791,
+                "value": 326991872,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 10333.364916,
+                "value": 329154560,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 10345.895375,
+                "value": 330809344,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 10358.558875,
+                "value": 332496896,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 10370.550958000002,
+                "value": 332414976,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 10381.315541,
+                "value": 333627392,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 10393.860166,
+                "value": 334954496,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 10406.405791,
+                "value": 336248832,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 10422.536291,
+                "value": 335413248,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 10437.647875,
+                "value": 333283328,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 10448.127916000001,
+                "value": 329220096,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 10461.168083,
+                "value": 326909952,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 10472.581,
+                "value": 326729728,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 10483.136999999999,
+                "value": 328286208,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 10494.475666,
+                "value": 330104832,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 10507.051041,
+                "value": 330153984,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 10518.841625000001,
+                "value": 336429056,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 10531.456541000001,
+                "value": 340033536,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 10544.118875,
+                "value": 352714752,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 10556.50425,
+                "value": 352829440,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 10567.893041,
+                "value": 352993280,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 10580.426,
+                "value": 353140736,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 10591.121458,
+                "value": 353255424,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 10604.6125,
+                "value": 353337344,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 10617.276249999999,
+                "value": 353517568,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 10628.570166,
+                "value": 353615872,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 10640.831541000001,
+                "value": 352600064,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 10653.587083,
+                "value": 348209152,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 10666.118791,
+                "value": 348323840,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 10676.730625,
+                "value": 348422144,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 10688.680083,
+                "value": 348454912,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 10701.252041,
+                "value": 348454912,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 10713.704249999999,
+                "value": 348454912,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 10726.233125,
+                "value": 348454912,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 10738.763375,
+                "value": 357400576,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 10751.134666,
+                "value": 181370880,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 10762.143583000001,
+                "value": 212238336,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 10774.419125,
+                "value": 199114752,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 10784.516208,
+                "value": 143704064,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 10795.045375000002,
+                "value": 143638528,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 10807.579291,
+                "value": 130727936,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 10817.931041,
+                "value": 141950976,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 10828.26175,
+                "value": 152125440,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 10829.887041,
+                "value": 152109056,
+                "reason": null
+              }
+            ],
+            "sampler_error": null
+          },
+          "reason": null,
+          "metrics": {
+            "baseline_rss_bytes": {
+              "value": 16121856.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "current process RSS before model verification/load; sampler thread included",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "peak_rss_bytes": {
+              "value": 481525760.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "observed maximum RSS over the complete model session, including warmup and unload; sampled lower bound",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "post_unload_rss_bytes": {
+              "value": 152109056.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "current process RSS after the synchronous session returned and all engine handles were dropped; sampler thread still present",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "rss_max_sample_gap_ms": {
+              "value": 54.884667000000036,
+              "reason": null,
+              "unit": "ms",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            },
+            "rss_sample_count": {
+              "value": 897.0,
+              "reason": null,
+              "unit": "count",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            },
+            "rss_sampling_interval_ms": {
+              "value": 10.0,
+              "reason": null,
+              "unit": "ms",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            }
+          },
+          "quality": "partial synchronous smoke operation",
+          "terminal_count": null,
+          "sdk_stopped": null
+        }
+      ]
+    },
+    {
+      "id": "C10",
+      "required": true,
+      "status": "not_run",
+      "reason": "not exercised by this smoke probe",
+      "error_code": null,
+      "evidence": [],
+      "attempts": []
+    }
+  ],
+  "summary": [
+    {
+      "case_id": "C01",
+      "total": 1,
+      "successful": 1,
+      "failed": 0,
+      "warmup": 0,
+      "metrics": {
+        "verify_ms": {
+          "samples": 1,
+          "min": 3174.824584,
+          "median": 3174.824584,
+          "max": 3174.824584
+        }
+      },
+      "exclusions": [],
+      "baseline_comparison": null
+    },
+    {
+      "case_id": "C02",
+      "total": 1,
+      "successful": 1,
+      "failed": 0,
+      "warmup": 0,
+      "metrics": {
+        "load_and_reverify_ms": {
+          "samples": 1,
+          "min": 3481.712625,
+          "median": 3481.712625,
+          "max": 3481.712625
+        },
+        "load_ms": {
+          "samples": 1,
+          "min": 496.90079199999997,
+          "median": 496.90079199999997,
+          "max": 496.90079199999997
+        },
+        "load_prepare_ms": {
+          "samples": 1,
+          "min": 0.082125,
+          "median": 0.082125,
+          "max": 0.082125
+        },
+        "reverify_ms": {
+          "samples": 1,
+          "min": 2984.726084,
+          "median": 2984.726084,
+          "max": 2984.726084
+        },
+        "unload_ms": {
+          "samples": 1,
+          "min": 96.444167,
+          "median": 96.444167,
+          "max": 96.444167
+        }
+      },
+      "exclusions": [],
+      "baseline_comparison": null
+    },
+    {
+      "case_id": "C03",
+      "total": 5,
+      "successful": 5,
+      "failed": 0,
+      "warmup": 0,
+      "metrics": {
+        "image_embed_ms": {
+          "samples": 1,
+          "min": 3134.222458,
+          "median": 3134.222458,
+          "max": 3134.222458
+        },
+        "negative_document_embed_ms": {
+          "samples": 1,
+          "min": 107.506584,
+          "median": 107.506584,
+          "max": 107.506584
+        },
+        "positive_document_embed_ms": {
+          "samples": 1,
+          "min": 108.861666,
+          "median": 108.861666,
+          "max": 108.861666
+        },
+        "query_embed_ms": {
+          "samples": 1,
+          "min": 509.38195799999994,
+          "median": 509.38195799999994,
+          "max": 509.38195799999994
+        },
+        "repeat_query_embed_ms": {
+          "samples": 1,
+          "min": 214.56212499999998,
+          "median": 214.56212499999998,
+          "max": 214.56212499999998
+        }
+      },
+      "exclusions": [],
+      "baseline_comparison": null
+    },
+    {
+      "case_id": "C04",
+      "total": 0,
+      "successful": 0,
+      "failed": 0,
+      "warmup": 0,
+      "metrics": {},
+      "exclusions": [],
+      "baseline_comparison": null
+    },
+    {
+      "case_id": "C05",
+      "total": 0,
+      "successful": 0,
+      "failed": 0,
+      "warmup": 0,
+      "metrics": {},
+      "exclusions": [],
+      "baseline_comparison": null
+    },
+    {
+      "case_id": "C06",
+      "total": 0,
+      "successful": 0,
+      "failed": 0,
+      "warmup": 0,
+      "metrics": {},
+      "exclusions": [],
+      "baseline_comparison": null
+    },
+    {
+      "case_id": "C07",
+      "total": 0,
+      "successful": 0,
+      "failed": 0,
+      "warmup": 0,
+      "metrics": {},
+      "exclusions": [],
+      "baseline_comparison": null
+    },
+    {
+      "case_id": "C08",
+      "total": 0,
+      "successful": 0,
+      "failed": 0,
+      "warmup": 0,
+      "metrics": {},
+      "exclusions": [],
+      "baseline_comparison": null
+    },
+    {
+      "case_id": "C09",
+      "total": 1,
+      "successful": 1,
+      "failed": 0,
+      "warmup": 0,
+      "metrics": {
+        "baseline_rss_bytes": {
+          "samples": 1,
+          "min": 16121856.0,
+          "median": 16121856.0,
+          "max": 16121856.0
+        },
+        "peak_rss_bytes": {
+          "samples": 1,
+          "min": 481525760.0,
+          "median": 481525760.0,
+          "max": 481525760.0
+        },
+        "post_unload_rss_bytes": {
+          "samples": 1,
+          "min": 152109056.0,
+          "median": 152109056.0,
+          "max": 152109056.0
+        },
+        "rss_max_sample_gap_ms": {
+          "samples": 1,
+          "min": 54.884667000000036,
+          "median": 54.884667000000036,
+          "max": 54.884667000000036
+        },
+        "rss_sample_count": {
+          "samples": 1,
+          "min": 897.0,
+          "median": 897.0,
+          "max": 897.0
+        },
+        "rss_sampling_interval_ms": {
+          "samples": 1,
+          "min": 10.0,
+          "median": 10.0,
+          "max": 10.0
+        }
+      },
+      "exclusions": [],
+      "baseline_comparison": null
+    },
+    {
+      "case_id": "C10",
+      "total": 0,
+      "successful": 0,
+      "failed": 0,
+      "warmup": 0,
+      "metrics": {},
+      "exclusions": [],
+      "baseline_comparison": null
+    }
+  ],
+  "decision": {
+    "status": "blocked",
+    "incomplete_cases": [
+      "C01",
+      "C02",
+      "C03",
+      "C04",
+      "C05",
+      "C06",
+      "C07",
+      "C08",
+      "C09",
+      "C10"
+    ],
+    "reason": "partial synchronous smoke; full conformance, streaming, cancellation, resource and quality gates remain open",
+    "reviewer": "automatic smoke runner; acceptance review pending",
+    "evidence": []
+  },
+  "reproduction": {
+    "command": "mj-llm-n0 sequential-probe EMBEDDING GENERATION CACHE --report REPORT --rss-limit-bytes LIMIT",
+    "settings": "n0-sequential-admission-v1; E->G->E; one engine owner; embedding 1GiB / generation 2GiB incremental RSS allowances; reserve 512MiB; pending 0; experimental process envelope, not available RAM guarantee",
+    "package_sha256": null,
+    "measurement_tools": {
+      "device_metadata": "macOS sysctl/sw_vers/date; before measurement",
+      "rss": "mach task_info(MACH_TASK_BASIC_INFO).resident_size; 10ms target; per-process sampled window",
+      "std::time::Instant": "rustc 1.95.0 (59807616e 2026-04-14)"
+    },
+    "logs": []
+  }
+}

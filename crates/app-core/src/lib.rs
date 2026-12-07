@@ -2,6 +2,7 @@
 //!
 //! Safe, framework-independent contracts used by the N0 native probe.
 
+pub mod capability;
 pub mod embedding;
 pub mod integrity;
 pub mod pin;

@@ -5,7 +5,7 @@
 Windows·macOS·Linux·Android·iOS/iPadOS에서 직접 실행하는 로컬 멀티모달 AI 프로젝트입니다.
 Ollama나 Python을 별도로 설치하지 않는 제품을 목표로 합니다.
 
-> 현재 상태: N0 macOS CPU 검증 도구 구현. 실제 텍스트·이미지 임베딩과 소형 모델 생성 테스트를 통과했습니다. 사용자 앱과 다른 플랫폼의 native adapter는 아직 구현되지 않았습니다.
+> 현재 상태: N0 macOS CPU 검증 도구 구현. 실제 텍스트·이미지 임베딩과 소형 모델 생성 테스트를 통과했으며, 2026-12-07에 공통 runner·v2 report와 cold 3회/warmup 1회 후 warm 5회, native load/hash 시간 분리와 RSS 관측, 같은 프로세스 E→G→E 순차 교체와 실험용 메모리 admission을 실제 macOS 모델로 검증했습니다. 반복 E→G→E 실측은 완료했으나 잔류 RSS 증가가 사전 기준을 초과해 C09 자원 gate는 실패 상태입니다. SDK·allocator·OS 대조에서 빈 malloc 구역·단편화와 압축/회수 지연을 관측했으며 원래 기준은 유지했습니다. 사용자 앱과 다른 플랫폼의 native adapter는 아직 구현되지 않았습니다.
 
 ## 제품 방향
 

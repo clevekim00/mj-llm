@@ -1,0 +1,3625 @@
+{
+  "attribution": {
+    "revision": "n0-memory-attribution-v1",
+    "control": "harness",
+    "process_id": 51793,
+    "process_limit_bytes": 4294967296,
+    "baseline": {
+      "elapsed_ms": 0.123125,
+      "statistics": {
+        "compressed_bytes": 0,
+        "embedding_closed": 0,
+        "embedding_opened": 0,
+        "external_bytes": 12288000,
+        "generation_closed": 0,
+        "generation_opened": 0,
+        "internal_bytes": 3768320,
+        "malloc_blocks": 1454,
+        "malloc_live_bytes": 163728,
+        "malloc_reserved_bytes": 16777216,
+        "phys_footprint_bytes": 4162088,
+        "reusable_bytes": 0,
+        "rss_bytes": 16056320
+      },
+      "reason": null
+    },
+    "rounds": [
+      {
+        "elapsed_ms": 465.977875,
+        "statistics": {
+          "compressed_bytes": 0,
+          "embedding_closed": 0,
+          "embedding_opened": 0,
+          "external_bytes": 12353536,
+          "generation_closed": 0,
+          "generation_opened": 0,
+          "internal_bytes": 3833856,
+          "malloc_blocks": 1548,
+          "malloc_live_bytes": 176288,
+          "malloc_reserved_bytes": 16777216,
+          "phys_footprint_bytes": 4227624,
+          "reusable_bytes": 0,
+          "rss_bytes": 16187392
+        },
+        "reason": null
+      },
+      {
+        "elapsed_ms": 927.91675,
+        "statistics": {
+          "compressed_bytes": 0,
+          "embedding_closed": 0,
+          "embedding_opened": 0,
+          "external_bytes": 12353536,
+          "generation_closed": 0,
+          "generation_opened": 0,
+          "internal_bytes": 3899392,
+          "malloc_blocks": 1633,
+          "malloc_live_bytes": 187184,
+          "malloc_reserved_bytes": 25165824,
+          "phys_footprint_bytes": 4293160,
+          "reusable_bytes": 0,
+          "rss_bytes": 16252928
+        },
+        "reason": null
+      },
+      {
+        "elapsed_ms": 1391.499042,
+        "statistics": {
+          "compressed_bytes": 0,
+          "embedding_closed": 0,
+          "embedding_opened": 0,
+          "external_bytes": 12353536,
+          "generation_closed": 0,
+          "generation_opened": 0,
+          "internal_bytes": 3964928,
+          "malloc_blocks": 1716,
+          "malloc_live_bytes": 199168,
+          "malloc_reserved_bytes": 25165824,
+          "phys_footprint_bytes": 4358696,
+          "reusable_bytes": 0,
+          "rss_bytes": 16318464
+        },
+        "reason": null
+      },
+      {
+        "elapsed_ms": 1848.223083,
+        "statistics": {
+          "compressed_bytes": 0,
+          "embedding_closed": 0,
+          "embedding_opened": 0,
+          "external_bytes": 12353536,
+          "generation_closed": 0,
+          "generation_opened": 0,
+          "internal_bytes": 3981312,
+          "malloc_blocks": 1799,
+          "malloc_live_bytes": 208464,
+          "malloc_reserved_bytes": 25165824,
+          "phys_footprint_bytes": 4375080,
+          "reusable_bytes": 0,
+          "rss_bytes": 16334848
+        },
+        "reason": null
+      },
+      {
+        "elapsed_ms": 2310.276042,
+        "statistics": {
+          "compressed_bytes": 0,
+          "embedding_closed": 0,
+          "embedding_opened": 0,
+          "external_bytes": 12353536,
+          "generation_closed": 0,
+          "generation_opened": 0,
+          "internal_bytes": 4030464,
+          "malloc_blocks": 1882,
+          "malloc_live_bytes": 218080,
+          "malloc_reserved_bytes": 25165824,
+          "phys_footprint_bytes": 4424232,
+          "reusable_bytes": 0,
+          "rss_bytes": 16384000
+        },
+        "reason": null
+      },
+      {
+        "elapsed_ms": 2772.528875,
+        "statistics": {
+          "compressed_bytes": 0,
+          "embedding_closed": 0,
+          "embedding_opened": 0,
+          "external_bytes": 12353536,
+          "generation_closed": 0,
+          "generation_opened": 0,
+          "internal_bytes": 4046848,
+          "malloc_blocks": 1965,
+          "malloc_live_bytes": 232944,
+          "malloc_reserved_bytes": 25165824,
+          "phys_footprint_bytes": 4440616,
+          "reusable_bytes": 0,
+          "rss_bytes": 16400384
+        },
+        "reason": null
+      },
+      {
+        "elapsed_ms": 3235.058625,
+        "statistics": {
+          "compressed_bytes": 1949696,
+          "embedding_closed": 0,
+          "embedding_opened": 0,
+          "external_bytes": 12353536,
+          "generation_closed": 0,
+          "generation_opened": 0,
+          "internal_bytes": 2113536,
+          "malloc_blocks": 2048,
+          "malloc_live_bytes": 242240,
+          "malloc_reserved_bytes": 25165824,
+          "phys_footprint_bytes": 4457000,
+          "reusable_bytes": 0,
+          "rss_bytes": 14467072
+        },
+        "reason": null
+      },
+      {
+        "elapsed_ms": 3697.640375,
+        "statistics": {
+          "compressed_bytes": 2719744,
+          "embedding_closed": 0,
+          "embedding_opened": 0,
+          "external_bytes": 12353536,
+          "generation_closed": 0,
+          "generation_opened": 0,
+          "internal_bytes": 1343488,
+          "malloc_blocks": 2131,
+          "malloc_live_bytes": 251536,
+          "malloc_reserved_bytes": 25165824,
+          "phys_footprint_bytes": 4457000,
+          "reusable_bytes": 0,
+          "rss_bytes": 13697024
+        },
+        "reason": null
+      },
+      {
+        "elapsed_ms": 4158.7375,
+        "statistics": {
+          "compressed_bytes": 2719744,
+          "embedding_closed": 0,
+          "embedding_opened": 0,
+          "external_bytes": 12353536,
+          "generation_closed": 0,
+          "generation_opened": 0,
+          "internal_bytes": 1376256,
+          "malloc_blocks": 2214,
+          "malloc_live_bytes": 261472,
+          "malloc_reserved_bytes": 25165824,
+          "phys_footprint_bytes": 4489768,
+          "reusable_bytes": 0,
+          "rss_bytes": 13729792
+        },
+        "reason": null
+      },
+      {
+        "elapsed_ms": 4630.238292,
+        "statistics": {
+          "compressed_bytes": 2719744,
+          "embedding_closed": 0,
+          "embedding_opened": 0,
+          "external_bytes": 12353536,
+          "generation_closed": 0,
+          "generation_opened": 0,
+          "internal_bytes": 1409024,
+          "malloc_blocks": 2297,
+          "malloc_live_bytes": 271152,
+          "malloc_reserved_bytes": 25165824,
+          "phys_footprint_bytes": 4522536,
+          "reusable_bytes": 0,
+          "rss_bytes": 13762560
+        },
+        "reason": null
+      },
+      {
+        "elapsed_ms": 5099.040083,
+        "statistics": {
+          "compressed_bytes": 2719744,
+          "embedding_closed": 0,
+          "embedding_opened": 0,
+          "external_bytes": 12353536,
+          "generation_closed": 0,
+          "generation_opened": 0,
+          "internal_bytes": 1458176,
+          "malloc_blocks": 2380,
+          "malloc_live_bytes": 291200,
+          "malloc_reserved_bytes": 25165824,
+          "phys_footprint_bytes": 4571688,
+          "reusable_bytes": 0,
+          "rss_bytes": 13811712
+        },
+        "reason": null
+      }
+    ],
+    "admissions": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "retention": {
+      "policy_revision": "n0-retention-v1",
+      "conditioning_rounds": 1,
+      "measured_rounds": 10,
+      "settle_ms": 250,
+      "sample_interval_ms": 100,
+      "max_growth_limit_bytes": 134217728,
+      "final_growth_limit_bytes": 67108864,
+      "slope_limit_bytes_per_round": 4194304,
+      "checkpoints": [
+        {
+          "round": 0,
+          "conditioning": true,
+          "process_id": 51793,
+          "after_stage": 2,
+          "started_ms": 0.30075,
+          "completed_ms": 465.36424999999997,
+          "retained_sample_capacity_bytes": 384,
+          "samples": [
+            {
+              "elapsed_ms": 255.07687499999997,
+              "value": 16187392,
+              "reason": null
+            },
+            {
+              "elapsed_ms": 360.531958,
+              "value": 16187392,
+              "reason": null
+            },
+            {
+              "elapsed_ms": 465.058333,
+              "value": 16187392,
+              "reason": null
+            }
+          ]
+        },
+        {
+          "round": 1,
+          "conditioning": false,
+          "process_id": 51793,
+          "after_stage": 5,
+          "started_ms": 466.995583,
+          "completed_ms": 926.8522919999999,
+          "retained_sample_capacity_bytes": 768,
+          "samples": [
+            {
+              "elapsed_ms": 251.80575,
+              "value": 16252928,
+              "reason": null
+            },
+            {
+              "elapsed_ms": 356.83512499999995,
+              "value": 16252928,
+              "reason": null
+            },
+            {
+              "elapsed_ms": 459.855625,
+              "value": 16252928,
+              "reason": null
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "conditioning": false,
+          "process_id": 51793,
+          "after_stage": 8,
+          "started_ms": 928.6888749999999,
+          "completed_ms": 1391.21775,
+          "retained_sample_capacity_bytes": 1152,
+          "samples": [
+            {
+              "elapsed_ms": 254.56166600000003,
+              "value": 16318464,
+              "reason": null
+            },
+            {
+              "elapsed_ms": 359.610541,
+              "value": 16318464,
+              "reason": null
+            },
+            {
+              "elapsed_ms": 462.52558300000004,
+              "value": 16318464,
+              "reason": null
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "conditioning": false,
+          "process_id": 51793,
+          "after_stage": 11,
+          "started_ms": 1391.957958,
+          "completed_ms": 1847.726958,
+          "retained_sample_capacity_bytes": 1536,
+          "samples": [
+            {
+              "elapsed_ms": 250.684583,
+              "value": 16334848,
+              "reason": null
+            },
+            {
+              "elapsed_ms": 355.572458,
+              "value": 16334848,
+              "reason": null
+            },
+            {
+              "elapsed_ms": 455.76795799999996,
+              "value": 16334848,
+              "reason": null
+            }
+          ]
+        },
+        {
+          "round": 4,
+          "conditioning": false,
+          "process_id": 51793,
+          "after_stage": 14,
+          "started_ms": 1849.251333,
+          "completed_ms": 2309.662792,
+          "retained_sample_capacity_bytes": 1920,
+          "samples": [
+            {
+              "elapsed_ms": 251.25454200000001,
+              "value": 16384000,
+              "reason": null
+            },
+            {
+              "elapsed_ms": 356.277583,
+              "value": 16384000,
+              "reason": null
+            },
+            {
+              "elapsed_ms": 460.410375,
+              "value": 16384000,
+              "reason": null
+            }
+          ]
+        },
+        {
+          "round": 5,
+          "conditioning": false,
+          "process_id": 51793,
+          "after_stage": 17,
+          "started_ms": 2311.3117079999997,
+          "completed_ms": 2772.1594170000003,
+          "retained_sample_capacity_bytes": 2304,
+          "samples": [
+            {
+              "elapsed_ms": 252.00095900000002,
+              "value": 16400384,
+              "reason": null
+            },
+            {
+              "elapsed_ms": 356.70083400000004,
+              "value": 16400384,
+              "reason": null
+            },
+            {
+              "elapsed_ms": 460.8465,
+              "value": 16400384,
+              "reason": null
+            }
+          ]
+        },
+        {
+          "round": 6,
+          "conditioning": false,
+          "process_id": 51793,
+          "after_stage": 20,
+          "started_ms": 2772.978375,
+          "completed_ms": 3234.622458,
+          "retained_sample_capacity_bytes": 2688,
+          "samples": [
+            {
+              "elapsed_ms": 255.03804200000002,
+              "value": 16416768,
+              "reason": null
+            },
+            {
+              "elapsed_ms": 356.598792,
+              "value": 15482880,
+              "reason": null
+            },
+            {
+              "elapsed_ms": 461.643084,
+              "value": 14467072,
+              "reason": null
+            }
+          ]
+        },
+        {
+          "round": 7,
+          "conditioning": false,
+          "process_id": 51793,
+          "after_stage": 23,
+          "started_ms": 3235.855167,
+          "completed_ms": 3697.515083,
+          "retained_sample_capacity_bytes": 3072,
+          "samples": [
+            {
+              "elapsed_ms": 253.19512500000002,
+              "value": 14270464,
+              "reason": null
+            },
+            {
+              "elapsed_ms": 356.630917,
+              "value": 13697024,
+              "reason": null
+            },
+            {
+              "elapsed_ms": 461.659042,
+              "value": 13697024,
+              "reason": null
+            }
+          ]
+        },
+        {
+          "round": 8,
+          "conditioning": false,
+          "process_id": 51793,
+          "after_stage": 26,
+          "started_ms": 3697.915083,
+          "completed_ms": 4158.144333,
+          "retained_sample_capacity_bytes": 3456,
+          "samples": [
+            {
+              "elapsed_ms": 250.124833,
+              "value": 13729792,
+              "reason": null
+            },
+            {
+              "elapsed_ms": 355.164458,
+              "value": 13729792,
+              "reason": null
+            },
+            {
+              "elapsed_ms": 460.227958,
+              "value": 13729792,
+              "reason": null
+            }
+          ]
+        },
+        {
+          "round": 9,
+          "conditioning": false,
+          "process_id": 51793,
+          "after_stage": 29,
+          "started_ms": 4160.130917,
+          "completed_ms": 4618.827792,
+          "retained_sample_capacity_bytes": 3840,
+          "samples": [
+            {
+              "elapsed_ms": 251.89525,
+              "value": 13762560,
+              "reason": null
+            },
+            {
+              "elapsed_ms": 353.178333,
+              "value": 13762560,
+              "reason": null
+            },
+            {
+              "elapsed_ms": 458.69525,
+              "value": 13762560,
+              "reason": null
+            }
+          ]
+        },
+        {
+          "round": 10,
+          "conditioning": false,
+          "process_id": 51793,
+          "after_stage": 32,
+          "started_ms": 4638.893375000001,
+          "completed_ms": 5098.604042,
+          "retained_sample_capacity_bytes": 4224,
+          "samples": [
+            {
+              "elapsed_ms": 253.428667,
+              "value": 13811712,
+              "reason": null
+            },
+            {
+              "elapsed_ms": 358.447417,
+              "value": 13811712,
+              "reason": null
+            },
+            {
+              "elapsed_ms": 459.705167,
+              "value": 13811712,
+              "reason": null
+            }
+          ]
+        }
+      ],
+      "evaluation": {
+        "verdict": "passed",
+        "max_growth_bytes": 229376.0,
+        "final_growth_bytes": -2441216.0,
+        "slope_bytes_per_round": -358859.2484848485
+      }
+    },
+    "tail": [
+      {
+        "elapsed_ms": 10100.2125,
+        "statistics": {
+          "compressed_bytes": 2736128,
+          "embedding_closed": 0,
+          "embedding_opened": 0,
+          "external_bytes": 12353536,
+          "generation_closed": 0,
+          "generation_opened": 0,
+          "internal_bytes": 1441792,
+          "malloc_blocks": 2396,
+          "malloc_live_bytes": 292768,
+          "malloc_reserved_bytes": 25165824,
+          "phys_footprint_bytes": 4571688,
+          "reusable_bytes": 0,
+          "rss_bytes": 13795328
+        },
+        "reason": null
+      },
+      {
+        "elapsed_ms": 10100.490458,
+        "statistics": {
+          "compressed_bytes": 2736128,
+          "embedding_closed": 0,
+          "embedding_opened": 0,
+          "external_bytes": 12353536,
+          "generation_closed": 0,
+          "generation_opened": 0,
+          "internal_bytes": 1441792,
+          "malloc_blocks": 2413,
+          "malloc_live_bytes": 294528,
+          "malloc_reserved_bytes": 25165824,
+          "phys_footprint_bytes": 4571688,
+          "reusable_bytes": 0,
+          "rss_bytes": 13795328
+        },
+        "reason": null
+      },
+      {
+        "elapsed_ms": 15105.697666999999,
+        "statistics": {
+          "compressed_bytes": 4030464,
+          "embedding_closed": 0,
+          "embedding_opened": 0,
+          "external_bytes": 10698752,
+          "generation_closed": 0,
+          "generation_opened": 0,
+          "internal_bytes": 147456,
+          "malloc_blocks": 2429,
+          "malloc_live_bytes": 296096,
+          "malloc_reserved_bytes": 25165824,
+          "phys_footprint_bytes": 4571688,
+          "reusable_bytes": 0,
+          "rss_bytes": 10846208
+        },
+        "reason": null
+      }
+    ],
+    "relief_released_bytes": 0,
+    "relief_error": null,
+    "effects": {
+      "growth_compressed_bytes": 2719744.0,
+      "growth_external_bytes": 65536.0,
+      "growth_internal_bytes": -2310144.0,
+      "growth_malloc_live_bytes": 127472.0,
+      "growth_malloc_reserved_bytes": 8388608.0,
+      "growth_phys_footprint_bytes": 409600.0,
+      "growth_reusable_bytes": 0.0,
+      "growth_rss_bytes": -2244608.0,
+      "idle_rss_change_bytes": -16384.0,
+      "post_relief_idle_rss_change_bytes": -2949120.0,
+      "relief_malloc_live_change_bytes": 1760.0,
+      "relief_malloc_reserved_change_bytes": 0.0,
+      "relief_rss_change_bytes": 0.0
+    }
+  },
+  "schema_version": 2,
+  "run_id": "n0-51793-1796629446134624000",
+  "recorded_at": "2026-12-07T07:44:06Z",
+  "execution_kind": "device",
+  "source": {
+    "commit": "46bc705238b10ff0cebcd359d15b14a9ee73abf5",
+    "dirty": true,
+    "patch_sha256": "49672c2f2b1c87bfca6aceca652a462d2498d79d8e14f772dd8bfe5c3991844d",
+    "source_sha256": {
+      "Cargo.lock": "cb9161cdf2784ac4c7319dc9b01c4aa68ac37bec6bb67d7fc730b9fc8c315d54",
+      "Cargo.toml": "d041d5a652c7a4eb8538fcd939bcae5c186edfd0b40e82990a0d18266c8060d8",
+      "catalog/n0.lock.json": "c9b0c74e1714af30d2ed627269de5ae6eac1d6984db1a73da5c5fe3222c1892f",
+      "crates/app-core/Cargo.toml": "4044f48d60154014a6bd53e250e4df47af6b0e2cd8ee9fc62551fdd10cc446b7",
+      "crates/app-core/src/capability.rs": "786821d48310059f39539075ad07d20f073054acfcc789b4d62eb7381879eff0",
+      "crates/app-core/src/embedding.rs": "836f6824a04ef68ce62dfbcef84e5cf6fcbf98450fac08cd1c1801aca62c476e",
+      "crates/app-core/src/integrity.rs": "795f64acdc1e3d20f10c1f4d96e3bed636fb449f37c43a2bc8d5b00ef4f70724",
+      "crates/app-core/src/lib.rs": "322892cbe7dbcff01d129324c25a44986f9ee40bcf0a89ada61aad9a2bc8bb17",
+      "crates/app-core/src/pin.rs": "10d4f7209b48d54d18785c53df8ac61b3093681f8a83e42cdd1019f24862b8c5",
+      "crates/app-core/tests/integrity.rs": "5fdf538da3a7f4573ad574bda3511554c7b0ef9c82cb9281faf4793d3c653e70",
+      "crates/n0-probe/Cargo.toml": "fb5c5627610fdd54d0b3be1345c33ff919ff957e5bdb8252ba383431ab8dbcc1",
+      "crates/n0-probe/build.rs": "8a565b86853bfb33674e9f7c8c096b5c3ebe0c6795c553856a5bef8dbed65f37",
+      "crates/n0-probe/src/admission.rs": "ec0eb5bd3837c822fc00ca6e8c2a8707ec98c7dc350d23cc65025e84c1fe915f",
+      "crates/n0-probe/src/attribution.rs": "4a6c0cf0f2eb5f58542b5786ff3c30225bbd53ba8c0ff895e323045fee5203ec",
+      "crates/n0-probe/src/benchmark.rs": "55b8abf2401319fcc14f4c0af522b4c1a56b3fb9009a743c74b8905196cc218b",
+      "crates/n0-probe/src/export.rs": "0e4147d0143b75194889b92d8436b36d9f3351470c5c2bd97e4a911801fd0a45",
+      "crates/n0-probe/src/lib.rs": "c3c40b61421237c28240b5678156cb59c34c4148377a03f014d58858d3566925",
+      "crates/n0-probe/src/main.rs": "68bc4ccfbb5124cfa5de8e46e5fa893cac2ca654f02d6fa451eeaf53a91ba194",
+      "crates/n0-probe/src/memory.rs": "dab1c83c1a306ef6cb4115770432389565e3b0d2d51e5ace89a806d36464e61f",
+      "crates/n0-probe/src/report.rs": "f336250842e373fa2d754dff6ed80c3f44316f8abe7a3cdac80c874c5c295981",
+      "crates/n0-probe/src/report_context.rs": "123e25859ddcb065754f822bc16a9fc75b996f7dfcd5b22ecf6787ad8f4a53ec",
+      "crates/n0-probe/src/retention.rs": "5802962516bf6890e406385395da9c372c6418a0b9af228fbb4d5ddbe8609a68",
+      "crates/n0-probe/src/runner.rs": "cf9c4a79c157605f467b6e19631fbf9ec4a652c2e170198e385fbdba7ea66a30",
+      "crates/n0-probe/src/sequential.rs": "65287144a4d1179e70fcf4e255cdac6273081eb9bf65bb4516fd4db474461d96",
+      "crates/n0-probe/tests/cli.rs": "8b39156a5246e0a9e8c45ba1afc31ffc0dba012b79b3e84f606e1231db92240c",
+      "crates/n0-probe/tests/native.rs": "874a49f859a11c80de0a2751f2c63c290adaf9bdb2dc155009caaaead5473427",
+      "crates/n0-probe/tests/report.rs": "b8957216f32829f4ab1af6cf7fc12092b7c99551a6346c46115dc3b5d53ca680",
+      "crates/runtime-litert/Cargo.toml": "2047b64757b15527ea9e31c71f488cb1022d43996261b100d343c5909c570a1b",
+      "crates/runtime-litert/build.rs": "af3205df72b22113ed39ab0250c87827f75fb79970ef0e90a12e1af40d5c52a0",
+      "crates/runtime-litert/native/bridge.cc": "41facf5a1ff617948d32b8149e1632ae19edac4a909a5f20ca425a0cb2d87cb2",
+      "crates/runtime-litert/src/generation.rs": "d1cdf5f08281fc18bb785872ab463a07320eb3a5ae174ce75ed855e65a4ca496",
+      "crates/runtime-litert/src/lib.rs": "cdc31459ab8960abc148366c1d0dcfcbdf199026474cfb335c67a585ec9fb7f9",
+      "crates/runtime-litert/src/load.rs": "34ba4b3aaca9e8fa80b190fbb0dfa37ecd4e0fe47a5bf64a0735b7fc6eee1b28",
+      "crates/runtime-litert/src/native.rs": "4aa96c183b022b98f059d777ac997160ade5dd0d790e330327beb10c93f887ea",
+      "fixtures/n0/README.en.md": "8bec89e54bcc31318586b89c116a5b71ef4fd85ae6c69a2ebbcb55c869ec8cf1",
+      "fixtures/n0/README.ja.md": "7885811d782b01ed85576c1aa53f699f1fd458206bb46d63d1e0f6649629d2bf",
+      "fixtures/n0/README.ko.md": "545e111c9426718612a2a1daf11802e5bd0bc7ffd7bbfa259ef8db846828eb9f",
+      "fixtures/n0/README.md": "66ec1a329720191e0234b718a16a303f30a85fa64a29acb1fd12a6f4c25f5a64",
+      "fixtures/n0/red.png": "ca96adb50da6a5f6cbfe03c9c5eb8ad8f1a6c88f526b8a4b9d9d7d3b9ef90157",
+      "fixtures/n0/smoke.json": "7b7b6a6b71812dfb891f72d7a899ba2a0701a004516aa32999e81f0d7dcc3dd2"
+    },
+    "cargo_lock_sha256": "cb9161cdf2784ac4c7319dc9b01c4aa68ac37bec6bb67d7fc730b9fc8c315d54",
+    "binary_sha256": "042882b83d360b5f6fe232aceb58d8d7ed9d6c8e6d969fefd34f81696d944e9f"
+  },
+  "environment": {
+    "os": "macos",
+    "os_build": "26A434",
+    "architecture": "aarch64",
+    "hardware": "MacBookPro17,1",
+    "ram_bytes": 17179869184,
+    "cpu": "Apple M1",
+    "gpu": "not_observed; CPU adapter",
+    "power": "not_observed",
+    "thermal": "not_observed",
+    "background_load": "not_observed",
+    "toolchain": "rustc 1.95.0 (59807616e 2026-04-14)",
+    "compiler": "Apple clang version 21.0.0 (clang-2100.1.1.101)",
+    "build_profile": "release",
+    "features": [
+      "native-macos"
+    ]
+  },
+  "adapter": {
+    "id": "litert-macos-cpu-synchronous",
+    "revision": "41facf5a1ff617948d32b8149e1632ae19edac4a909a5f20ca425a0cb2d87cb2",
+    "sdk_version": "0.18.0",
+    "sdk_revision": "b2f686e2ed4718fb84ec398a61dd59ca0f0aff27",
+    "library_sha256": "9526db9ee35e7eb4a5a58ac1e53330032f22a13890bd4ee01818fb380a57a362",
+    "headers_sha256": {
+      "api_export.h": "97489762c154658c6180d44c0a4b3479781cfe982a42920221189fe587e40637",
+      "conversation.h": "1563b75eee1f0688bed984316381bad3c7fa3cc6198b9bbb5135c1e979101c8e",
+      "embedding_engine.h": "f7fed34cd3f09b462b53f7db648bc5bc6c08ba7e6715713092e13e3c1dbe3a7a",
+      "engine.h": "d47d9709cf7ebf09fba22b77b4ce43578418b9d005ea5ca01b419883fd26b3d2"
+    },
+    "backend": "cpu",
+    "threads": 2,
+    "bridge_abi_revision": "n0-sync-c-v3-memory-diagnostics"
+  },
+  "artifacts": [
+    {
+      "role": "embedding",
+      "repository": "litert-community/embeddinggemma-2-text-vision-440m-litert-lm",
+      "revision": "e301f74d5551b0c2641bd5cb4652a76239d5c5f8",
+      "file_sha256": "92dcbea108899e5d6e30d919b0744f90d9967e80c67a4ab5503ac16d54f62eb0",
+      "bytes": 387710976,
+      "license_ref": "https://huggingface.co/litert-community/embeddinggemma-2-text-vision-440m-litert-lm/tree/e301f74d5551b0c2641bd5cb4652a76239d5c5f8"
+    },
+    {
+      "role": "generation",
+      "repository": "litert-community/Qwen3-0.6B",
+      "revision": "a3c5d805ae362dff7f580bc25f2dfb9a5a7eaa76",
+      "file_sha256": "555579ff2f4fd13379abe69c1c3ab5200f7338bc92471557f1d6614a6e5ab0b4",
+      "bytes": 614236160,
+      "license_ref": "https://huggingface.co/litert-community/Qwen3-0.6B/tree/a3c5d805ae362dff7f580bc25f2dfb9a5a7eaa76"
+    }
+  ],
+  "profiles": [
+    {
+      "role": "embedding",
+      "id": "n0-litert018-textvision-cpu-f32-768-v1",
+      "settings": {
+        "activation": "float32",
+        "normalization": "L2",
+        "overflow": "error",
+        "prefix": "{\"document\":\"task: search result | text: \",\"query\":\"task: search query | text: \"}",
+        "preprocessing": "sdk-0.18.0-special-tokens-image70-text128-512-overflow-error",
+        "threads": "2"
+      },
+      "sha256": "e61d69931e4537bec140b87db051af96ebda9e605e52dda7dec313eb95c67e2e",
+      "embedding_space_id": "sha256:c979fed68455a9280a84f0eaa9d1727ff837aa273655f45654abb9262a54f0bc",
+      "dimension": 768,
+      "context_limit": 512,
+      "output_limit": 768
+    },
+    {
+      "role": "generation",
+      "id": "n0-qwen3-06b-cpu-sync-v1",
+      "settings": {
+        "sampler": "top_p_sampler,k=1,p=1,temperature=1,seed=0",
+        "template": "artifact embedded",
+        "thinking": "false",
+        "threads": "2"
+      },
+      "sha256": "ce1f4bf8e195b917506ece1bab75ac192880236ca87a814174eb0d42d2945691",
+      "embedding_space_id": null,
+      "dimension": null,
+      "context_limit": 512,
+      "output_limit": 32
+    }
+  ],
+  "fixtures": {
+    "revision": "n0-synchronous-smoke-v2-runner-1",
+    "manifest_sha256": "7b7b6a6b71812dfb891f72d7a899ba2a0701a004516aa32999e81f0d7dcc3dd2",
+    "origin": "repository-authored synthetic image and fixed text; manifests describe partial smoke only",
+    "cases": [
+      {
+        "id": "C01",
+        "fixture_id": "n0-synchronous-smoke-v2-runner-1",
+        "sha256": "7b7b6a6b71812dfb891f72d7a899ba2a0701a004516aa32999e81f0d7dcc3dd2",
+        "timeout_ms": 300000,
+        "tolerance": {},
+        "required_metrics": [],
+        "budgets": []
+      },
+      {
+        "id": "C02",
+        "fixture_id": "n0-synchronous-smoke-v2-runner-1",
+        "sha256": "7b7b6a6b71812dfb891f72d7a899ba2a0701a004516aa32999e81f0d7dcc3dd2",
+        "timeout_ms": 300000,
+        "tolerance": {},
+        "required_metrics": [],
+        "budgets": []
+      },
+      {
+        "id": "C03",
+        "fixture_id": "n0-synchronous-smoke-v2-runner-1",
+        "sha256": "7b7b6a6b71812dfb891f72d7a899ba2a0701a004516aa32999e81f0d7dcc3dd2",
+        "timeout_ms": 300000,
+        "tolerance": {
+          "repeat_cosine_min": 0.9999
+        },
+        "required_metrics": [],
+        "budgets": []
+      },
+      {
+        "id": "C04",
+        "fixture_id": "n0-synchronous-smoke-v2-runner-1",
+        "sha256": "7b7b6a6b71812dfb891f72d7a899ba2a0701a004516aa32999e81f0d7dcc3dd2",
+        "timeout_ms": 300000,
+        "tolerance": {},
+        "required_metrics": [],
+        "budgets": []
+      },
+      {
+        "id": "C05",
+        "fixture_id": "n0-synchronous-smoke-v2-runner-1",
+        "sha256": "7b7b6a6b71812dfb891f72d7a899ba2a0701a004516aa32999e81f0d7dcc3dd2",
+        "timeout_ms": 300000,
+        "tolerance": {},
+        "required_metrics": [],
+        "budgets": []
+      },
+      {
+        "id": "C06",
+        "fixture_id": "n0-synchronous-smoke-v2-runner-1",
+        "sha256": "7b7b6a6b71812dfb891f72d7a899ba2a0701a004516aa32999e81f0d7dcc3dd2",
+        "timeout_ms": 300000,
+        "tolerance": {},
+        "required_metrics": [],
+        "budgets": []
+      },
+      {
+        "id": "C07",
+        "fixture_id": "n0-synchronous-smoke-v2-runner-1",
+        "sha256": "7b7b6a6b71812dfb891f72d7a899ba2a0701a004516aa32999e81f0d7dcc3dd2",
+        "timeout_ms": 300000,
+        "tolerance": {},
+        "required_metrics": [],
+        "budgets": []
+      },
+      {
+        "id": "C08",
+        "fixture_id": "n0-synchronous-smoke-v2-runner-1",
+        "sha256": "7b7b6a6b71812dfb891f72d7a899ba2a0701a004516aa32999e81f0d7dcc3dd2",
+        "timeout_ms": 300000,
+        "tolerance": {},
+        "required_metrics": [],
+        "budgets": []
+      },
+      {
+        "id": "C09",
+        "fixture_id": "n0-synchronous-smoke-v2-runner-1",
+        "sha256": "7b7b6a6b71812dfb891f72d7a899ba2a0701a004516aa32999e81f0d7dcc3dd2",
+        "timeout_ms": 300000,
+        "tolerance": {},
+        "required_metrics": [],
+        "budgets": []
+      },
+      {
+        "id": "C10",
+        "fixture_id": "n0-synchronous-smoke-v2-runner-1",
+        "sha256": "7b7b6a6b71812dfb891f72d7a899ba2a0701a004516aa32999e81f0d7dcc3dd2",
+        "timeout_ms": 300000,
+        "tolerance": {},
+        "required_metrics": [],
+        "budgets": []
+      }
+    ]
+  },
+  "capabilities": {
+    "declared": {
+      "load": {
+        "status": "supported",
+        "basis": "current CPU synchronous bridge and pinned SDK; see build source hashes",
+        "case_ids": []
+      },
+      "unload": {
+        "status": "supported",
+        "basis": "current CPU synchronous bridge and pinned SDK; see build source hashes",
+        "case_ids": []
+      },
+      "embed_text": {
+        "status": "supported",
+        "basis": "current CPU synchronous bridge and pinned SDK; see build source hashes",
+        "case_ids": []
+      },
+      "embed_image": {
+        "status": "supported",
+        "basis": "current CPU synchronous bridge and pinned SDK; see build source hashes",
+        "case_ids": []
+      },
+      "generate": {
+        "status": "supported",
+        "basis": "current CPU synchronous bridge and pinned SDK; see build source hashes",
+        "case_ids": []
+      },
+      "stream_tokens": {
+        "status": "unsupported",
+        "basis": "current CPU synchronous bridge and pinned SDK; see build source hashes",
+        "case_ids": []
+      },
+      "cancel": {
+        "status": "unsupported",
+        "basis": "current CPU synchronous bridge and pinned SDK; see build source hashes",
+        "case_ids": []
+      },
+      "deadline": {
+        "status": "unsupported",
+        "basis": "current CPU synchronous bridge and pinned SDK; see build source hashes",
+        "case_ids": []
+      },
+      "embed_audio": {
+        "status": "unsupported",
+        "basis": "current CPU synchronous bridge and pinned SDK; see build source hashes",
+        "case_ids": []
+      },
+      "embed_video": {
+        "status": "unsupported",
+        "basis": "current CPU synchronous bridge and pinned SDK; see build source hashes",
+        "case_ids": []
+      }
+    },
+    "observed": {
+      "load": {
+        "status": "unverified",
+        "basis": "smoke substeps do not establish complete C01-C10 capability evidence",
+        "case_ids": []
+      },
+      "unload": {
+        "status": "unverified",
+        "basis": "smoke substeps do not establish complete C01-C10 capability evidence",
+        "case_ids": []
+      },
+      "embed_text": {
+        "status": "unverified",
+        "basis": "smoke substeps do not establish complete C01-C10 capability evidence",
+        "case_ids": []
+      },
+      "embed_image": {
+        "status": "unverified",
+        "basis": "smoke substeps do not establish complete C01-C10 capability evidence",
+        "case_ids": []
+      },
+      "generate": {
+        "status": "unverified",
+        "basis": "smoke substeps do not establish complete C01-C10 capability evidence",
+        "case_ids": []
+      },
+      "stream_tokens": {
+        "status": "unverified",
+        "basis": "smoke substeps do not establish complete C01-C10 capability evidence",
+        "case_ids": []
+      },
+      "cancel": {
+        "status": "unverified",
+        "basis": "smoke substeps do not establish complete C01-C10 capability evidence",
+        "case_ids": []
+      },
+      "deadline": {
+        "status": "unverified",
+        "basis": "smoke substeps do not establish complete C01-C10 capability evidence",
+        "case_ids": []
+      },
+      "embed_audio": {
+        "status": "unverified",
+        "basis": "smoke substeps do not establish complete C01-C10 capability evidence",
+        "case_ids": []
+      },
+      "embed_video": {
+        "status": "unverified",
+        "basis": "smoke substeps do not establish complete C01-C10 capability evidence",
+        "case_ids": []
+      }
+    },
+    "dimensions": [
+      768
+    ],
+    "context_limit": 512,
+    "input_limit": 512,
+    "output_limit": 32,
+    "backends": [
+      "cpu"
+    ],
+    "thread_policy": "thread-confined synchronous",
+    "unsupported_operation_error": "Unavailable or explicit unsupported native error"
+  },
+  "protocol": {
+    "mode": "sequential",
+    "warmup_count": 1,
+    "repetitions": 10,
+    "cache_settings": "caller-provided SDK cache; contents unknown; embedding reloads occur within the same process",
+    "page_cache_state": "unknown",
+    "concurrency": 1,
+    "metrics_revision": "n0-memory-attribution-v1"
+  },
+  "cases": [
+    {
+      "id": "C01",
+      "required": true,
+      "status": "not_run",
+      "reason": "not exercised by this smoke probe",
+      "error_code": null,
+      "evidence": [],
+      "attempts": []
+    },
+    {
+      "id": "C02",
+      "required": true,
+      "status": "not_run",
+      "reason": "not exercised by this smoke probe",
+      "error_code": null,
+      "evidence": [],
+      "attempts": []
+    },
+    {
+      "id": "C03",
+      "required": true,
+      "status": "not_run",
+      "reason": "not exercised by this smoke probe",
+      "error_code": null,
+      "evidence": [],
+      "attempts": []
+    },
+    {
+      "id": "C04",
+      "required": true,
+      "status": "not_run",
+      "reason": "not exercised by this smoke probe",
+      "error_code": null,
+      "evidence": [],
+      "attempts": []
+    },
+    {
+      "id": "C05",
+      "required": true,
+      "status": "not_run",
+      "reason": "not exercised by this smoke probe",
+      "error_code": null,
+      "evidence": [],
+      "attempts": []
+    },
+    {
+      "id": "C06",
+      "required": true,
+      "status": "not_run",
+      "reason": "not exercised by this smoke probe",
+      "error_code": null,
+      "evidence": [],
+      "attempts": []
+    },
+    {
+      "id": "C07",
+      "required": true,
+      "status": "not_run",
+      "reason": "not exercised by this smoke probe",
+      "error_code": null,
+      "evidence": [],
+      "attempts": []
+    },
+    {
+      "id": "C08",
+      "required": true,
+      "status": "not_run",
+      "reason": "not exercised by this smoke probe",
+      "error_code": null,
+      "evidence": [],
+      "attempts": []
+    },
+    {
+      "id": "C09",
+      "required": true,
+      "status": "blocked",
+      "reason": "partial synchronous smoke; full case requirements remain unverified",
+      "error_code": null,
+      "evidence": [],
+      "attempts": [
+        {
+          "attempt_id": "C09-control-0-slot",
+          "status": "passed",
+          "warmup": true,
+          "memory": {
+            "process_id": 51793,
+            "sampling_interval_ms": 10,
+            "sample_limit": 60000,
+            "samples": [
+              {
+                "elapsed_ms": 0.003875,
+                "value": 16154624,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 0.013959,
+                "value": 16154624,
+                "reason": null
+              }
+            ],
+            "sampler_error": null
+          },
+          "reason": null,
+          "metrics": {
+            "baseline_rss_bytes": {
+              "value": 16154624.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "current process RSS before model verification/load; sampler thread included",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "peak_rss_bytes": {
+              "value": 16154624.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "observed maximum RSS over the complete model session, including warmup and unload; sampled lower bound",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "post_unload_rss_bytes": {
+              "value": 16154624.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "current process RSS after the synchronous session returned and all engine handles were dropped; sampler thread still present",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "rss_max_sample_gap_ms": {
+              "value": 0.010084,
+              "reason": null,
+              "unit": "ms",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            },
+            "rss_sample_count": {
+              "value": 2.0,
+              "reason": null,
+              "unit": "count",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            },
+            "rss_sampling_interval_ms": {
+              "value": 10.0,
+              "reason": null,
+              "unit": "ms",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            }
+          },
+          "quality": "partial synchronous smoke operation",
+          "terminal_count": null,
+          "sdk_stopped": null
+        },
+        {
+          "attempt_id": "C09-control-1-slot",
+          "status": "passed",
+          "warmup": true,
+          "memory": {
+            "process_id": 51793,
+            "sampling_interval_ms": 10,
+            "sample_limit": 60000,
+            "samples": [
+              {
+                "elapsed_ms": 0.001958,
+                "value": 16171008,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 0.009458,
+                "value": 16187392,
+                "reason": null
+              }
+            ],
+            "sampler_error": null
+          },
+          "reason": null,
+          "metrics": {
+            "baseline_rss_bytes": {
+              "value": 16171008.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "current process RSS before model verification/load; sampler thread included",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "peak_rss_bytes": {
+              "value": 16187392.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "observed maximum RSS over the complete model session, including warmup and unload; sampled lower bound",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "post_unload_rss_bytes": {
+              "value": 16187392.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "current process RSS after the synchronous session returned and all engine handles were dropped; sampler thread still present",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "rss_max_sample_gap_ms": {
+              "value": 0.0075,
+              "reason": null,
+              "unit": "ms",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            },
+            "rss_sample_count": {
+              "value": 2.0,
+              "reason": null,
+              "unit": "count",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            },
+            "rss_sampling_interval_ms": {
+              "value": 10.0,
+              "reason": null,
+              "unit": "ms",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            }
+          },
+          "quality": "partial synchronous smoke operation",
+          "terminal_count": null,
+          "sdk_stopped": null
+        },
+        {
+          "attempt_id": "C09-control-2-slot",
+          "status": "passed",
+          "warmup": true,
+          "memory": {
+            "process_id": 51793,
+            "sampling_interval_ms": 10,
+            "sample_limit": 60000,
+            "samples": [
+              {
+                "elapsed_ms": 0.001916,
+                "value": 16187392,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 0.009583,
+                "value": 16203776,
+                "reason": null
+              }
+            ],
+            "sampler_error": null
+          },
+          "reason": null,
+          "metrics": {
+            "baseline_rss_bytes": {
+              "value": 16187392.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "current process RSS before model verification/load; sampler thread included",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "peak_rss_bytes": {
+              "value": 16203776.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "observed maximum RSS over the complete model session, including warmup and unload; sampled lower bound",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "post_unload_rss_bytes": {
+              "value": 16203776.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "current process RSS after the synchronous session returned and all engine handles were dropped; sampler thread still present",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "rss_max_sample_gap_ms": {
+              "value": 0.007666999999999999,
+              "reason": null,
+              "unit": "ms",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            },
+            "rss_sample_count": {
+              "value": 2.0,
+              "reason": null,
+              "unit": "count",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            },
+            "rss_sampling_interval_ms": {
+              "value": 10.0,
+              "reason": null,
+              "unit": "ms",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            }
+          },
+          "quality": "partial synchronous smoke operation",
+          "terminal_count": null,
+          "sdk_stopped": null
+        },
+        {
+          "attempt_id": "C09-control-3-slot",
+          "status": "passed",
+          "warmup": false,
+          "memory": {
+            "process_id": 51793,
+            "sampling_interval_ms": 10,
+            "sample_limit": 60000,
+            "samples": [
+              {
+                "elapsed_ms": 0.013542,
+                "value": 16203776,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 0.052584,
+                "value": 16203776,
+                "reason": null
+              }
+            ],
+            "sampler_error": null
+          },
+          "reason": null,
+          "metrics": {
+            "baseline_rss_bytes": {
+              "value": 16203776.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "current process RSS before model verification/load; sampler thread included",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "peak_rss_bytes": {
+              "value": 16203776.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "observed maximum RSS over the complete model session, including warmup and unload; sampled lower bound",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "post_unload_rss_bytes": {
+              "value": 16203776.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "current process RSS after the synchronous session returned and all engine handles were dropped; sampler thread still present",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "rss_max_sample_gap_ms": {
+              "value": 0.039042,
+              "reason": null,
+              "unit": "ms",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            },
+            "rss_sample_count": {
+              "value": 2.0,
+              "reason": null,
+              "unit": "count",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            },
+            "rss_sampling_interval_ms": {
+              "value": 10.0,
+              "reason": null,
+              "unit": "ms",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            }
+          },
+          "quality": "partial synchronous smoke operation",
+          "terminal_count": null,
+          "sdk_stopped": null
+        },
+        {
+          "attempt_id": "C09-control-4-slot",
+          "status": "passed",
+          "warmup": false,
+          "memory": {
+            "process_id": 51793,
+            "sampling_interval_ms": 10,
+            "sample_limit": 60000,
+            "samples": [
+              {
+                "elapsed_ms": 0.031124999999999996,
+                "value": 16236544,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 0.164833,
+                "value": 16236544,
+                "reason": null
+              }
+            ],
+            "sampler_error": null
+          },
+          "reason": null,
+          "metrics": {
+            "baseline_rss_bytes": {
+              "value": 16236544.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "current process RSS before model verification/load; sampler thread included",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "peak_rss_bytes": {
+              "value": 16236544.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "observed maximum RSS over the complete model session, including warmup and unload; sampled lower bound",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "post_unload_rss_bytes": {
+              "value": 16236544.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "current process RSS after the synchronous session returned and all engine handles were dropped; sampler thread still present",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "rss_max_sample_gap_ms": {
+              "value": 0.13370800000000002,
+              "reason": null,
+              "unit": "ms",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            },
+            "rss_sample_count": {
+              "value": 2.0,
+              "reason": null,
+              "unit": "count",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            },
+            "rss_sampling_interval_ms": {
+              "value": 10.0,
+              "reason": null,
+              "unit": "ms",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            }
+          },
+          "quality": "partial synchronous smoke operation",
+          "terminal_count": null,
+          "sdk_stopped": null
+        },
+        {
+          "attempt_id": "C09-control-5-slot",
+          "status": "passed",
+          "warmup": false,
+          "memory": {
+            "process_id": 51793,
+            "sampling_interval_ms": 10,
+            "sample_limit": 60000,
+            "samples": [
+              {
+                "elapsed_ms": 0.008459,
+                "value": 16236544,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 0.045250000000000005,
+                "value": 16236544,
+                "reason": null
+              }
+            ],
+            "sampler_error": null
+          },
+          "reason": null,
+          "metrics": {
+            "baseline_rss_bytes": {
+              "value": 16236544.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "current process RSS before model verification/load; sampler thread included",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "peak_rss_bytes": {
+              "value": 16236544.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "observed maximum RSS over the complete model session, including warmup and unload; sampled lower bound",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "post_unload_rss_bytes": {
+              "value": 16236544.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "current process RSS after the synchronous session returned and all engine handles were dropped; sampler thread still present",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "rss_max_sample_gap_ms": {
+              "value": 0.036791000000000004,
+              "reason": null,
+              "unit": "ms",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            },
+            "rss_sample_count": {
+              "value": 2.0,
+              "reason": null,
+              "unit": "count",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            },
+            "rss_sampling_interval_ms": {
+              "value": 10.0,
+              "reason": null,
+              "unit": "ms",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            }
+          },
+          "quality": "partial synchronous smoke operation",
+          "terminal_count": null,
+          "sdk_stopped": null
+        },
+        {
+          "attempt_id": "C09-control-6-slot",
+          "status": "passed",
+          "warmup": false,
+          "memory": {
+            "process_id": 51793,
+            "sampling_interval_ms": 10,
+            "sample_limit": 60000,
+            "samples": [
+              {
+                "elapsed_ms": 0.0125,
+                "value": 16285696,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 0.054791,
+                "value": 16285696,
+                "reason": null
+              }
+            ],
+            "sampler_error": null
+          },
+          "reason": null,
+          "metrics": {
+            "baseline_rss_bytes": {
+              "value": 16285696.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "current process RSS before model verification/load; sampler thread included",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "peak_rss_bytes": {
+              "value": 16285696.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "observed maximum RSS over the complete model session, including warmup and unload; sampled lower bound",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "post_unload_rss_bytes": {
+              "value": 16285696.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "current process RSS after the synchronous session returned and all engine handles were dropped; sampler thread still present",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "rss_max_sample_gap_ms": {
+              "value": 0.042290999999999995,
+              "reason": null,
+              "unit": "ms",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            },
+            "rss_sample_count": {
+              "value": 2.0,
+              "reason": null,
+              "unit": "count",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            },
+            "rss_sampling_interval_ms": {
+              "value": 10.0,
+              "reason": null,
+              "unit": "ms",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            }
+          },
+          "quality": "partial synchronous smoke operation",
+          "terminal_count": null,
+          "sdk_stopped": null
+        },
+        {
+          "attempt_id": "C09-control-7-slot",
+          "status": "passed",
+          "warmup": false,
+          "memory": {
+            "process_id": 51793,
+            "sampling_interval_ms": 10,
+            "sample_limit": 60000,
+            "samples": [
+              {
+                "elapsed_ms": 0.007375,
+                "value": 16285696,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 0.032916999999999995,
+                "value": 16285696,
+                "reason": null
+              }
+            ],
+            "sampler_error": null
+          },
+          "reason": null,
+          "metrics": {
+            "baseline_rss_bytes": {
+              "value": 16285696.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "current process RSS before model verification/load; sampler thread included",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "peak_rss_bytes": {
+              "value": 16285696.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "observed maximum RSS over the complete model session, including warmup and unload; sampled lower bound",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "post_unload_rss_bytes": {
+              "value": 16285696.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "current process RSS after the synchronous session returned and all engine handles were dropped; sampler thread still present",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "rss_max_sample_gap_ms": {
+              "value": 0.025541999999999995,
+              "reason": null,
+              "unit": "ms",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            },
+            "rss_sample_count": {
+              "value": 2.0,
+              "reason": null,
+              "unit": "count",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            },
+            "rss_sampling_interval_ms": {
+              "value": 10.0,
+              "reason": null,
+              "unit": "ms",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            }
+          },
+          "quality": "partial synchronous smoke operation",
+          "terminal_count": null,
+          "sdk_stopped": null
+        },
+        {
+          "attempt_id": "C09-control-8-slot",
+          "status": "passed",
+          "warmup": false,
+          "memory": {
+            "process_id": 51793,
+            "sampling_interval_ms": 10,
+            "sample_limit": 60000,
+            "samples": [
+              {
+                "elapsed_ms": 0.009417,
+                "value": 16302080,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 0.048583,
+                "value": 16318464,
+                "reason": null
+              }
+            ],
+            "sampler_error": null
+          },
+          "reason": null,
+          "metrics": {
+            "baseline_rss_bytes": {
+              "value": 16302080.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "current process RSS before model verification/load; sampler thread included",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "peak_rss_bytes": {
+              "value": 16318464.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "observed maximum RSS over the complete model session, including warmup and unload; sampled lower bound",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "post_unload_rss_bytes": {
+              "value": 16318464.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "current process RSS after the synchronous session returned and all engine handles were dropped; sampler thread still present",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "rss_max_sample_gap_ms": {
+              "value": 0.039166,
+              "reason": null,
+              "unit": "ms",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            },
+            "rss_sample_count": {
+              "value": 2.0,
+              "reason": null,
+              "unit": "count",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            },
+            "rss_sampling_interval_ms": {
+              "value": 10.0,
+              "reason": null,
+              "unit": "ms",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            }
+          },
+          "quality": "partial synchronous smoke operation",
+          "terminal_count": null,
+          "sdk_stopped": null
+        },
+        {
+          "attempt_id": "C09-control-9-slot",
+          "status": "passed",
+          "warmup": false,
+          "memory": {
+            "process_id": 51793,
+            "sampling_interval_ms": 10,
+            "sample_limit": 60000,
+            "samples": [
+              {
+                "elapsed_ms": 0.007625,
+                "value": 16334848,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 0.030625,
+                "value": 16334848,
+                "reason": null
+              }
+            ],
+            "sampler_error": null
+          },
+          "reason": null,
+          "metrics": {
+            "baseline_rss_bytes": {
+              "value": 16334848.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "current process RSS before model verification/load; sampler thread included",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "peak_rss_bytes": {
+              "value": 16334848.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "observed maximum RSS over the complete model session, including warmup and unload; sampled lower bound",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "post_unload_rss_bytes": {
+              "value": 16334848.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "current process RSS after the synchronous session returned and all engine handles were dropped; sampler thread still present",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "rss_max_sample_gap_ms": {
+              "value": 0.023,
+              "reason": null,
+              "unit": "ms",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            },
+            "rss_sample_count": {
+              "value": 2.0,
+              "reason": null,
+              "unit": "count",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            },
+            "rss_sampling_interval_ms": {
+              "value": 10.0,
+              "reason": null,
+              "unit": "ms",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            }
+          },
+          "quality": "partial synchronous smoke operation",
+          "terminal_count": null,
+          "sdk_stopped": null
+        },
+        {
+          "attempt_id": "C09-control-10-slot",
+          "status": "passed",
+          "warmup": false,
+          "memory": {
+            "process_id": 51793,
+            "sampling_interval_ms": 10,
+            "sample_limit": 60000,
+            "samples": [
+              {
+                "elapsed_ms": 0.007041,
+                "value": 16334848,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 0.027833,
+                "value": 16334848,
+                "reason": null
+              }
+            ],
+            "sampler_error": null
+          },
+          "reason": null,
+          "metrics": {
+            "baseline_rss_bytes": {
+              "value": 16334848.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "current process RSS before model verification/load; sampler thread included",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "peak_rss_bytes": {
+              "value": 16334848.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "observed maximum RSS over the complete model session, including warmup and unload; sampled lower bound",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "post_unload_rss_bytes": {
+              "value": 16334848.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "current process RSS after the synchronous session returned and all engine handles were dropped; sampler thread still present",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "rss_max_sample_gap_ms": {
+              "value": 0.020791999999999998,
+              "reason": null,
+              "unit": "ms",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            },
+            "rss_sample_count": {
+              "value": 2.0,
+              "reason": null,
+              "unit": "count",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            },
+            "rss_sampling_interval_ms": {
+              "value": 10.0,
+              "reason": null,
+              "unit": "ms",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            }
+          },
+          "quality": "partial synchronous smoke operation",
+          "terminal_count": null,
+          "sdk_stopped": null
+        },
+        {
+          "attempt_id": "C09-control-11-slot",
+          "status": "passed",
+          "warmup": false,
+          "memory": {
+            "process_id": 51793,
+            "sampling_interval_ms": 10,
+            "sample_limit": 60000,
+            "samples": [
+              {
+                "elapsed_ms": 0.007291,
+                "value": 16334848,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 0.026875,
+                "value": 16334848,
+                "reason": null
+              }
+            ],
+            "sampler_error": null
+          },
+          "reason": null,
+          "metrics": {
+            "baseline_rss_bytes": {
+              "value": 16334848.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "current process RSS before model verification/load; sampler thread included",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "peak_rss_bytes": {
+              "value": 16334848.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "observed maximum RSS over the complete model session, including warmup and unload; sampled lower bound",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "post_unload_rss_bytes": {
+              "value": 16334848.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "current process RSS after the synchronous session returned and all engine handles were dropped; sampler thread still present",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "rss_max_sample_gap_ms": {
+              "value": 0.019584,
+              "reason": null,
+              "unit": "ms",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            },
+            "rss_sample_count": {
+              "value": 2.0,
+              "reason": null,
+              "unit": "count",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            },
+            "rss_sampling_interval_ms": {
+              "value": 10.0,
+              "reason": null,
+              "unit": "ms",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            }
+          },
+          "quality": "partial synchronous smoke operation",
+          "terminal_count": null,
+          "sdk_stopped": null
+        },
+        {
+          "attempt_id": "C09-control-12-slot",
+          "status": "passed",
+          "warmup": false,
+          "memory": {
+            "process_id": 51793,
+            "sampling_interval_ms": 10,
+            "sample_limit": 60000,
+            "samples": [
+              {
+                "elapsed_ms": 0.013292,
+                "value": 16367616,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 0.048667,
+                "value": 16367616,
+                "reason": null
+              }
+            ],
+            "sampler_error": null
+          },
+          "reason": null,
+          "metrics": {
+            "baseline_rss_bytes": {
+              "value": 16367616.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "current process RSS before model verification/load; sampler thread included",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "peak_rss_bytes": {
+              "value": 16367616.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "observed maximum RSS over the complete model session, including warmup and unload; sampled lower bound",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "post_unload_rss_bytes": {
+              "value": 16367616.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "current process RSS after the synchronous session returned and all engine handles were dropped; sampler thread still present",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "rss_max_sample_gap_ms": {
+              "value": 0.035375000000000004,
+              "reason": null,
+              "unit": "ms",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            },
+            "rss_sample_count": {
+              "value": 2.0,
+              "reason": null,
+              "unit": "count",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            },
+            "rss_sampling_interval_ms": {
+              "value": 10.0,
+              "reason": null,
+              "unit": "ms",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            }
+          },
+          "quality": "partial synchronous smoke operation",
+          "terminal_count": null,
+          "sdk_stopped": null
+        },
+        {
+          "attempt_id": "C09-control-13-slot",
+          "status": "passed",
+          "warmup": false,
+          "memory": {
+            "process_id": 51793,
+            "sampling_interval_ms": 10,
+            "sample_limit": 60000,
+            "samples": [
+              {
+                "elapsed_ms": 0.013209,
+                "value": 16367616,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 0.062667,
+                "value": 16367616,
+                "reason": null
+              }
+            ],
+            "sampler_error": null
+          },
+          "reason": null,
+          "metrics": {
+            "baseline_rss_bytes": {
+              "value": 16367616.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "current process RSS before model verification/load; sampler thread included",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "peak_rss_bytes": {
+              "value": 16367616.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "observed maximum RSS over the complete model session, including warmup and unload; sampled lower bound",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "post_unload_rss_bytes": {
+              "value": 16367616.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "current process RSS after the synchronous session returned and all engine handles were dropped; sampler thread still present",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "rss_max_sample_gap_ms": {
+              "value": 0.049458,
+              "reason": null,
+              "unit": "ms",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            },
+            "rss_sample_count": {
+              "value": 2.0,
+              "reason": null,
+              "unit": "count",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            },
+            "rss_sampling_interval_ms": {
+              "value": 10.0,
+              "reason": null,
+              "unit": "ms",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            }
+          },
+          "quality": "partial synchronous smoke operation",
+          "terminal_count": null,
+          "sdk_stopped": null
+        },
+        {
+          "attempt_id": "C09-control-14-slot",
+          "status": "passed",
+          "warmup": false,
+          "memory": {
+            "process_id": 51793,
+            "sampling_interval_ms": 10,
+            "sample_limit": 60000,
+            "samples": [
+              {
+                "elapsed_ms": 0.007417,
+                "value": 16400384,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 0.030750000000000003,
+                "value": 16400384,
+                "reason": null
+              }
+            ],
+            "sampler_error": null
+          },
+          "reason": null,
+          "metrics": {
+            "baseline_rss_bytes": {
+              "value": 16400384.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "current process RSS before model verification/load; sampler thread included",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "peak_rss_bytes": {
+              "value": 16400384.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "observed maximum RSS over the complete model session, including warmup and unload; sampled lower bound",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "post_unload_rss_bytes": {
+              "value": 16400384.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "current process RSS after the synchronous session returned and all engine handles were dropped; sampler thread still present",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "rss_max_sample_gap_ms": {
+              "value": 0.023333000000000003,
+              "reason": null,
+              "unit": "ms",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            },
+            "rss_sample_count": {
+              "value": 2.0,
+              "reason": null,
+              "unit": "count",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            },
+            "rss_sampling_interval_ms": {
+              "value": 10.0,
+              "reason": null,
+              "unit": "ms",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            }
+          },
+          "quality": "partial synchronous smoke operation",
+          "terminal_count": null,
+          "sdk_stopped": null
+        },
+        {
+          "attempt_id": "C09-control-15-slot",
+          "status": "passed",
+          "warmup": false,
+          "memory": {
+            "process_id": 51793,
+            "sampling_interval_ms": 10,
+            "sample_limit": 60000,
+            "samples": [
+              {
+                "elapsed_ms": 0.017124999999999998,
+                "value": 16400384,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 0.082458,
+                "value": 16400384,
+                "reason": null
+              }
+            ],
+            "sampler_error": null
+          },
+          "reason": null,
+          "metrics": {
+            "baseline_rss_bytes": {
+              "value": 16400384.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "current process RSS before model verification/load; sampler thread included",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "peak_rss_bytes": {
+              "value": 16400384.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "observed maximum RSS over the complete model session, including warmup and unload; sampled lower bound",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "post_unload_rss_bytes": {
+              "value": 16400384.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "current process RSS after the synchronous session returned and all engine handles were dropped; sampler thread still present",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "rss_max_sample_gap_ms": {
+              "value": 0.065333,
+              "reason": null,
+              "unit": "ms",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            },
+            "rss_sample_count": {
+              "value": 2.0,
+              "reason": null,
+              "unit": "count",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            },
+            "rss_sampling_interval_ms": {
+              "value": 10.0,
+              "reason": null,
+              "unit": "ms",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            }
+          },
+          "quality": "partial synchronous smoke operation",
+          "terminal_count": null,
+          "sdk_stopped": null
+        },
+        {
+          "attempt_id": "C09-control-16-slot",
+          "status": "passed",
+          "warmup": false,
+          "memory": {
+            "process_id": 51793,
+            "sampling_interval_ms": 10,
+            "sample_limit": 60000,
+            "samples": [
+              {
+                "elapsed_ms": 0.01275,
+                "value": 16400384,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 0.063334,
+                "value": 16400384,
+                "reason": null
+              }
+            ],
+            "sampler_error": null
+          },
+          "reason": null,
+          "metrics": {
+            "baseline_rss_bytes": {
+              "value": 16400384.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "current process RSS before model verification/load; sampler thread included",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "peak_rss_bytes": {
+              "value": 16400384.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "observed maximum RSS over the complete model session, including warmup and unload; sampled lower bound",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "post_unload_rss_bytes": {
+              "value": 16400384.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "current process RSS after the synchronous session returned and all engine handles were dropped; sampler thread still present",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "rss_max_sample_gap_ms": {
+              "value": 0.050584000000000004,
+              "reason": null,
+              "unit": "ms",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            },
+            "rss_sample_count": {
+              "value": 2.0,
+              "reason": null,
+              "unit": "count",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            },
+            "rss_sampling_interval_ms": {
+              "value": 10.0,
+              "reason": null,
+              "unit": "ms",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            }
+          },
+          "quality": "partial synchronous smoke operation",
+          "terminal_count": null,
+          "sdk_stopped": null
+        },
+        {
+          "attempt_id": "C09-control-17-slot",
+          "status": "passed",
+          "warmup": false,
+          "memory": {
+            "process_id": 51793,
+            "sampling_interval_ms": 10,
+            "sample_limit": 60000,
+            "samples": [
+              {
+                "elapsed_ms": 0.013542,
+                "value": 16400384,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 0.054792,
+                "value": 16400384,
+                "reason": null
+              }
+            ],
+            "sampler_error": null
+          },
+          "reason": null,
+          "metrics": {
+            "baseline_rss_bytes": {
+              "value": 16400384.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "current process RSS before model verification/load; sampler thread included",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "peak_rss_bytes": {
+              "value": 16400384.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "observed maximum RSS over the complete model session, including warmup and unload; sampled lower bound",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "post_unload_rss_bytes": {
+              "value": 16400384.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "current process RSS after the synchronous session returned and all engine handles were dropped; sampler thread still present",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "rss_max_sample_gap_ms": {
+              "value": 0.04125,
+              "reason": null,
+              "unit": "ms",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            },
+            "rss_sample_count": {
+              "value": 2.0,
+              "reason": null,
+              "unit": "count",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            },
+            "rss_sampling_interval_ms": {
+              "value": 10.0,
+              "reason": null,
+              "unit": "ms",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            }
+          },
+          "quality": "partial synchronous smoke operation",
+          "terminal_count": null,
+          "sdk_stopped": null
+        },
+        {
+          "attempt_id": "C09-control-18-slot",
+          "status": "passed",
+          "warmup": false,
+          "memory": {
+            "process_id": 51793,
+            "sampling_interval_ms": 10,
+            "sample_limit": 60000,
+            "samples": [
+              {
+                "elapsed_ms": 0.009708,
+                "value": 16433152,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 0.024457999999999997,
+                "value": 16433152,
+                "reason": null
+              }
+            ],
+            "sampler_error": null
+          },
+          "reason": null,
+          "metrics": {
+            "baseline_rss_bytes": {
+              "value": 16433152.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "current process RSS before model verification/load; sampler thread included",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "peak_rss_bytes": {
+              "value": 16433152.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "observed maximum RSS over the complete model session, including warmup and unload; sampled lower bound",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "post_unload_rss_bytes": {
+              "value": 16433152.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "current process RSS after the synchronous session returned and all engine handles were dropped; sampler thread still present",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "rss_max_sample_gap_ms": {
+              "value": 0.014749999999999997,
+              "reason": null,
+              "unit": "ms",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            },
+            "rss_sample_count": {
+              "value": 2.0,
+              "reason": null,
+              "unit": "count",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            },
+            "rss_sampling_interval_ms": {
+              "value": 10.0,
+              "reason": null,
+              "unit": "ms",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            }
+          },
+          "quality": "partial synchronous smoke operation",
+          "terminal_count": null,
+          "sdk_stopped": null
+        },
+        {
+          "attempt_id": "C09-control-19-slot",
+          "status": "passed",
+          "warmup": false,
+          "memory": {
+            "process_id": 51793,
+            "sampling_interval_ms": 10,
+            "sample_limit": 60000,
+            "samples": [
+              {
+                "elapsed_ms": 0.005458,
+                "value": 16433152,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 0.026291,
+                "value": 16433152,
+                "reason": null
+              }
+            ],
+            "sampler_error": null
+          },
+          "reason": null,
+          "metrics": {
+            "baseline_rss_bytes": {
+              "value": 16433152.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "current process RSS before model verification/load; sampler thread included",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "peak_rss_bytes": {
+              "value": 16433152.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "observed maximum RSS over the complete model session, including warmup and unload; sampled lower bound",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "post_unload_rss_bytes": {
+              "value": 16433152.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "current process RSS after the synchronous session returned and all engine handles were dropped; sampler thread still present",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "rss_max_sample_gap_ms": {
+              "value": 0.020832999999999997,
+              "reason": null,
+              "unit": "ms",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            },
+            "rss_sample_count": {
+              "value": 2.0,
+              "reason": null,
+              "unit": "count",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            },
+            "rss_sampling_interval_ms": {
+              "value": 10.0,
+              "reason": null,
+              "unit": "ms",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            }
+          },
+          "quality": "partial synchronous smoke operation",
+          "terminal_count": null,
+          "sdk_stopped": null
+        },
+        {
+          "attempt_id": "C09-control-20-slot",
+          "status": "passed",
+          "warmup": false,
+          "memory": {
+            "process_id": 51793,
+            "sampling_interval_ms": 10,
+            "sample_limit": 60000,
+            "samples": [
+              {
+                "elapsed_ms": 0.005875,
+                "value": 16433152,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 0.02575,
+                "value": 16433152,
+                "reason": null
+              }
+            ],
+            "sampler_error": null
+          },
+          "reason": null,
+          "metrics": {
+            "baseline_rss_bytes": {
+              "value": 16433152.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "current process RSS before model verification/load; sampler thread included",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "peak_rss_bytes": {
+              "value": 16433152.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "observed maximum RSS over the complete model session, including warmup and unload; sampled lower bound",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "post_unload_rss_bytes": {
+              "value": 16433152.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "current process RSS after the synchronous session returned and all engine handles were dropped; sampler thread still present",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "rss_max_sample_gap_ms": {
+              "value": 0.019874999999999997,
+              "reason": null,
+              "unit": "ms",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            },
+            "rss_sample_count": {
+              "value": 2.0,
+              "reason": null,
+              "unit": "count",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            },
+            "rss_sampling_interval_ms": {
+              "value": 10.0,
+              "reason": null,
+              "unit": "ms",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            }
+          },
+          "quality": "partial synchronous smoke operation",
+          "terminal_count": null,
+          "sdk_stopped": null
+        },
+        {
+          "attempt_id": "C09-control-21-slot",
+          "status": "passed",
+          "warmup": false,
+          "memory": {
+            "process_id": 51793,
+            "sampling_interval_ms": 10,
+            "sample_limit": 60000,
+            "samples": [
+              {
+                "elapsed_ms": 0.018458,
+                "value": 14483456,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 0.056167,
+                "value": 14483456,
+                "reason": null
+              }
+            ],
+            "sampler_error": null
+          },
+          "reason": null,
+          "metrics": {
+            "baseline_rss_bytes": {
+              "value": 14483456.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "current process RSS before model verification/load; sampler thread included",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "peak_rss_bytes": {
+              "value": 14483456.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "observed maximum RSS over the complete model session, including warmup and unload; sampled lower bound",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "post_unload_rss_bytes": {
+              "value": 14483456.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "current process RSS after the synchronous session returned and all engine handles were dropped; sampler thread still present",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "rss_max_sample_gap_ms": {
+              "value": 0.037709000000000006,
+              "reason": null,
+              "unit": "ms",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            },
+            "rss_sample_count": {
+              "value": 2.0,
+              "reason": null,
+              "unit": "count",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            },
+            "rss_sampling_interval_ms": {
+              "value": 10.0,
+              "reason": null,
+              "unit": "ms",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            }
+          },
+          "quality": "partial synchronous smoke operation",
+          "terminal_count": null,
+          "sdk_stopped": null
+        },
+        {
+          "attempt_id": "C09-control-22-slot",
+          "status": "passed",
+          "warmup": false,
+          "memory": {
+            "process_id": 51793,
+            "sampling_interval_ms": 10,
+            "sample_limit": 60000,
+            "samples": [
+              {
+                "elapsed_ms": 0.012333,
+                "value": 14483456,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 0.075083,
+                "value": 14483456,
+                "reason": null
+              }
+            ],
+            "sampler_error": null
+          },
+          "reason": null,
+          "metrics": {
+            "baseline_rss_bytes": {
+              "value": 14483456.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "current process RSS before model verification/load; sampler thread included",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "peak_rss_bytes": {
+              "value": 14483456.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "observed maximum RSS over the complete model session, including warmup and unload; sampled lower bound",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "post_unload_rss_bytes": {
+              "value": 14483456.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "current process RSS after the synchronous session returned and all engine handles were dropped; sampler thread still present",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "rss_max_sample_gap_ms": {
+              "value": 0.06275,
+              "reason": null,
+              "unit": "ms",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            },
+            "rss_sample_count": {
+              "value": 2.0,
+              "reason": null,
+              "unit": "count",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            },
+            "rss_sampling_interval_ms": {
+              "value": 10.0,
+              "reason": null,
+              "unit": "ms",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            }
+          },
+          "quality": "partial synchronous smoke operation",
+          "terminal_count": null,
+          "sdk_stopped": null
+        },
+        {
+          "attempt_id": "C09-control-23-slot",
+          "status": "passed",
+          "warmup": false,
+          "memory": {
+            "process_id": 51793,
+            "sampling_interval_ms": 10,
+            "sample_limit": 60000,
+            "samples": [
+              {
+                "elapsed_ms": 0.010166999999999999,
+                "value": 14483456,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 0.04875,
+                "value": 14483456,
+                "reason": null
+              }
+            ],
+            "sampler_error": null
+          },
+          "reason": null,
+          "metrics": {
+            "baseline_rss_bytes": {
+              "value": 14483456.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "current process RSS before model verification/load; sampler thread included",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "peak_rss_bytes": {
+              "value": 14483456.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "observed maximum RSS over the complete model session, including warmup and unload; sampled lower bound",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "post_unload_rss_bytes": {
+              "value": 14483456.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "current process RSS after the synchronous session returned and all engine handles were dropped; sampler thread still present",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "rss_max_sample_gap_ms": {
+              "value": 0.038583000000000006,
+              "reason": null,
+              "unit": "ms",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            },
+            "rss_sample_count": {
+              "value": 2.0,
+              "reason": null,
+              "unit": "count",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            },
+            "rss_sampling_interval_ms": {
+              "value": 10.0,
+              "reason": null,
+              "unit": "ms",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            }
+          },
+          "quality": "partial synchronous smoke operation",
+          "terminal_count": null,
+          "sdk_stopped": null
+        },
+        {
+          "attempt_id": "C09-control-24-slot",
+          "status": "passed",
+          "warmup": false,
+          "memory": {
+            "process_id": 51793,
+            "sampling_interval_ms": 10,
+            "sample_limit": 60000,
+            "samples": [
+              {
+                "elapsed_ms": 0.003416,
+                "value": 13746176,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 0.020291,
+                "value": 13746176,
+                "reason": null
+              }
+            ],
+            "sampler_error": null
+          },
+          "reason": null,
+          "metrics": {
+            "baseline_rss_bytes": {
+              "value": 13746176.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "current process RSS before model verification/load; sampler thread included",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "peak_rss_bytes": {
+              "value": 13746176.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "observed maximum RSS over the complete model session, including warmup and unload; sampled lower bound",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "post_unload_rss_bytes": {
+              "value": 13746176.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "current process RSS after the synchronous session returned and all engine handles were dropped; sampler thread still present",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "rss_max_sample_gap_ms": {
+              "value": 0.016875,
+              "reason": null,
+              "unit": "ms",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            },
+            "rss_sample_count": {
+              "value": 2.0,
+              "reason": null,
+              "unit": "count",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            },
+            "rss_sampling_interval_ms": {
+              "value": 10.0,
+              "reason": null,
+              "unit": "ms",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            }
+          },
+          "quality": "partial synchronous smoke operation",
+          "terminal_count": null,
+          "sdk_stopped": null
+        },
+        {
+          "attempt_id": "C09-control-25-slot",
+          "status": "passed",
+          "warmup": false,
+          "memory": {
+            "process_id": 51793,
+            "sampling_interval_ms": 10,
+            "sample_limit": 60000,
+            "samples": [
+              {
+                "elapsed_ms": 0.002333,
+                "value": 13746176,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 0.012291,
+                "value": 13746176,
+                "reason": null
+              }
+            ],
+            "sampler_error": null
+          },
+          "reason": null,
+          "metrics": {
+            "baseline_rss_bytes": {
+              "value": 13746176.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "current process RSS before model verification/load; sampler thread included",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "peak_rss_bytes": {
+              "value": 13746176.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "observed maximum RSS over the complete model session, including warmup and unload; sampled lower bound",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "post_unload_rss_bytes": {
+              "value": 13746176.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "current process RSS after the synchronous session returned and all engine handles were dropped; sampler thread still present",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "rss_max_sample_gap_ms": {
+              "value": 0.009958,
+              "reason": null,
+              "unit": "ms",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            },
+            "rss_sample_count": {
+              "value": 2.0,
+              "reason": null,
+              "unit": "count",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            },
+            "rss_sampling_interval_ms": {
+              "value": 10.0,
+              "reason": null,
+              "unit": "ms",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            }
+          },
+          "quality": "partial synchronous smoke operation",
+          "terminal_count": null,
+          "sdk_stopped": null
+        },
+        {
+          "attempt_id": "C09-control-26-slot",
+          "status": "passed",
+          "warmup": false,
+          "memory": {
+            "process_id": 51793,
+            "sampling_interval_ms": 10,
+            "sample_limit": 60000,
+            "samples": [
+              {
+                "elapsed_ms": 0.002042,
+                "value": 13746176,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 0.015625,
+                "value": 13746176,
+                "reason": null
+              }
+            ],
+            "sampler_error": null
+          },
+          "reason": null,
+          "metrics": {
+            "baseline_rss_bytes": {
+              "value": 13746176.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "current process RSS before model verification/load; sampler thread included",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "peak_rss_bytes": {
+              "value": 13746176.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "observed maximum RSS over the complete model session, including warmup and unload; sampled lower bound",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "post_unload_rss_bytes": {
+              "value": 13746176.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "current process RSS after the synchronous session returned and all engine handles were dropped; sampler thread still present",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "rss_max_sample_gap_ms": {
+              "value": 0.013583,
+              "reason": null,
+              "unit": "ms",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            },
+            "rss_sample_count": {
+              "value": 2.0,
+              "reason": null,
+              "unit": "count",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            },
+            "rss_sampling_interval_ms": {
+              "value": 10.0,
+              "reason": null,
+              "unit": "ms",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            }
+          },
+          "quality": "partial synchronous smoke operation",
+          "terminal_count": null,
+          "sdk_stopped": null
+        },
+        {
+          "attempt_id": "C09-control-27-slot",
+          "status": "passed",
+          "warmup": false,
+          "memory": {
+            "process_id": 51793,
+            "sampling_interval_ms": 10,
+            "sample_limit": 60000,
+            "samples": [
+              {
+                "elapsed_ms": 0.132833,
+                "value": 13762560,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 0.2625,
+                "value": 13762560,
+                "reason": null
+              }
+            ],
+            "sampler_error": null
+          },
+          "reason": null,
+          "metrics": {
+            "baseline_rss_bytes": {
+              "value": 13762560.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "current process RSS before model verification/load; sampler thread included",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "peak_rss_bytes": {
+              "value": 13762560.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "observed maximum RSS over the complete model session, including warmup and unload; sampled lower bound",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "post_unload_rss_bytes": {
+              "value": 13762560.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "current process RSS after the synchronous session returned and all engine handles were dropped; sampler thread still present",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "rss_max_sample_gap_ms": {
+              "value": 0.129667,
+              "reason": null,
+              "unit": "ms",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            },
+            "rss_sample_count": {
+              "value": 2.0,
+              "reason": null,
+              "unit": "count",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            },
+            "rss_sampling_interval_ms": {
+              "value": 10.0,
+              "reason": null,
+              "unit": "ms",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            }
+          },
+          "quality": "partial synchronous smoke operation",
+          "terminal_count": null,
+          "sdk_stopped": null
+        },
+        {
+          "attempt_id": "C09-control-28-slot",
+          "status": "passed",
+          "warmup": false,
+          "memory": {
+            "process_id": 51793,
+            "sampling_interval_ms": 10,
+            "sample_limit": 60000,
+            "samples": [
+              {
+                "elapsed_ms": 0.012083,
+                "value": 13762560,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 0.05325,
+                "value": 13762560,
+                "reason": null
+              }
+            ],
+            "sampler_error": null
+          },
+          "reason": null,
+          "metrics": {
+            "baseline_rss_bytes": {
+              "value": 13762560.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "current process RSS before model verification/load; sampler thread included",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "peak_rss_bytes": {
+              "value": 13762560.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "observed maximum RSS over the complete model session, including warmup and unload; sampled lower bound",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "post_unload_rss_bytes": {
+              "value": 13762560.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "current process RSS after the synchronous session returned and all engine handles were dropped; sampler thread still present",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "rss_max_sample_gap_ms": {
+              "value": 0.041166999999999995,
+              "reason": null,
+              "unit": "ms",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            },
+            "rss_sample_count": {
+              "value": 2.0,
+              "reason": null,
+              "unit": "count",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            },
+            "rss_sampling_interval_ms": {
+              "value": 10.0,
+              "reason": null,
+              "unit": "ms",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            }
+          },
+          "quality": "partial synchronous smoke operation",
+          "terminal_count": null,
+          "sdk_stopped": null
+        },
+        {
+          "attempt_id": "C09-control-29-slot",
+          "status": "passed",
+          "warmup": false,
+          "memory": {
+            "process_id": 51793,
+            "sampling_interval_ms": 10,
+            "sample_limit": 60000,
+            "samples": [
+              {
+                "elapsed_ms": 0.012917,
+                "value": 13778944,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 0.135417,
+                "value": 13778944,
+                "reason": null
+              }
+            ],
+            "sampler_error": null
+          },
+          "reason": null,
+          "metrics": {
+            "baseline_rss_bytes": {
+              "value": 13778944.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "current process RSS before model verification/load; sampler thread included",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "peak_rss_bytes": {
+              "value": 13778944.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "observed maximum RSS over the complete model session, including warmup and unload; sampled lower bound",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "post_unload_rss_bytes": {
+              "value": 13778944.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "current process RSS after the synchronous session returned and all engine handles were dropped; sampler thread still present",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "rss_max_sample_gap_ms": {
+              "value": 0.12250000000000001,
+              "reason": null,
+              "unit": "ms",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            },
+            "rss_sample_count": {
+              "value": 2.0,
+              "reason": null,
+              "unit": "count",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            },
+            "rss_sampling_interval_ms": {
+              "value": 10.0,
+              "reason": null,
+              "unit": "ms",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            }
+          },
+          "quality": "partial synchronous smoke operation",
+          "terminal_count": null,
+          "sdk_stopped": null
+        },
+        {
+          "attempt_id": "C09-control-30-slot",
+          "status": "passed",
+          "warmup": false,
+          "memory": {
+            "process_id": 51793,
+            "sampling_interval_ms": 10,
+            "sample_limit": 60000,
+            "samples": [
+              {
+                "elapsed_ms": 0.005667,
+                "value": 13795328,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 0.022042,
+                "value": 13795328,
+                "reason": null
+              }
+            ],
+            "sampler_error": null
+          },
+          "reason": null,
+          "metrics": {
+            "baseline_rss_bytes": {
+              "value": 13795328.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "current process RSS before model verification/load; sampler thread included",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "peak_rss_bytes": {
+              "value": 13795328.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "observed maximum RSS over the complete model session, including warmup and unload; sampled lower bound",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "post_unload_rss_bytes": {
+              "value": 13795328.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "current process RSS after the synchronous session returned and all engine handles were dropped; sampler thread still present",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "rss_max_sample_gap_ms": {
+              "value": 0.016375,
+              "reason": null,
+              "unit": "ms",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            },
+            "rss_sample_count": {
+              "value": 2.0,
+              "reason": null,
+              "unit": "count",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            },
+            "rss_sampling_interval_ms": {
+              "value": 10.0,
+              "reason": null,
+              "unit": "ms",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            }
+          },
+          "quality": "partial synchronous smoke operation",
+          "terminal_count": null,
+          "sdk_stopped": null
+        },
+        {
+          "attempt_id": "C09-control-31-slot",
+          "status": "passed",
+          "warmup": false,
+          "memory": {
+            "process_id": 51793,
+            "sampling_interval_ms": 10,
+            "sample_limit": 60000,
+            "samples": [
+              {
+                "elapsed_ms": 0.005915999999999999,
+                "value": 13795328,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 0.08545799999999999,
+                "value": 13795328,
+                "reason": null
+              }
+            ],
+            "sampler_error": null
+          },
+          "reason": null,
+          "metrics": {
+            "baseline_rss_bytes": {
+              "value": 13795328.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "current process RSS before model verification/load; sampler thread included",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "peak_rss_bytes": {
+              "value": 13795328.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "observed maximum RSS over the complete model session, including warmup and unload; sampled lower bound",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "post_unload_rss_bytes": {
+              "value": 13795328.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "current process RSS after the synchronous session returned and all engine handles were dropped; sampler thread still present",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "rss_max_sample_gap_ms": {
+              "value": 0.07954199999999999,
+              "reason": null,
+              "unit": "ms",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            },
+            "rss_sample_count": {
+              "value": 2.0,
+              "reason": null,
+              "unit": "count",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            },
+            "rss_sampling_interval_ms": {
+              "value": 10.0,
+              "reason": null,
+              "unit": "ms",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            }
+          },
+          "quality": "partial synchronous smoke operation",
+          "terminal_count": null,
+          "sdk_stopped": null
+        },
+        {
+          "attempt_id": "C09-control-32-slot",
+          "status": "passed",
+          "warmup": false,
+          "memory": {
+            "process_id": 51793,
+            "sampling_interval_ms": 10,
+            "sample_limit": 60000,
+            "samples": [
+              {
+                "elapsed_ms": 0.002417,
+                "value": 13795328,
+                "reason": null
+              },
+              {
+                "elapsed_ms": 0.010709,
+                "value": 13795328,
+                "reason": null
+              }
+            ],
+            "sampler_error": null
+          },
+          "reason": null,
+          "metrics": {
+            "baseline_rss_bytes": {
+              "value": 13795328.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "current process RSS before model verification/load; sampler thread included",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "peak_rss_bytes": {
+              "value": 13795328.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "observed maximum RSS over the complete model session, including warmup and unload; sampled lower bound",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "post_unload_rss_bytes": {
+              "value": 13795328.0,
+              "reason": null,
+              "unit": "bytes",
+              "scope": "current process RSS after the synchronous session returned and all engine handles were dropped; sampler thread still present",
+              "tool": "mach task_info(MACH_TASK_BASIC_INFO).resident_size"
+            },
+            "rss_max_sample_gap_ms": {
+              "value": 0.008292,
+              "reason": null,
+              "unit": "ms",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            },
+            "rss_sample_count": {
+              "value": 2.0,
+              "reason": null,
+              "unit": "count",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            },
+            "rss_sampling_interval_ms": {
+              "value": 10.0,
+              "reason": null,
+              "unit": "ms",
+              "scope": "RSS sampling window metadata; includes baseline and post-unload endpoint reads",
+              "tool": "std::time::Instant / mpsc::recv_timeout"
+            }
+          },
+          "quality": "partial synchronous smoke operation",
+          "terminal_count": null,
+          "sdk_stopped": null
+        }
+      ]
+    },
+    {
+      "id": "C10",
+      "required": true,
+      "status": "not_run",
+      "reason": "not exercised by this smoke probe",
+      "error_code": null,
+      "evidence": [],
+      "attempts": []
+    }
+  ],
+  "summary": [
+    {
+      "case_id": "C01",
+      "total": 0,
+      "successful": 0,
+      "failed": 0,
+      "warmup": 0,
+      "metrics": {},
+      "exclusions": [],
+      "baseline_comparison": null
+    },
+    {
+      "case_id": "C02",
+      "total": 0,
+      "successful": 0,
+      "failed": 0,
+      "warmup": 0,
+      "metrics": {},
+      "exclusions": [],
+      "baseline_comparison": null
+    },
+    {
+      "case_id": "C03",
+      "total": 0,
+      "successful": 0,
+      "failed": 0,
+      "warmup": 0,
+      "metrics": {},
+      "exclusions": [],
+      "baseline_comparison": null
+    },
+    {
+      "case_id": "C04",
+      "total": 0,
+      "successful": 0,
+      "failed": 0,
+      "warmup": 0,
+      "metrics": {},
+      "exclusions": [],
+      "baseline_comparison": null
+    },
+    {
+      "case_id": "C05",
+      "total": 0,
+      "successful": 0,
+      "failed": 0,
+      "warmup": 0,
+      "metrics": {},
+      "exclusions": [],
+      "baseline_comparison": null
+    },
+    {
+      "case_id": "C06",
+      "total": 0,
+      "successful": 0,
+      "failed": 0,
+      "warmup": 0,
+      "metrics": {},
+      "exclusions": [],
+      "baseline_comparison": null
+    },
+    {
+      "case_id": "C07",
+      "total": 0,
+      "successful": 0,
+      "failed": 0,
+      "warmup": 0,
+      "metrics": {},
+      "exclusions": [],
+      "baseline_comparison": null
+    },
+    {
+      "case_id": "C08",
+      "total": 0,
+      "successful": 0,
+      "failed": 0,
+      "warmup": 0,
+      "metrics": {},
+      "exclusions": [],
+      "baseline_comparison": null
+    },
+    {
+      "case_id": "C09",
+      "total": 33,
+      "successful": 30,
+      "failed": 0,
+      "warmup": 3,
+      "metrics": {
+        "baseline_rss_bytes": {
+          "samples": 30,
+          "min": 13746176.0,
+          "median": 16261120.0,
+          "max": 16433152.0
+        },
+        "peak_rss_bytes": {
+          "samples": 30,
+          "min": 13746176.0,
+          "median": 16261120.0,
+          "max": 16433152.0
+        },
+        "post_unload_rss_bytes": {
+          "samples": 30,
+          "min": 13746176.0,
+          "median": 16261120.0,
+          "max": 16433152.0
+        },
+        "rss_max_sample_gap_ms": {
+          "samples": 30,
+          "min": 0.008292,
+          "median": 0.037250000000000005,
+          "max": 0.13370800000000002
+        },
+        "rss_sample_count": {
+          "samples": 30,
+          "min": 2.0,
+          "median": 2.0,
+          "max": 2.0
+        },
+        "rss_sampling_interval_ms": {
+          "samples": 30,
+          "min": 10.0,
+          "median": 10.0,
+          "max": 10.0
+        }
+      },
+      "exclusions": [
+        "C09-control-0-slot: warmup",
+        "C09-control-1-slot: warmup",
+        "C09-control-2-slot: warmup"
+      ],
+      "baseline_comparison": null
+    },
+    {
+      "case_id": "C10",
+      "total": 0,
+      "successful": 0,
+      "failed": 0,
+      "warmup": 0,
+      "metrics": {},
+      "exclusions": [],
+      "baseline_comparison": null
+    }
+  ],
+  "decision": {
+    "status": "blocked",
+    "incomplete_cases": [
+      "C01",
+      "C02",
+      "C03",
+      "C04",
+      "C05",
+      "C06",
+      "C07",
+      "C08",
+      "C09",
+      "C10"
+    ],
+    "reason": "partial synchronous smoke; full conformance, streaming, cancellation, resource and quality gates remain open",
+    "reviewer": "automatic smoke runner; acceptance review pending",
+    "evidence": []
+  },
+  "reproduction": {
+    "command": "mj-llm-n0 memory-control EMBEDDING GENERATION CACHE --report REPORT --control Harness",
+    "settings": "diagnostic only; role-matched 3-slot rounds; original retention v1 unchanged; own VM + all malloc zones; after exposure wait5s -> malloc_zone_pressure_relief(NULL,0) -> wait5s; no intervening inference; no SDK ownership claim for process malloc stats",
+    "package_sha256": null,
+    "measurement_tools": {
+      "device_metadata": "macOS sysctl/sw_vers/date; before measurement",
+      "rss": "mach task_info(MACH_TASK_BASIC_INFO).resident_size; 10ms target; per-process sampled window",
+      "std::time::Instant": "rustc 1.95.0 (59807616e 2026-04-14)"
+    },
+    "logs": []
+  }
+}

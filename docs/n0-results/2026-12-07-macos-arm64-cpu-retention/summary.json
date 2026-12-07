@@ -1,0 +1,243 @@
+{
+  "record_type": "same_process_repeated_replacement_retention",
+  "date": "2026-12-07",
+  "scope": "1 conditioning + 10 measured E/G/E rounds; 33 model sessions in one process; fixed synthetic text/image/generation fixtures",
+  "environment": {
+    "os": "macos",
+    "os_build": "26A434",
+    "architecture": "aarch64",
+    "hardware": "MacBookPro17,1",
+    "ram_bytes": 17179869184,
+    "cpu": "Apple M1",
+    "gpu": "not_observed; CPU adapter",
+    "power": "not_observed",
+    "thermal": "not_observed",
+    "background_load": "not_observed",
+    "toolchain": "rustc 1.95.0 (59807616e 2026-04-14)",
+    "compiler": "Apple clang version 21.0.0 (clang-2100.1.1.101)",
+    "build_profile": "release",
+    "features": [
+      "native-macos"
+    ]
+  },
+  "source": {
+    "commit": "46bc705238b10ff0cebcd359d15b14a9ee73abf5",
+    "dirty": true,
+    "patch_sha256": "4d30e03268784a62ae85d4c6f93dd194d0ddc3151003ecc8c31e993389fa2f4c",
+    "source_sha256": {
+      "Cargo.lock": "cb9161cdf2784ac4c7319dc9b01c4aa68ac37bec6bb67d7fc730b9fc8c315d54",
+      "Cargo.toml": "d041d5a652c7a4eb8538fcd939bcae5c186edfd0b40e82990a0d18266c8060d8",
+      "catalog/n0.lock.json": "c9b0c74e1714af30d2ed627269de5ae6eac1d6984db1a73da5c5fe3222c1892f",
+      "crates/app-core/Cargo.toml": "4044f48d60154014a6bd53e250e4df47af6b0e2cd8ee9fc62551fdd10cc446b7",
+      "crates/app-core/src/capability.rs": "786821d48310059f39539075ad07d20f073054acfcc789b4d62eb7381879eff0",
+      "crates/app-core/src/embedding.rs": "836f6824a04ef68ce62dfbcef84e5cf6fcbf98450fac08cd1c1801aca62c476e",
+      "crates/app-core/src/integrity.rs": "795f64acdc1e3d20f10c1f4d96e3bed636fb449f37c43a2bc8d5b00ef4f70724",
+      "crates/app-core/src/lib.rs": "322892cbe7dbcff01d129324c25a44986f9ee40bcf0a89ada61aad9a2bc8bb17",
+      "crates/app-core/src/pin.rs": "10d4f7209b48d54d18785c53df8ac61b3093681f8a83e42cdd1019f24862b8c5",
+      "crates/app-core/tests/integrity.rs": "5fdf538da3a7f4573ad574bda3511554c7b0ef9c82cb9281faf4793d3c653e70",
+      "crates/n0-probe/Cargo.toml": "fb5c5627610fdd54d0b3be1345c33ff919ff957e5bdb8252ba383431ab8dbcc1",
+      "crates/n0-probe/build.rs": "8a565b86853bfb33674e9f7c8c096b5c3ebe0c6795c553856a5bef8dbed65f37",
+      "crates/n0-probe/src/admission.rs": "ec0eb5bd3837c822fc00ca6e8c2a8707ec98c7dc350d23cc65025e84c1fe915f",
+      "crates/n0-probe/src/benchmark.rs": "55b8abf2401319fcc14f4c0af522b4c1a56b3fb9009a743c74b8905196cc218b",
+      "crates/n0-probe/src/export.rs": "0e4147d0143b75194889b92d8436b36d9f3351470c5c2bd97e4a911801fd0a45",
+      "crates/n0-probe/src/lib.rs": "3cdc720cdcf9f2e0627a870c97668a2cf66eb0b5b9cce9f45d34bbf3da0ec8c2",
+      "crates/n0-probe/src/main.rs": "bcd853b3d1f73502d6e790f8f90dba54ebe8050964c57c3e97e09af8b1c9f60e",
+      "crates/n0-probe/src/memory.rs": "dab1c83c1a306ef6cb4115770432389565e3b0d2d51e5ace89a806d36464e61f",
+      "crates/n0-probe/src/report.rs": "1fddae1ad083d31d980c70ab28e8cce56bf2d889ed534f847d8e919e6b4a561e",
+      "crates/n0-probe/src/report_context.rs": "3b7f560a564a71309491b9cadbe9a13d288d1c05a2d20594ea258b2ec64bff58",
+      "crates/n0-probe/src/retention.rs": "5802962516bf6890e406385395da9c372c6418a0b9af228fbb4d5ddbe8609a68",
+      "crates/n0-probe/src/runner.rs": "cf9c4a79c157605f467b6e19631fbf9ec4a652c2e170198e385fbdba7ea66a30",
+      "crates/n0-probe/src/sequential.rs": "1d6b90f8a71ef712ef26b396d8d6c6fa2302371ea571e6a68794d3ec8994343f",
+      "crates/n0-probe/tests/cli.rs": "34adcd9fb07108bfc1df3bdbbb432e63f5d2e7e50679ef32b28a4da82c7af60c",
+      "crates/n0-probe/tests/native.rs": "051e78079f4ff36320414acfc767889a02a1916356eb0930bf4a4b448df83f9e",
+      "crates/n0-probe/tests/report.rs": "b8957216f32829f4ab1af6cf7fc12092b7c99551a6346c46115dc3b5d53ca680",
+      "crates/runtime-litert/Cargo.toml": "2047b64757b15527ea9e31c71f488cb1022d43996261b100d343c5909c570a1b",
+      "crates/runtime-litert/build.rs": "af3205df72b22113ed39ab0250c87827f75fb79970ef0e90a12e1af40d5c52a0",
+      "crates/runtime-litert/native/bridge.cc": "82520104f591a53f1df63dc696a7385da7ef99676eb4415988d576d9b95c1265",
+      "crates/runtime-litert/src/generation.rs": "d1cdf5f08281fc18bb785872ab463a07320eb3a5ae174ce75ed855e65a4ca496",
+      "crates/runtime-litert/src/lib.rs": "179bc1ed668d405bfcbfa3b0b4860602c17f7aeb665b366912400ec64bc01977",
+      "crates/runtime-litert/src/load.rs": "34ba4b3aaca9e8fa80b190fbb0dfa37ecd4e0fe47a5bf64a0735b7fc6eee1b28",
+      "crates/runtime-litert/src/native.rs": "85d3cc155c5658e4ee653ce81960cdebc184b8e912115b74aad5d438efaead74",
+      "fixtures/n0/README.en.md": "8bec89e54bcc31318586b89c116a5b71ef4fd85ae6c69a2ebbcb55c869ec8cf1",
+      "fixtures/n0/README.ja.md": "7885811d782b01ed85576c1aa53f699f1fd458206bb46d63d1e0f6649629d2bf",
+      "fixtures/n0/README.ko.md": "545e111c9426718612a2a1daf11802e5bd0bc7ffd7bbfa259ef8db846828eb9f",
+      "fixtures/n0/README.md": "66ec1a329720191e0234b718a16a303f30a85fa64a29acb1fd12a6f4c25f5a64",
+      "fixtures/n0/red.png": "ca96adb50da6a5f6cbfe03c9c5eb8ad8f1a6c88f526b8a4b9d9d7d3b9ef90157",
+      "fixtures/n0/smoke.json": "7b7b6a6b71812dfb891f72d7a899ba2a0701a004516aa32999e81f0d7dcc3dd2"
+    },
+    "cargo_lock_sha256": "cb9161cdf2784ac4c7319dc9b01c4aa68ac37bec6bb67d7fc730b9fc8c315d54",
+    "binary_sha256": "0f1861380bf4efec7df67bdaa611f66c972c3d6419ca090affcdec30f5920f01"
+  },
+  "policy": {
+    "policy_revision": "n0-retention-v1",
+    "conditioning_rounds": 1,
+    "measured_rounds": 10,
+    "settle_ms": 250,
+    "sample_interval_ms": 100,
+    "max_growth_limit_bytes": 134217728,
+    "final_growth_limit_bytes": 67108864,
+    "slope_limit_bytes_per_round": 4194304,
+    "evaluation": {
+      "verdict": "failed",
+      "max_growth_bytes": 1088765952.0,
+      "final_growth_bytes": 936804352.0,
+      "slope_bytes_per_round": 109212367.9030303
+    }
+  },
+  "duration_seconds": 254.309201958,
+  "native_test_duration_seconds": 254.74,
+  "process_id": 43448,
+  "settled_rss_bytes": [
+    168411136,
+    319930368,
+    325550080,
+    331628544,
+    1158545408,
+    1237368832,
+    1148223488,
+    672088064,
+    1257177088,
+    1255489536,
+    1256734720
+  ],
+  "settled_rss_mib": [
+    160.609375,
+    305.109375,
+    310.46875,
+    316.265625,
+    1104.875,
+    1180.046875,
+    1095.03125,
+    640.953125,
+    1198.9375,
+    1197.328125,
+    1198.515625
+  ],
+  "sample_capacity_bytes": [
+    131072,
+    245760,
+    360448,
+    425984,
+    491520,
+    573440,
+    655360,
+    737280,
+    802816,
+    868352,
+    933888
+  ],
+  "rss_raw_sample_count": 20423,
+  "largest_rss_sampling_gap_ms": 180.3102090000002,
+  "evidence_files": {
+    "retention-v2.json": {
+      "sha256": "32c4df586505365b8835b26c99260cbdb742bfea1d0dcd98d30b8a1f1708e77c",
+      "bytes": 3249424
+    },
+    "failure.json": {
+      "sha256": "a6570d4226bc1b7fca9da7d5d67ca63d8802f6ffa42f5006f857fa117be338c6",
+      "bytes": 135
+    }
+  },
+  "checks": {
+    "fixed_sdk_library_headers_and_model_hashes": "passed",
+    "source_and_binary_hashes": "passed",
+    "portable_tests": 51,
+    "native_feature_regression_tests": 50,
+    "native_repeated_replacement_tests": 1,
+    "fmt": "passed",
+    "clippy_default": "passed",
+    "clippy_native": "passed",
+    "raw_retention_admission_rss_and_statistics_independently_recomputed": "passed",
+    "historical_v2_and_cli_compatibility": "passed"
+  },
+  "retention_verdict": "failed",
+  "n0_decision": "blocked",
+  "limitations": [
+    "bounded run of 10 measured rounds, not hours of endurance or leak-free proof",
+    "retained RSS includes harness samples, allocator and SDK caches; no allocator trimming or subtraction",
+    "settled checkpoint is maximum of three reads after fixed 250ms wait, not proven steady state",
+    "sampled peaks may miss spikes; OS page cache, thermal/power/background uncontrolled"
+  ],
+  "remaining": [
+    "hours-long/multiple-process replication and broader workloads",
+    "OS memory pressure/thermal and product reservation",
+    "streaming/cancellation/deadline, quality and other platforms"
+  ],
+  "growth_mib": {
+    "max_growth_bytes": 1038.328125,
+    "final_growth_bytes": 893.40625,
+    "slope_bytes_per_round": 104.1530303030303
+  },
+  "retained_sample_capacity_growth_bytes": 802816,
+  "largest_admission_projected_bytes": 3941924864,
+  "stage_post_unload_rss_mib": [
+    [
+      175.625,
+      1016.984375,
+      160.59375
+    ],
+    [
+      312.265625,
+      1015.21875,
+      307.96875
+    ],
+    [
+      310.421875,
+      974.859375,
+      312.453125
+    ],
+    [
+      311.8125,
+      1125.625,
+      316.65625
+    ],
+    [
+      318.75,
+      1208.09375,
+      1135.609375
+    ],
+    [
+      910.84375,
+      1034.15625,
+      1180.0
+    ],
+    [
+      1079.078125,
+      1042.59375,
+      1095.03125
+    ],
+    [
+      1027.5,
+      1199.953125,
+      645.5
+    ],
+    [
+      540.046875,
+      1052.609375,
+      1198.9375
+    ],
+    [
+      1199.328125,
+      1183.203125,
+      1197.328125
+    ],
+    [
+      1197.546875,
+      1207.734375,
+      1198.53125
+    ]
+  ],
+  "investigation": [
+    "all 33 ownership scopes reached synchronous unload; source Drop calls C close/delete, but SDK internal reclamation is not proven by RSS",
+    "retained RSS sample Vec capacity grew 802816 bytes; this diagnostic alone does not account for the approximately 1GiB observed RSS increase",
+    "nonmonotonic drops and later high residency observed; cache/allocator/SDK/OS attribution requires controlled follow-up",
+    "retain fixed policy failure; no forced allocator trim or threshold relaxation applied"
+  ],
+  "local_log_hashes": {
+    "native-retention.log": "3a8ff134c19669ca1d57b905c65d8507d890bb6e1d7bb7cc515425e8d5643387",
+    "portable-tests.log": "3405676ef44c519c6874dd74e5bc92125e4f2a5981c1e686fa25e73129c524be",
+    "native-regression.log": "f0069355859f904af58132cc2ecbfe89b9fe3dc8552f74fbd8272e8e7aa692cb",
+    "clippy.log": "59e339d2aa27cd2222fead9549dbc67b0a6e0d10e368fb0ddf49b9c9ba0ac0a3",
+    "clippy-native.log": "2ef8d6e4b25c1ec44b9ea758ea61bf7ee163e44ba8c739589905c1c179cde7e4"
+  }
+}

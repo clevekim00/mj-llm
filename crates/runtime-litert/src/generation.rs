@@ -11,10 +11,19 @@ impl GenerationEngine {
     pub fn unload(self) {}
 
     pub fn load(model: &VerifiedGenerationModel, cache: &Path) -> Result<Self, RuntimeError> {
+        Self::load_profiled(model, cache, &mut crate::load::LoadTimings::default())
+    }
+
+    pub fn load_profiled(
+        model: &VerifiedGenerationModel,
+        cache: &Path,
+        timings: &mut crate::load::LoadTimings,
+    ) -> Result<Self, RuntimeError> {
+        *timings = crate::load::LoadTimings::default();
         #[cfg(feature = "native-macos")]
         {
             Ok(Self {
-                inner: crate::native::NativeGenerator::load(model, cache)?,
+                inner: crate::native::NativeGenerator::load(model, cache, timings)?,
             })
         }
         #[cfg(not(feature = "native-macos"))]

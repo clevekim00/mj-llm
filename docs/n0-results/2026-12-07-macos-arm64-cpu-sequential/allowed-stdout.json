@@ -1,0 +1,107 @@
+{
+  "process_id": 39672,
+  "product_verified": false,
+  "runs": [
+    {
+      "architecture": "aarch64",
+      "artifact_revision": "e301f74d5551b0c2641bd5cb4652a76239d5c5f8",
+      "artifact_sha256": "92dcbea108899e5d6e30d919b0744f90d9967e80c67a4ab5503ac16d54f62eb0",
+      "backend": "cpu",
+      "dimension": 768,
+      "embedding_space_id": "sha256:c979fed68455a9280a84f0eaa9d1727ff837aa273655f45654abb9262a54f0bc",
+      "fixture": "n0-synthetic-v1",
+      "os": "macos",
+      "product_verified": false,
+      "profile": "n0-litert018-textvision-cpu-f32-768-v1",
+      "profile_quality_status": "experimental-prefix-not-production-validated",
+      "remaining": [
+        "cancellation",
+        "retrieval quality corpus",
+        "resource pressure",
+        "other platform devices"
+      ],
+      "runs": [
+        {
+          "image_norm": 0.9999998536515331,
+          "inference_ms": 2292,
+          "negative_cosine": 0.6651899161838934,
+          "positive_cosine": 0.8929744743500209,
+          "repeat_cosine": 0.9999999999999999
+        }
+      ],
+      "schema_version": 1,
+      "sdk_revision": "b2f686e2ed4718fb84ec398a61dd59ca0f0aff27",
+      "sdk_version": "0.18.0",
+      "status": "embedding_smoke_passed",
+      "verification_ms": 3214
+    },
+    {
+      "architecture": "aarch64",
+      "artifact_revision": "a3c5d805ae362dff7f580bc25f2dfb9a5a7eaa76",
+      "artifact_sha256": "555579ff2f4fd13379abe69c1c3ab5200f7338bc92471557f1d6614a6e5ab0b4",
+      "backend": "cpu",
+      "context_tokens": 512,
+      "generation_ms": 9525,
+      "load_and_reverify_ms": 4140,
+      "max_output_tokens": 32,
+      "os": "macos",
+      "product_verified": false,
+      "remaining": [
+        "streaming first-token timing",
+        "cancellation",
+        "generation quality corpus",
+        "other platform devices"
+      ],
+      "response": {
+        "content": [
+          {
+            "text": "<think>\n\n</think>\n\n2 + 2 = 4",
+            "type": "text"
+          }
+        ],
+        "role": "assistant"
+      },
+      "sampler": "top_p_sampler,k=1,p=1,temperature=1,seed=0",
+      "schema_version": 1,
+      "sdk_revision": "b2f686e2ed4718fb84ec398a61dd59ca0f0aff27",
+      "status": "generation_smoke_passed",
+      "thinking": false,
+      "unload_ms": 46
+    },
+    {
+      "architecture": "aarch64",
+      "artifact_revision": "e301f74d5551b0c2641bd5cb4652a76239d5c5f8",
+      "artifact_sha256": "92dcbea108899e5d6e30d919b0744f90d9967e80c67a4ab5503ac16d54f62eb0",
+      "backend": "cpu",
+      "dimension": 768,
+      "embedding_space_id": "sha256:c979fed68455a9280a84f0eaa9d1727ff837aa273655f45654abb9262a54f0bc",
+      "fixture": "n0-synthetic-v1",
+      "os": "macos",
+      "product_verified": false,
+      "profile": "n0-litert018-textvision-cpu-f32-768-v1",
+      "profile_quality_status": "experimental-prefix-not-production-validated",
+      "remaining": [
+        "cancellation",
+        "retrieval quality corpus",
+        "resource pressure",
+        "other platform devices"
+      ],
+      "runs": [
+        {
+          "image_norm": 0.9999998536515331,
+          "inference_ms": 2572,
+          "negative_cosine": 0.6651899161838934,
+          "positive_cosine": 0.8929744743500209,
+          "repeat_cosine": 0.9999999999999999
+        }
+      ],
+      "schema_version": 1,
+      "sdk_revision": "b2f686e2ed4718fb84ec398a61dd59ca0f0aff27",
+      "sdk_version": "0.18.0",
+      "status": "embedding_smoke_passed",
+      "verification_ms": 3150
+    }
+  ],
+  "schema_version": 1,
+  "status": "sequential_smoke_passed"
+}

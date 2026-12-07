@@ -1,0 +1,54 @@
+Control: generation
+PID: 53025
+Phase: after final retention checkpoint, no further model calls; tail interval observer
+Tool: /usr/bin/vmmap -summary; Report Version 7
+Units: vmmap display K/M/G; virtual size is not live allocation or resident size
+Snapshots traverse changing regions; do not sum these with task_info at a different timestamp.
+
+Physical footprint:         1.0G
+Physical footprint (peak):  1.0G
+
+                                VIRTUAL RESIDENT    DIRTY  SWAPPED VOLATILE   NONVOL    EMPTY   REGION
+REGION TYPE                        SIZE     SIZE     SIZE     SIZE     SIZE     SIZE     SIZE    COUNT (non-coalesced)
+===========                     ======= ========    =====  ======= ========   ======    =====  =======
+Deferred Reclaim                  64.0M      32K      32K       0K       0K       0K       0K        1
+Guard                            385.0G       0K       0K       0K       0K       0K       0K        1
+Malloc Guard Page                 4080K       0K       0K       0K       0K       0K       0K        4         see MALLOC ZONE table below
+Malloc Large (empty)             975.4M   189.8M   189.8M   129.7M       0K       0K       0K       62         see MALLOC ZONE table below
+Malloc Metadata                    160K      48K      48K     112K       0K       0K       0K        3         see MALLOC ZONE table below
+Malloc Metadata metadata          2192K     496K     496K    1024K       0K       0K       0K        4         see MALLOC ZONE table below
+Malloc Small                      68.0M    7808K    7456K    37.0M       0K       0K       0K       19         see MALLOC ZONE table below
+Malloc Small (empty)              16.0M      80K      64K    3120K       0K       0K       0K        4         see MALLOC ZONE table below
+Malloc Tiny                       4096K      48K      48K     208K       0K       0K       0K        1         see MALLOC ZONE table below
+OS Alloc Once                       32K       0K       0K      16K       0K       0K       0K        1
+Stack                             8160K      32K      32K      64K       0K       0K       0K        1
+Stack Guard                       56.0M       0K       0K       0K       0K       0K       0K        1
+Untagged                           288K       0K       0K      16K       0K       0K       0K        3
+Untagged (reserved)                128K       0K       0K       0K       0K       0K       0K        1         reserved VM address space (unallocated)
+__AUTH                            2572K     200K       0K       48       0K       0K       0K      256
+__AUTH_CONST                      43.9M    4693K       0K       0K       0K       0K       0K      451
+__CTF                               824      824       0K       0K       0K       0K       0K        1
+__DATA                            12.5M     877K     112K     493K       0K       0K       0K      458
+__DATA_CONST                      26.7M    3800K     224K    1061K       0K       0K       0K      451
+__DATA_DIRTY                      2564K     115K      96K     313K       0K       0K       0K      398
+__FONT_DATA                        2352     2352       0K       0K       0K       0K       0K        1
+__LINKEDIT                         1.6G    7808K       0K       0K       0K       0K       0K        3
+__OBJC_RO                        118.0M    7210K       0K       0K       0K       0K       0K        1
+__OBJC_RW                         2735K     464K       0K      47K       0K       0K       0K        1
+__TEXT                           614.2M    96.5M       0K       0K       0K       0K       0K      525
+__TPRO_CONST                       132K      36K      32K      32K       0K       0K       0K        4
+page table in kernel              1042K    1042K    1042K       0K       0K       0K       0K        1
+shared memory                       32K       0K       0K      32K       0K       0K       0K        1
+unused but dirty shlib __DATA      271K      32K      32K     133K       0K       0K       0K       87
+===========                     ======= ========    =====  ======= ========   ======    =====  =======
+TOTAL                            388.6G   320.3M   199.3M   173.2M       0K       0K       0K     2745
+TOTAL, minus reserved VM space   388.6G   320.3M   199.3M   173.2M       0K       0K       0K     2745
+
+                                 VIRTUAL   RESIDENT      DIRTY    SWAPPED ALLOCATION      BYTES DIRTY+SWAP          REGION
+MALLOC ZONE                         SIZE       SIZE       SIZE       SIZE      COUNT  ALLOCATED  FRAG SIZE  % FRAG   COUNT
+===========                      =======  =========  =========  =========  =========  =========  =========  ======  ======
+DefaultMallocZone_<zone>      90.1M      8432K      8064K      41.2M       2913      1222K      47.9M     98%      26
+objc-class_rw_t_<zone>          32K         0K         0K        32K        418        10K        22K     70%       2
+===========                      =======  =========  =========  =========  =========  =========  =========  ======  ======
+TOTAL                              90.1M      8432K      8064K      41.2M       3331      1231K      47.9M     98%      28
+

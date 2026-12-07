@@ -145,6 +145,7 @@ version = "0.1.0"
 dependencies = [
  "mj-llm-core",
  "mj-llm-runtime-litert",
+ "serde",
  "serde_json",
  "tempfile",
 ]

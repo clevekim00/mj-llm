@@ -1,0 +1,275 @@
+{
+  "record_type": "native_load_and_rss_validation",
+  "recorded_date": "2026-12-07",
+  "scope": "macOS arm64 CPU; distinct re-verification/preparation/C ABI open timings and sampled own-process RSS per complete model session",
+  "environment": {
+    "os": "macos",
+    "os_build": "26A434",
+    "architecture": "aarch64",
+    "hardware": "MacBookPro17,1",
+    "ram_bytes": 17179869184,
+    "cpu": "Apple M1",
+    "gpu": "not_observed; CPU adapter",
+    "power": "not_observed",
+    "thermal": "not_observed",
+    "background_load": "not_observed",
+    "toolchain": "rustc 1.95.0 (59807616e 2026-04-14)",
+    "compiler": "Apple clang version 21.0.0 (clang-2100.1.1.101)",
+    "build_profile": "release",
+    "features": [
+      "native-macos"
+    ]
+  },
+  "source": {
+    "commit": "46bc705238b10ff0cebcd359d15b14a9ee73abf5",
+    "dirty": true,
+    "binary_sha256": "efa13c03b6aa8ae5a50b6f193188e48c4b179a438517b879d946375d40ba8286",
+    "source_hashes_match_executed_checkout": true
+  },
+  "checks": {
+    "fixed_sdk_and_model_integrity": "passed",
+    "original_models_unchanged_after_mutation_guard_test": "passed",
+    "fmt": "passed",
+    "portable_tests_passed": 45,
+    "native_feature_regression_tests_passed": 44,
+    "native_integration_tests_passed": 5,
+    "native_suite_duration_seconds": 377.78,
+    "clippy_default": "passed",
+    "clippy_native": "passed",
+    "native_feature_build": "passed",
+    "historical_v2_read_compatibility": "passed",
+    "raw_load_and_rss_statistics_independently_recomputed": "passed",
+    "legacy_stdout_schema": 1,
+    "report_schema": 2
+  },
+  "runs": {
+    "embedding-cold_process": {
+      "report": "embedding-cold_process-v2.json",
+      "run_id": "n0-33169-1796624182710597000",
+      "load_observations_ms": [
+        {
+          "load_ms": 817.963,
+          "reverify_ms": 3457.039083,
+          "load_prepare_ms": 0.144375,
+          "load_and_reverify_ms": 4275.151667
+        },
+        {
+          "load_ms": 608.7340839999999,
+          "reverify_ms": 2999.9555,
+          "load_prepare_ms": 0.160667,
+          "load_and_reverify_ms": 3608.851833
+        },
+        {
+          "load_ms": 628.823833,
+          "reverify_ms": 2922.314042,
+          "load_prepare_ms": 0.17225000000000001,
+          "load_and_reverify_ms": 3551.312791
+        }
+      ],
+      "rss_windows": [
+        {
+          "baseline_rss_bytes": 16072704,
+          "peak_rss_bytes": 473333760,
+          "post_unload_rss_bytes": 156073984,
+          "process_id": 33176,
+          "sample_count": 905,
+          "duration_ms": 10917.459625,
+          "max_sample_gap_ms": 75.64933299999939
+        },
+        {
+          "baseline_rss_bytes": 16007168,
+          "peak_rss_bytes": 596164608,
+          "post_unload_rss_bytes": 168427520,
+          "process_id": 33204,
+          "sample_count": 802,
+          "duration_ms": 9663.103791,
+          "max_sample_gap_ms": 21.295292000000018
+        },
+        {
+          "baseline_rss_bytes": 16039936,
+          "peak_rss_bytes": 573456384,
+          "post_unload_rss_bytes": 173195264,
+          "process_id": 33226,
+          "sample_count": 768,
+          "duration_ms": 9246.137333,
+          "max_sample_gap_ms": 65.77987499999995
+        }
+      ],
+      "decision": "blocked"
+    },
+    "embedding-warm_model": {
+      "report": "embedding-warm_model-v2.json",
+      "run_id": "n0-33249-1796624213338253000",
+      "load_observations_ms": [
+        {
+          "load_ms": 1200.192916,
+          "reverify_ms": 3644.8801670000003,
+          "load_prepare_ms": 0.07037500000000001,
+          "load_and_reverify_ms": 4848.163459
+        }
+      ],
+      "rss_windows": [
+        {
+          "baseline_rss_bytes": 15990784,
+          "peak_rss_bytes": 460832768,
+          "post_unload_rss_bytes": 158253056,
+          "process_id": 33249,
+          "sample_count": 1638,
+          "duration_ms": 20476.675916,
+          "max_sample_gap_ms": 173.18554199999926
+        }
+      ],
+      "decision": "blocked"
+    },
+    "generation-cold_process": {
+      "report": "generation-cold_process-v2.json",
+      "run_id": "n0-33311-1796624234198950000",
+      "load_observations_ms": [
+        {
+          "load_ms": 392.646375,
+          "reverify_ms": 4087.081834,
+          "load_prepare_ms": 0.138542,
+          "load_and_reverify_ms": 4479.870875
+        },
+        {
+          "load_ms": 835.323709,
+          "reverify_ms": 10022.133375,
+          "load_prepare_ms": 6.487792,
+          "load_and_reverify_ms": 10864.146166999999
+        },
+        {
+          "load_ms": 496.12820800000003,
+          "reverify_ms": 3279.344458,
+          "load_prepare_ms": 0.108709,
+          "load_and_reverify_ms": 3775.876917
+        }
+      ],
+      "rss_windows": [
+        {
+          "baseline_rss_bytes": 16056320,
+          "peak_rss_bytes": 1572110336,
+          "post_unload_rss_bytes": 30392320,
+          "process_id": 33318,
+          "sample_count": 3013,
+          "duration_ms": 37019.787792,
+          "max_sample_gap_ms": 82.55854099999942
+        },
+        {
+          "baseline_rss_bytes": 14827520,
+          "peak_rss_bytes": 1597177856,
+          "post_unload_rss_bytes": 56442880,
+          "process_id": 33387,
+          "sample_count": 2630,
+          "duration_ms": 35019.126125,
+          "max_sample_gap_ms": 123.67812499999854
+        },
+        {
+          "baseline_rss_bytes": 16023552,
+          "peak_rss_bytes": 1534279680,
+          "post_unload_rss_bytes": 54509568,
+          "process_id": 33461,
+          "sample_count": 2548,
+          "duration_ms": 34365.041041,
+          "max_sample_gap_ms": 223.32533300000068
+        }
+      ],
+      "decision": "blocked"
+    },
+    "generation-warm_model": {
+      "report": "generation-warm_model-v2.json",
+      "run_id": "n0-33530-1796624343464361000",
+      "load_observations_ms": [
+        {
+          "load_ms": 461.479541,
+          "reverify_ms": 5456.021084,
+          "load_prepare_ms": 1.035,
+          "load_and_reverify_ms": 5918.801625
+        }
+      ],
+      "rss_windows": [
+        {
+          "baseline_rss_bytes": 16023552,
+          "peak_rss_bytes": 1620606976,
+          "post_unload_rss_bytes": 54231040,
+          "process_id": 33530,
+          "sample_count": 13038,
+          "duration_ms": 163978.26037499998,
+          "max_sample_gap_ms": 187.45991700000013
+        }
+      ],
+      "decision": "blocked"
+    }
+  },
+  "measurement_definition": {
+    "load_ms": "C ABI open entry to return, including SDK create; excludes explicit Rust verification and cache/path preparation",
+    "reverify_ms": "mandatory pre-load canonical path, model size and SHA-256 verification",
+    "load_prepare_ms": "Rust cache preparation and C string conversion",
+    "rss_backend": "mach task_info(MACH_TASK_BASIC_INFO).resident_size",
+    "sampling_interval_ms_target": 10,
+    "largest_observed_gap_ms": 223.32533300000068,
+    "peak": "maximum successful RSS sample in the complete model window; lower bound on instantaneous peak",
+    "baseline": "sampler baseline before initial artifact verification/load",
+    "post_unload": "first sampler read after the model operation returns and all owned engine handles have dropped",
+    "scope": "cold: one worker load/inference/unload; warm: full residency including setup, warmup and five measured iterations",
+    "sampler_overhead": "thread and retained raw samples are included in process RSS",
+    "rss_unit": "bytes",
+    "sample_limit": 60000
+  },
+  "evidence_files": {
+    "embedding-cold_process-v2.json": {
+      "bytes": 401283,
+      "sha256": "286dfac2560b370c9d291b2068340365629762a6878db597379e59e1f44c9449"
+    },
+    "embedding-cold_process-stdout.json": {
+      "bytes": 1129,
+      "sha256": "c2054b3a2b2046fd28aa63f5234357aff2ca0710c76c927d86770e68630ea616"
+    },
+    "embedding-warm_model-v2.json": {
+      "bytes": 275827,
+      "sha256": "075c603cc944336142d66877ae3b42024d59bcdf4a133a995acc774d2343cca8"
+    },
+    "embedding-warm_model-stdout.json": {
+      "bytes": 1129,
+      "sha256": "5c560fd77ec55cc8ca163c2e0a73685a0aaecc5ba5c52decd6558d58c9ded867"
+    },
+    "generation-cold_process-v2.json": {
+      "bytes": 1227819,
+      "sha256": "4f44991c83a526b50f3e9dab5299a43191b73c143b0c20fbcacbf653dc44ec26"
+    },
+    "generation-cold_process-stdout.json": {
+      "bytes": 888,
+      "sha256": "5ec505c73b1abf3eb2d7d5bcc159bf55272f7965d455a3fe5add282c9fcc1228"
+    },
+    "generation-warm_model-v2.json": {
+      "bytes": 1933923,
+      "sha256": "f9e66cc25c6f3c5e0114f4a06b5d7b981c66b575625aa009c7df779e190b688a"
+    },
+    "generation-warm_model-stdout.json": {
+      "bytes": 886,
+      "sha256": "5e10964a3a15e4ffdce4e8b0f42e41a52f30b49dbb9bc2af851e325f2f9c9990"
+    }
+  },
+  "local_logs": {
+    "native-tests.log": {
+      "path": ".mj-llm/n0/runs/2026-12-07-load-rss/native-tests.log",
+      "sha256": "1410d02b6e77c2c3452cca91342091f6cb240b0fb1b42c546efa1f8760d33a45"
+    },
+    "portable-tests.log": {
+      "path": ".mj-llm/n0/runs/2026-12-07-load-rss/portable-tests.log",
+      "sha256": "0aa004717ace97440a60b8c2da5f6268608cb6ccd77e108e7102025d306dd92e"
+    },
+    "portable-clippy.log": {
+      "path": ".mj-llm/n0/runs/2026-12-07-load-rss/portable-clippy.log",
+      "sha256": "8aa59a87b3bfad21aa2b0f8c85e8c08452e29ae60085dcc83d2c53197849f59f"
+    }
+  },
+  "decision": "blocked",
+  "remaining": [
+    "full C01-C10 conformance fixtures and predeclared quality/resource budgets",
+    "TTFT/streaming/cancellation/deadline and terminal races",
+    "power/thermal/pressure and two-model admission",
+    "retrieval/prefix/processor quality corpus",
+    "signed offline package validation",
+    "Windows/Linux/Android/iOS native device feasibility"
+  ]
+}

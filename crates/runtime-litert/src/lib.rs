@@ -8,6 +8,7 @@ use mj_llm_core::{
 use std::{error::Error, fmt, path::Path};
 
 pub mod generation;
+pub mod load;
 
 #[cfg(feature = "native-macos")]
 #[allow(unsafe_code)]
@@ -55,10 +56,20 @@ impl EmbeddingEngine {
 
     /// Synchronous, thread-confined N0 operation. Call from a native worker, never a UI thread.
     pub fn load(model: &VerifiedModel, cache: &Path) -> Result<Self, RuntimeError> {
+        Self::load_profiled(model, cache, &mut load::LoadTimings::default())
+    }
+
+    /// Keeps mandatory re-verification and reports each attempted phase, including failures.
+    pub fn load_profiled(
+        model: &VerifiedModel,
+        cache: &Path,
+        timings: &mut load::LoadTimings,
+    ) -> Result<Self, RuntimeError> {
+        *timings = load::LoadTimings::default();
         #[cfg(feature = "native-macos")]
         {
             Ok(Self {
-                inner: native::NativeEngine::load(model, cache)?,
+                inner: native::NativeEngine::load(model, cache, timings)?,
             })
         }
         #[cfg(not(feature = "native-macos"))]
@@ -97,6 +108,9 @@ mod tests {
     use super::*;
     #[test]
     fn disabled_native_backend_never_returns_placeholder_vectors() {
+        assert_eq!(resident_set_bytes(), Err(RssReadError::Unsupported));
+        assert_eq!(memory_statistics(), Err(RssReadError::Unsupported));
+        assert_eq!(allocator_pressure_relief(), Err(RssReadError::Unsupported));
         let mut engine = EmbeddingEngine {};
         assert!(matches!(
             engine.embed_text(TextTask::Query, "hello"),
@@ -110,5 +124,47 @@ mod tests {
             engine.embed_image(b""),
             Err(RuntimeError::InvalidInput)
         ));
+    }
+}
+
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+pub enum RssReadError {
+    Unsupported,
+    PermissionDenied,
+    Failed,
+}
+
+/// Current process resident bytes. The sampler never accesses an inference handle.
+pub fn resident_set_bytes() -> Result<u64, RssReadError> {
+    #[cfg(feature = "native-macos")]
+    {
+        native::resident_set_bytes()
+    }
+    #[cfg(not(feature = "native-macos"))]
+    {
+        Err(RssReadError::Unsupported)
+    }
+}
+
+/// Developer attribution only: own-task VM and all malloc-zone counters, not SDK allocation ownership.
+pub fn memory_statistics() -> Result<[u64; 13], RssReadError> {
+    #[cfg(feature = "native-macos")]
+    {
+        native::memory_statistics()
+    }
+    #[cfg(not(feature = "native-macos"))]
+    {
+        Err(RssReadError::Unsupported)
+    }
+}
+/// Explicit diagnostic intervention only, after all native handles close. Zero released bytes is valid.
+pub fn allocator_pressure_relief() -> Result<u64, RssReadError> {
+    #[cfg(feature = "native-macos")]
+    {
+        native::allocator_pressure_relief()
+    }
+    #[cfg(not(feature = "native-macos"))]
+    {
+        Err(RssReadError::Unsupported)
     }
 }

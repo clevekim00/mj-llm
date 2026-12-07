@@ -293,3 +293,26 @@ CI는 공통 Rust 검사 → 대상별 cross-build/link → native adapter 계�
 각 조합은 `unverified → building → device-tested → accepted` 또는 `blocked`로 기록한다. `accepted`는 N0 feasibility 통과이며 제품 `Verified`는 N1/N2의 G1~G10 증거가 있어야 한다. API 심볼 부재·SDK preview 결함·unsupported artifact·OOM은 사유와 재현 조건을 남긴다.
 
 필수 OS의 LiteRT-LM 경로가 막히면 해당 N0 gate를 열어 두고 다른 고정 SDK 또는 내장 adapter를 좁은 PoC로 평가한다. 대체 artifact는 새 embedding-space와 품질 평가를 요구한다. Python 서비스·Ollama·원격 PC로 우회한 결과를 독립 실행 성공으로 세지 않는다. 대체 경로도 실패하면 플랫폼 요구를 유지한 채 출시를 보류하고 문서에 차단 사실을 남긴다.
+
+
+## 16. Adapter 검증과 상태 조회의 구체화
+
+2026-12-07 설계 갱신. mlx-serve 조사에서 capability 선언·conformance/golden 검증·반복 측정을 반영했다. [N0 공통 검증·측정 계약](n0-adapter-validation.md)에 C01~C10, 실기기 acceptance, cold/warm 절차와 기록 v2를 정의한다. capability 타입과 기록 v2 serializer/validator는 라이브러리로 구현했다. macOS 동기 probe의 단계별 공통 runner와 명시적 `--report` 경로의 atomic 파일 exporter를 연결했다. 2026-12-07에 실제 macOS arm64 CPU native 테스트 3개와 두 probe의 v2 report 저장을 재검증했다. [실행 증거](n0-results/2026-12-07-macos-arm64-cpu/summary.json)를 따른다. 이후 cold process 3회와 resident warmup 1회 후 측정 5회를 구현하고 [네 조합의 실제 benchmark](n0-results/2026-12-07-macos-arm64-cpu-benchmark/summary.json)를 검증했다. 필수 SHA-256 재검증·Rust 준비·native open 시간 분리와 현재 process RSS baseline/관측 peak/post-unload를 [실제 모델로 검증](n0-results/2026-12-07-macos-arm64-cpu-load-rss/summary.json)했다. RSS sampler는 SDK handle을 참조하지 않으며 Mach 조회 unsafe는 runtime의 좁은 native 경계에 둔다. 전체 conformance·pressure/thermal·두 모델 admission은 남아 있고 이전 기록은 별도 보존한다.
+
+N1 RuntimeRegistry는 설치 상태와 runtime 상태를 분리한다. runtime은 unloaded/loading/ready/busy/unloading/failed 상태와 실패 원인을 소유하며, declared/observed capability, 실제 context/input/output 상한, 선택 backend와 메모리 예약을 함께 조회한다. inference lease가 남은 unload는 완료 처리하지 않는다. UI와 N4 facade는 이 상태를 AppService를 통해 읽는다. 자동 클라우드 fallback은 없다.
+
+N4 PC facade는 Axum을 우선 후보로 평가한다. JSON을 기본 계약으로 설계하고 Protobuf over HTTP는 선택 직렬화 후보, tonic gRPC는 클라이언트 요구가 있을 때 평가한다. DTO/생성 코드는 transport 경계에서 코어 command/result로 변환한다. OpenAI 호환은 endpoint별 conformance로 확인한다. HTTP 프레임워크·Protobuf 채택은 아직 구현되지 않았다. loopback·Bearer 인증·요청 제한은 9절의 정책을 따른다.
+
+
+### N0 순차 residency/admission 구현 범위
+
+`n0-probe`의 별도 `sequential-probe`는 같은 프로세스에서 embedding→generation→embedding을 수행한다. 동기 엔진을 단계 안에서 소유·해제한 뒤 공통 runner가 다음 admission을 검사한다. 실험용 process RSS envelope는 현재 RSS + 모델별 증분 allowance + pending(단일 실행에서는 0) + safety reserve이며 정확한 정책·기록 필드와 한계는 [N0 공통 계약](n0-adapter-validation.md#같은-프로세스-순차-교체와-admission-v1)을 따른다. 기존 probe 출력은 유지한다. 이는 제품 `RuntimeRegistry`/scheduler나 OS pressure 정책의 완성이 아니다.
+
+2026-12-07 실제 macOS CPU에서 4GiB 허용·1byte 초기 거부·2GiB handover 거부를 검증했다. [실행 증거](n0-results/2026-12-07-macos-arm64-cpu-sequential/summary.json)를 보존하며 전체 N0는 blocked다.
+
+N0 반복 교체는 `sequential-soak`의 별도 sequential protocol로 확장했다. 준비 E→G→E 1회 뒤 측정 10회를 같은 PID에서 실행하고, 매 반복의 unload·sampler join 뒤 고정 대기/3회 RSS snapshot으로 잔류 곡선을 만든다. [사전 허용 기준과 기록 계약](n0-adapter-validation.md#반복-교체의-잔류-rss-기준-v1)의 최대 증가·최종 증가·OLS 추세를 모두 검사한다. 원시 표본을 보관하는 harness 메모리를 포함해 측정하며 제품 OS pressure/동시성 정책이나 누수 없음의 증명으로 승격하지 않는다.
+
+2026-12-07 반복 실측은 [잔류 기준 실패](n0-results/2026-12-07-macos-arm64-cpu-retention/summary.json)로 끝났다. 33회 동기 unload 경로가 반환돼도 잔류 RSS가 준비 약 161MiB에서 최종 약 1,199MiB로 증가했다. C09 failed / N0 blocked를 유지한다. SDK·allocator·OS residency의 정확한 원인은 미확정이며 현재 구조의 반복 자원 안정성을 승인하지 않는다.
+
+
+N0 진단에 별도 `memory-control`과 v2 optional attribution을 연결했다. 고정 SDK의 EGE/단일 모델/load-only/no-model/fresh process에서 own-task VM·malloc zone·handle 수명을 수집하고, 원래 RSS 판정 뒤에만 idle/allocator relief를 적용한다. [실제 대조](n0-feasibility.md#2026-12-07-sdkallocatoros-잔류-대조-결과)는 추론 후 빈/단편화 allocator 구역 및 OS 압축·반환 시점을 큰 잔류의 관여 경로로 지지했다. GiB live SDK 누수의 확정이나 기본 unload의 강제 trim은 하지 않는다. SDK ABI unsafe는 기존 runtime 경계에 한정한다. 기존 CLI/정책과 C09 failed / N0 blocked를 유지한다.

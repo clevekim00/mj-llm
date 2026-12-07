@@ -12,10 +12,14 @@ native-macos = ["mj-llm-runtime-litert/native-macos"]
 [dependencies]
 mj-llm-core = { path = "../app-core" }
 mj-llm-runtime-litert = { path = "../runtime-litert" }
-serde_json.workspace = true
+serde.workspace = true
+serde_json = { workspace = true, features = ["float_roundtrip"] }
 
-[dev-dependencies]
 tempfile = "3.27.0"
+
+[build-dependencies]
+mj-llm-core = { path = "../app-core" }
+serde_json.workspace = true
 
 [lints]
 workspace = true

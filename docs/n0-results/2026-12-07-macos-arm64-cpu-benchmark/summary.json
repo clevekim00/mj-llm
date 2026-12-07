@@ -1,0 +1,329 @@
+{
+  "record_type": "native_repeated_benchmark_validation",
+  "recorded_date": "2026-12-07",
+  "scope": "macOS arm64 CPU; cold 3 fresh workers and resident warmup 1 + measured 5 for embedding and generation",
+  "environment": {
+    "os": "macos",
+    "os_build": "26A434",
+    "architecture": "aarch64",
+    "hardware": "MacBookPro17,1",
+    "ram_bytes": 17179869184,
+    "cpu": "Apple M1",
+    "gpu": "not_observed; CPU adapter",
+    "power": "not_observed",
+    "thermal": "not_observed",
+    "background_load": "not_observed",
+    "toolchain": "rustc 1.95.0 (59807616e 2026-04-14)",
+    "compiler": "Apple clang version 21.0.0 (clang-2100.1.1.101)",
+    "build_profile": "release",
+    "features": [
+      "native-macos"
+    ]
+  },
+  "source": {
+    "commit": "46bc705238b10ff0cebcd359d15b14a9ee73abf5",
+    "dirty": true,
+    "binary_sha256": "a56a5ece088081aef8cf582a9403a371cd6bbc6f0497d7aaf795740baad22b98",
+    "source_hashes_match_executed_checkout": true
+  },
+  "checks": {
+    "pinned_library_headers_model_hashes": "passed",
+    "fmt": "passed",
+    "portable_tests_passed": 38,
+    "native_feature_regression_tests_passed": 37,
+    "native_integration_tests_passed": 4,
+    "native_suite_duration_seconds": 212.75,
+    "clippy_default": "passed",
+    "clippy_native": "passed",
+    "raw_statistics_recomputed_independently": "passed",
+    "cold_distinct_processes": "passed",
+    "warm_single_process_residency": "passed",
+    "legacy_stdout_schema": 1,
+    "report_schema": 2
+  },
+  "runs": {
+    "embedding-cold_process": {
+      "report": "embedding-cold_process-v2.json",
+      "protocol": {
+        "mode": "cold_process",
+        "warmup_count": 0,
+        "repetitions": 3,
+        "cache_settings": "caller SDK cache shared across repetitions; OS page cache unknown; no cache purge",
+        "page_cache_state": "unknown",
+        "concurrency": 1,
+        "metrics_revision": "n0-benchmark-v2-1",
+        "workers": [
+          {
+            "iteration": 0,
+            "process_id": 25311,
+            "status": "passed",
+            "exit_code": 0,
+            "error_code": null
+          },
+          {
+            "iteration": 1,
+            "process_id": 25333,
+            "status": "passed",
+            "exit_code": 0,
+            "error_code": null
+          },
+          {
+            "iteration": 2,
+            "process_id": 25345,
+            "status": "passed",
+            "exit_code": 0,
+            "error_code": null
+          }
+        ]
+      },
+      "summary": {
+        "case_id": "C03",
+        "total": 3,
+        "successful": 3,
+        "failed": 0,
+        "warmup": 0,
+        "metrics": {
+          "image_embed_ms": {
+            "samples": 3,
+            "min": 575.3494999999999,
+            "median": 592.029916,
+            "max": 1016.823333
+          },
+          "negative_document_embed_ms": {
+            "samples": 3,
+            "min": 87.906333,
+            "median": 89.123458,
+            "max": 91.036625
+          },
+          "positive_document_embed_ms": {
+            "samples": 3,
+            "min": 90.868084,
+            "median": 91.20479200000001,
+            "max": 94.24575
+          },
+          "query_embed_ms": {
+            "samples": 3,
+            "min": 102.26595900000001,
+            "median": 102.947709,
+            "max": 378.544917
+          },
+          "repeat_query_embed_ms": {
+            "samples": 3,
+            "min": 86.975041,
+            "median": 87.319292,
+            "max": 111.670083
+          }
+        },
+        "exclusions": [],
+        "baseline_comparison": null
+      },
+      "case_attempt_count": 3,
+      "run_id": "n0-25305-1796622562680281000"
+    },
+    "embedding-warm_model": {
+      "report": "embedding-warm_model-v2.json",
+      "protocol": {
+        "mode": "warm_model",
+        "warmup_count": 1,
+        "repetitions": 5,
+        "cache_settings": "caller SDK cache shared across repetitions; OS page cache unknown; no cache purge",
+        "page_cache_state": "unknown",
+        "concurrency": 1,
+        "metrics_revision": "n0-benchmark-v2-1"
+      },
+      "summary": {
+        "case_id": "C03",
+        "total": 6,
+        "successful": 5,
+        "failed": 0,
+        "warmup": 1,
+        "metrics": {
+          "image_embed_ms": {
+            "samples": 5,
+            "min": 566.604792,
+            "median": 604.675333,
+            "max": 783.361583
+          },
+          "negative_document_embed_ms": {
+            "samples": 5,
+            "min": 86.833542,
+            "median": 88.614125,
+            "max": 96.48483300000001
+          },
+          "positive_document_embed_ms": {
+            "samples": 5,
+            "min": 88.48170800000001,
+            "median": 90.724333,
+            "max": 94.385583
+          },
+          "query_embed_ms": {
+            "samples": 5,
+            "min": 87.771667,
+            "median": 98.80375,
+            "max": 107.01075
+          },
+          "repeat_query_embed_ms": {
+            "samples": 5,
+            "min": 87.597042,
+            "median": 91.558708,
+            "max": 93.75875
+          }
+        },
+        "exclusions": [
+          "C03-25358-0-Warmup: warmup"
+        ],
+        "baseline_comparison": null
+      },
+      "case_attempt_count": 6,
+      "run_id": "n0-25358-1796622575935974000"
+    },
+    "generation-cold_process": {
+      "report": "generation-cold_process-v2.json",
+      "protocol": {
+        "mode": "cold_process",
+        "warmup_count": 0,
+        "repetitions": 3,
+        "cache_settings": "caller SDK cache shared across repetitions; OS page cache unknown; no cache purge",
+        "page_cache_state": "unknown",
+        "concurrency": 1,
+        "metrics_revision": "n0-benchmark-v2-1",
+        "workers": [
+          {
+            "iteration": 0,
+            "process_id": 25385,
+            "status": "passed",
+            "exit_code": 0,
+            "error_code": null
+          },
+          {
+            "iteration": 1,
+            "process_id": 25433,
+            "status": "passed",
+            "exit_code": 0,
+            "error_code": null
+          },
+          {
+            "iteration": 2,
+            "process_id": 25457,
+            "status": "passed",
+            "exit_code": 0,
+            "error_code": null
+          }
+        ]
+      },
+      "summary": {
+        "case_id": "C06",
+        "total": 3,
+        "successful": 3,
+        "failed": 0,
+        "warmup": 0,
+        "metrics": {
+          "generation_total_ms": {
+            "samples": 3,
+            "min": 2858.6594170000003,
+            "median": 4024.9016659999998,
+            "max": 6672.225791
+          }
+        },
+        "exclusions": [],
+        "baseline_comparison": null
+      },
+      "case_attempt_count": 3,
+      "run_id": "n0-25379-1796622584661239000"
+    },
+    "generation-warm_model": {
+      "report": "generation-warm_model-v2.json",
+      "protocol": {
+        "mode": "warm_model",
+        "warmup_count": 1,
+        "repetitions": 5,
+        "cache_settings": "caller SDK cache shared across repetitions; OS page cache unknown; no cache purge",
+        "page_cache_state": "unknown",
+        "concurrency": 1,
+        "metrics_revision": "n0-benchmark-v2-1"
+      },
+      "summary": {
+        "case_id": "C06",
+        "total": 6,
+        "successful": 5,
+        "failed": 0,
+        "warmup": 1,
+        "metrics": {
+          "generation_total_ms": {
+            "samples": 5,
+            "min": 2895.014959,
+            "median": 3906.859709,
+            "max": 4545.764292000001
+          }
+        },
+        "exclusions": [
+          "C06-25495-0-Warmup: warmup"
+        ],
+        "baseline_comparison": null
+      },
+      "case_attempt_count": 6,
+      "run_id": "n0-25495-1796622614649989000"
+    }
+  },
+  "evidence_files": {
+    "embedding-cold_process-v2.json": {
+      "sha256": "673f367a88e714887ffce7126b84f17167ac051eda533f6fa626982f2019200d",
+      "bytes": 33624
+    },
+    "embedding-cold_process-stdout.json": {
+      "sha256": "fbe0e9ee7641a68c0accda3ac318be5e754985858dfe90b94a99514a6f9dd0fb",
+      "bytes": 1128
+    },
+    "embedding-warm_model-v2.json": {
+      "sha256": "3a0aefd5be906dce2f2329cd2b1e22b5bee09beeeecc311fb0807a62acbdf06e",
+      "bytes": 34776
+    },
+    "embedding-warm_model-stdout.json": {
+      "sha256": "4de90d90aeb4669def5283dca86ffe3ddf04b8db72507bc24e8e53d05c227f4f",
+      "bytes": 1129
+    },
+    "generation-cold_process-v2.json": {
+      "sha256": "359441f37da13f409e5c153a7071d51f096ac267e0eaeb6a471474c859c35208",
+      "bytes": 31649
+    },
+    "generation-cold_process-stdout.json": {
+      "sha256": "adbd21f5dfed2f9ad2743967c63a38345a932d790c0a9e71fc146aabb10a8ac8",
+      "bytes": 886
+    },
+    "generation-warm_model-v2.json": {
+      "sha256": "b3cfbe2dc8be0a2e101474d8e49c1d20b2abcc74f97ea01e8c84cc75e94bdeeb",
+      "bytes": 31444
+    },
+    "generation-warm_model-stdout.json": {
+      "sha256": "7be4e7c99aab0b3c71a78f9ee9715ec7bb6edb7e80ce78ad8d6350e4a991374a",
+      "bytes": 887
+    }
+  },
+  "local_native_test_log": {
+    "path": ".mj-llm/n0/runs/2026-12-07-benchmark/native-tests.log",
+    "sha256": "3a6634d77bab5f2e1e21ef868833a8ba1717401f9a30b227e7d21577f594db98"
+  },
+  "execution": {
+    "concurrency": 1,
+    "sdk_cache": "reused existing per-model cache from prior native smoke run",
+    "os_page_cache": "unknown; not purged",
+    "warm_iteration": "one complete fixed fixture; embedding has five calls, generation has one fresh bounded conversation",
+    "setup_and_teardown": "raw observations retained; excluded from warm statistics",
+    "metadata_permission": "local execution with hardware-query permission",
+    "build_overrides": {
+      "CARGO_INCREMENTAL": "0",
+      "CARGO_PROFILE_DEV_DEBUG": "0",
+      "CARGO_PROFILE_TEST_DEBUG": "0"
+    }
+  },
+  "decision": "blocked",
+  "remaining": [
+    "full C01-C10 conformance fixtures and predeclared budgets",
+    "separate pure native load from re-verification",
+    "TTFT, streaming, cancellation and deadline/terminal races",
+    "memory/thermal/pressure measurement and two-model admission",
+    "prefix/processor and retrieval quality corpus",
+    "signed offline package validation",
+    "Windows/Linux/Android/iOS device feasibility"
+  ]
+}

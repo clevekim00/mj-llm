@@ -1,0 +1,10 @@
+{
+  "revision": "n0-synchronous-smoke-v2-runner-1",
+  "query": "고양이는 어디에서 자고 있나요?",
+  "positive": "고양이가 소파에서 잠을 자고 있습니다.",
+  "negative": "기차표를 구매하려면 역 매표소로 가세요.",
+  "generation_prompt": "Reply with just the result of 2 + 2. /no_think",
+  "repeat_cosine_min": 0.9999,
+  "embedding_load_cycles": 2,
+  "image_sha256": "ca96adb50da6a5f6cbfe03c9c5eb8ad8f1a6c88f526b8a4b9d9d7d3b9ef90157"
+}
