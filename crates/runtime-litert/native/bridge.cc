@@ -76,12 +76,14 @@ void mj_embedding_close(MjEmbedding* handle) noexcept {
 }
 
 #include "conversation.h"
+#include <string>
 
 struct MjGenerator {
+  std::string lora;
   Owned<LiteRtLmEngine, litert_lm_engine_delete> engine{nullptr, litert_lm_engine_delete};
 };
 extern "C" {
-int32_t mj_generation_open(const char* model, const char* cache, MjGenerator** out) noexcept {
+int32_t mj_generation_open(const char* model, const char* cache, const char* lora, int32_t rank, MjGenerator** out) noexcept {
   if (!model || !cache || !out) return 1;
   *out = nullptr;
   try {
@@ -92,6 +94,11 @@ int32_t mj_generation_open(const char* model, const char* cache, MjGenerator** o
     litert_lm_engine_settings_set_max_num_tokens(settings.get(), 512);
     litert_lm_engine_settings_set_cache_dir(settings.get(), cache);
     auto handle = std::make_unique<MjGenerator>();
+    if (lora) {
+      if (!*lora || rank <= 0) return 1;
+      handle->lora = lora;
+      litert_lm_engine_settings_set_lora_rank(settings.get(), rank);
+    }
     handle->engine.reset(litert_lm_engine_create(settings.get()));
     if (!handle->engine) return 2;
     *out = handle.release();
@@ -117,6 +124,8 @@ int32_t mj_generation_run(MjGenerator* handle, const char* message, uint8_t* out
     litert_lm_sampler_params_set_top_p(sampler.get(),1.0f);
     litert_lm_sampler_params_set_temperature(sampler.get(),1.0f);
     litert_lm_sampler_params_set_seed(sampler.get(),0);
+    if (!handle->lora.empty() &&
+        litert_lm_session_config_set_lora_path(session.get(), handle->lora.c_str()) != 0) return 5;
     litert_lm_session_config_set_sampler_params(session.get(),sampler.get());
     litert_lm_session_config_set_max_output_tokens(session.get(),32);
     litert_lm_conversation_config_set_session_config(config.get(),session.get());

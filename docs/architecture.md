@@ -84,6 +84,8 @@ FFI는 opaque handle·명시적 길이·고정 폭 정수·상태 코드를 사�
 
 ## 5. 모델 패키지·capability·메모리
 
+[작업별 파인튜닝](fine-tuning.md)의 Rust 선택·파일 검증 예제는 N0 실행 경로와 분리했다. macOS CPU에서 LoRA 설정과 병합본 로드 경로를 실험용으로 연결했다. 유효한 학습 결과 적용과 제품 카탈로그 연동은 미검증이다.
+
 기본 패키지는 `search-text-image`와 `chat-small` 두 논리 모델이다. N3에서 `search-multimodal`을 추가한다. embedding과 generation의 모델 ID를 교환해 사용할 수 없다. 생성 모델의 이미지/음성 이해 여부도 embedding 모델과 별도로 판정한다.
 
 카탈로그 v2의 각 artifact는 다음을 가진다.

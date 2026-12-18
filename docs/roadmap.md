@@ -67,6 +67,8 @@ PC 기능을 크게 구현하기 전에 Android/iOS의 feasibility를 확인한�
 
 ## 초기 확인 결과
 
+[작업별 파인튜닝](fine-tuning.md)의 Rust 선택·파일 검증 예제는 N0 실행 경로와 분리했다. macOS CPU에서 LoRA 설정과 병합본 로드 경로를 실험용으로 연결했다. 유효한 학습 결과 적용과 제품 카탈로그 연동은 미검증이다.
+
 공통 코어에 모델 SHA-256 검사·profile·벡터 검증을 구현했고 별도 crate에서 macOS C ABI를 연결했다. CLI로 실제 embedding/generation을 실행할 수 있다. 일반 테스트 12개와 실제 모델 통합 테스트 3개를 로컬에서 통과했고 fmt·Clippy도 통과했다. Windows/Linux/macOS 공통 CI 정의를 추가했으나 원격 실행 결과는 아직 없다.
 
 사용자 앱·색인·검색 저장소는 아직 없다. 현재 CLI의 성공은 전체 N0 종료나 PC/모바일 제품 완성을 의미하지 않는다. [실행 방법·실측·남은 항목](n0-feasibility.md)을 기준으로 다음 작업을 진행한다.

@@ -21,6 +21,7 @@ Ollama나 Python을 별도로 설치하지 않는 제품을 목표로 합니다.
 
 - [그림으로 보는 쉬운 사용 가이드](docs/user-guide.html)
 - [아키텍처 설계](docs/architecture.md)
+- [작업별 파인튜닝 설계와 Rust 실행 예제](docs/fine-tuning.md)
 - [제품 기획서·플랫폼 범위](docs/product-plan.md)
 - [구현 로드맵](docs/roadmap.md)
 - [기존 프로젝트 계승 기록·분리 경계](docs/project-separation.md)

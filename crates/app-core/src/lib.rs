@@ -9,3 +9,4 @@ pub mod pin;
 
 /// Product identifier; no inference runtime is initialized by this crate.
 pub const PRODUCT_ID: &str = "mj-llm";
+pub mod tuning;

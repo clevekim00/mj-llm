@@ -108,8 +108,13 @@ impl Drop for NativeEngine {
 }
 
 unsafe extern "C" {
-    fn mj_generation_open(model: *const c_char, cache: *const c_char, out: *mut *mut c_void)
-    -> i32;
+    fn mj_generation_open(
+        model: *const c_char,
+        cache: *const c_char,
+        lora: *const c_char,
+        rank: i32,
+        out: *mut *mut c_void,
+    ) -> i32;
     fn mj_generation_run(
         handle: *mut c_void,
         message: *const c_char,
@@ -134,22 +139,42 @@ impl NativeGenerator {
             mj_llm_core::pin::VerifiedGenerationModel::open(model.path())
                 .map_err(RuntimeError::from)
         })?;
-        let (path, cache) = timings.measure(LoadPhase::Prepare, || {
+        Self::open(model.path(), cache, None, timings)
+    }
+    pub(crate) fn open(
+        model: &Path,
+        cache: &Path,
+        adapter: Option<(&Path, u16)>,
+        timings: &mut LoadTimings,
+    ) -> Result<Self, RuntimeError> {
+        let (path, cache, lora, rank) = timings.measure(LoadPhase::Prepare, || {
             std::fs::create_dir_all(cache)?;
             let cache = cache.canonicalize()?;
             let to_c = |path: &Path| {
                 CString::new(path.to_str().ok_or(RuntimeError::InvalidInput)?)
                     .map_err(|_| RuntimeError::InvalidInput)
             };
-            let path = to_c(model.path())?;
+            let path = to_c(model)?;
             let cache = to_c(&cache)?;
-            Ok((path, cache))
+            let (lora, rank) = match adapter {
+                Some((file, rank)) => (Some(to_c(file)?), i32::from(rank)),
+                None => (None, 0),
+            };
+            Ok((path, cache, lora, rank))
         })?;
         let mut raw = std::ptr::null_mut();
         let started = Instant::now();
         // SAFETY: synchronous C call receives valid strings and a writable handle slot.
         // Bridge catches exceptions and transfers unique ownership only on success.
-        let status = unsafe { mj_generation_open(path.as_ptr(), cache.as_ptr(), &mut raw) };
+        let status = unsafe {
+            mj_generation_open(
+                path.as_ptr(),
+                cache.as_ptr(),
+                lora.as_ref().map_or(std::ptr::null(), |v| v.as_ptr()),
+                rank,
+                &mut raw,
+            )
+        };
         timings.native_load = Some(started.elapsed());
         if status != 0 {
             timings.failed_phase = Some(LoadPhase::NativeLoad);

@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "profiles": [
+    {
+      "id": "manga-ja-ko-demo",
+      "base_repository": "litert-community/Qwen3-0.6B",
+      "base_revision": "a3c5d805ae362dff7f580bc25f2dfb9a5a7eaa76",
+      "base_sha256": "555579ff2f4fd13379abe69c1c3ab5200f7338bc92471557f1d6614a6e5ab0b4",
+      "sdk_version": "0.18.0",
+      "prompt_profile": "ja-ko-v1",
+      "delivery": "lora",
+      "rank": 8,
+      "artifact": {
+        "repository": "local/test-only",
+        "revision": "fixture-v1",
+        "filename": "fixture.bin",
+        "bytes": 3,
+        "sha256": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad"
+      }
+    }
+  ]
+}
