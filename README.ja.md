@@ -22,6 +22,7 @@ Windows・macOS・Linux・Android・iOS/iPadOSで直接動作するローカル�
 
 - [図でわかる使い方ガイド](docs/user-guide.ja.html)
 - [アーキテクチャ設計](docs/architecture.ja.md)
+- [任意の Muse ローカルテキスト連携（韓国語）](docs/muse.md)
 - [タスク別のファインチューニング設計と Rust の実行例（韓国語）](docs/fine-tuning.md)
 - [製品企画・プラットフォーム範囲](docs/product-plan.ja.md)
 - [実装ロードマップ](docs/roadmap.ja.md)

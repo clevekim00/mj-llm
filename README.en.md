@@ -22,6 +22,7 @@ Documentation is available in Korean, English, and Japanese; use the links at th
 
 - [Illustrated beginner guide](docs/user-guide.en.html)
 - [Architecture](docs/architecture.en.md)
+- [Optional Muse local text provider (Korean)](docs/muse.md)
 - [Fine-tuning profiles and Rust example (Korean)](docs/fine-tuning.md)
 - [Product plan and platform scope](docs/product-plan.en.md)
 - [Implementation roadmap](docs/roadmap.en.md)

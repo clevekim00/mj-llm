@@ -318,3 +318,7 @@ N0 반복 교체는 `sequential-soak`의 별도 sequential protocol로 확장했
 
 
 N0 진단에 별도 `memory-control`과 v2 optional attribution을 연결했다. 고정 SDK의 EGE/단일 모델/load-only/no-model/fresh process에서 own-task VM·malloc zone·handle 수명을 수집하고, 원래 RSS 판정 뒤에만 idle/allocator relief를 적용한다. [실제 대조](n0-feasibility.md#2026-12-07-sdkallocatoros-잔류-대조-결과)는 추론 후 빈/단편화 allocator 구역 및 OS 압축·반환 시점을 큰 잔류의 관여 경로로 지지했다. GiB live SDK 누수의 확정이나 기본 unload의 강제 trim은 하지 않는다. SDK ABI unsafe는 기존 runtime 경계에 한정한다. 기존 CLI/정책과 C09 failed / N0 blocked를 유지한다.
+
+## 선택형 Muse 연동
+
+[독립 Rust 어댑터와 CLI](muse.md)가 명시적 호출에 한해 루프백에서 모델 목록을 조회하고 텍스트를 생성한다. HTTP 의존성은 코어 밖에 두며 LiteRT의 모델 검증 및 임베딩 경로와 분리한다.

@@ -21,6 +21,7 @@ Ollama나 Python을 별도로 설치하지 않는 제품을 목표로 합니다.
 
 - [그림으로 보는 쉬운 사용 가이드](docs/user-guide.html)
 - [아키텍처 설계](docs/architecture.md)
+- [선택형 Muse 로컬 텍스트 Provider 사용법](docs/muse.md)
 - [작업별 파인튜닝 설계와 Rust 실행 예제](docs/fine-tuning.md)
 - [제품 기획서·플랫폼 범위](docs/product-plan.md)
 - [구현 로드맵](docs/roadmap.md)

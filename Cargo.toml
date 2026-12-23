@@ -1,5 +1,5 @@
 [workspace]
-members = ["crates/app-core", "crates/runtime-litert", "crates/n0-probe"]
+members = ["crates/app-core", "crates/runtime-litert", "crates/n0-probe", "crates/provider-muse"]
 resolver = "3"
 
 [workspace.package]

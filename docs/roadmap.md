@@ -101,3 +101,6 @@ mandatory hash 재검증을 유지하고 native open·재검증·준비 시간�
 ## 2026-12-07 SDK·allocator·OS 대조
 
 8개 실제 process에서 model session 108개를 수행했다. EGE·단일 모델·load-only·harness와 fresh 3회, 개입 전 고정 RSS 판정, VM/malloc/handle raw와 tail 5초 대기·relief·5초 대기를 v2에 연결했다. EGE는 최대 증가 456.19MiB로 기준 실패를 재현했다. load-only와 harness는 통과했다. malloc live 약 1–2MiB 대비 큰 empty/fragmented 구역과 OS 압축/회수 시점을 관측했으며 GiB live SDK 누수로 확정하지 않았다. relief 반환은 모두 0bytes였다. [원인별 근거와 한계](n0-feasibility.md#2026-12-07-sdkallocatoros-잔류-대조-결과)를 따르며 기존 정책·CLI는 유지한다. 기본 53개·native 일반 52개·실제 matrix 1개, fmt·두 Clippy는 통과했으나 C09 failed / N0 blocked는 유지한다.
+
+- [x] [Muse 로컬 텍스트 Provider와 CLI](muse.md) 구현
+- [ ] Glimmer 실서버 추론과 [기기별 메모리·문맥 비교](local-inference-notes.md) 검증
